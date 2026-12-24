@@ -1,0 +1,2537 @@
+{
+  "release": {
+    "id": "shop-catalog-legacy-candidate-2026-07-30",
+    "domain": "shop-catalog",
+    "version": "0.1.0-candidate.1",
+    "status": "candidate",
+    "generatedAt": "2026-07-30",
+    "legacyUpdatedAt": "2026-04-01",
+    "activationRule": "Brand records are candidate seed data. Model records require review before canonical publication."
+  },
+  "brands": [
+    {
+      "id": "brand_generic",
+      "name": "Generic / Unbranded",
+      "labels": {
+        "en": "Generic / Unbranded",
+        "ar": "Generic / Unbranded"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_other",
+      "name": "Other / Not sure",
+      "labels": {
+        "en": "Other / Not sure",
+        "ar": "Other / Not sure"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_apple",
+      "name": "Apple",
+      "labels": {
+        "en": "Apple",
+        "ar": "Apple"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_samsung",
+      "name": "Samsung",
+      "labels": {
+        "en": "Samsung",
+        "ar": "Samsung"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_google",
+      "name": "Google",
+      "labels": {
+        "en": "Google",
+        "ar": "Google"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_oneplus",
+      "name": "OnePlus",
+      "labels": {
+        "en": "OnePlus",
+        "ar": "OnePlus"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_xiaomi",
+      "name": "Xiaomi",
+      "labels": {
+        "en": "Xiaomi",
+        "ar": "Xiaomi"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_huawei",
+      "name": "Huawei",
+      "labels": {
+        "en": "Huawei",
+        "ar": "Huawei"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_honor",
+      "name": "HONOR",
+      "labels": {
+        "en": "HONOR",
+        "ar": "HONOR"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nokia",
+      "name": "Nokia",
+      "labels": {
+        "en": "Nokia",
+        "ar": "Nokia"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_realme",
+      "name": "realme",
+      "labels": {
+        "en": "realme",
+        "ar": "realme"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_oppo",
+      "name": "OPPO",
+      "labels": {
+        "en": "OPPO",
+        "ar": "OPPO"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_vivo",
+      "name": "vivo",
+      "labels": {
+        "en": "vivo",
+        "ar": "vivo"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_motorola",
+      "name": "Motorola",
+      "labels": {
+        "en": "Motorola",
+        "ar": "Motorola"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_sony",
+      "name": "Sony",
+      "labels": {
+        "en": "Sony",
+        "ar": "Sony"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_infinix",
+      "name": "Infinix",
+      "labels": {
+        "en": "Infinix",
+        "ar": "Infinix"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_tecno",
+      "name": "TECNO",
+      "labels": {
+        "en": "TECNO",
+        "ar": "TECNO"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_amazon",
+      "name": "Amazon",
+      "labels": {
+        "en": "Amazon",
+        "ar": "Amazon"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_dell",
+      "name": "Dell",
+      "labels": {
+        "en": "Dell",
+        "ar": "Dell"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_lenovo",
+      "name": "Lenovo",
+      "labels": {
+        "en": "Lenovo",
+        "ar": "Lenovo"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_hp",
+      "name": "HP",
+      "labels": {
+        "en": "HP",
+        "ar": "HP"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_asus",
+      "name": "ASUS",
+      "labels": {
+        "en": "ASUS",
+        "ar": "ASUS"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_acer",
+      "name": "Acer",
+      "labels": {
+        "en": "Acer",
+        "ar": "Acer"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_msi",
+      "name": "MSI",
+      "labels": {
+        "en": "MSI",
+        "ar": "MSI"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_microsoft",
+      "name": "Microsoft",
+      "labels": {
+        "en": "Microsoft",
+        "ar": "Microsoft"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_razer",
+      "name": "Razer",
+      "labels": {
+        "en": "Razer",
+        "ar": "Razer"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_lg",
+      "name": "LG",
+      "labels": {
+        "en": "LG",
+        "ar": "LG"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_gigabyte",
+      "name": "GIGABYTE",
+      "labels": {
+        "en": "GIGABYTE",
+        "ar": "GIGABYTE"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nintendo",
+      "name": "Nintendo",
+      "labels": {
+        "en": "Nintendo",
+        "ar": "Nintendo"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_valve",
+      "name": "Valve",
+      "labels": {
+        "en": "Valve",
+        "ar": "Valve"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_logitech",
+      "name": "Logitech",
+      "labels": {
+        "en": "Logitech",
+        "ar": "Logitech"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_steelseries",
+      "name": "SteelSeries",
+      "labels": {
+        "en": "SteelSeries",
+        "ar": "SteelSeries"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_corsair",
+      "name": "Corsair",
+      "labels": {
+        "en": "Corsair",
+        "ar": "Corsair"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_canon",
+      "name": "Canon",
+      "labels": {
+        "en": "Canon",
+        "ar": "Canon"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nikon",
+      "name": "Nikon",
+      "labels": {
+        "en": "Nikon",
+        "ar": "Nikon"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_fujifilm",
+      "name": "Fujifilm",
+      "labels": {
+        "en": "Fujifilm",
+        "ar": "Fujifilm"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_panasonic",
+      "name": "Panasonic",
+      "labels": {
+        "en": "Panasonic",
+        "ar": "Panasonic"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_gopro",
+      "name": "GoPro",
+      "labels": {
+        "en": "GoPro",
+        "ar": "GoPro"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_dji",
+      "name": "DJI",
+      "labels": {
+        "en": "DJI",
+        "ar": "DJI"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_autel",
+      "name": "Autel",
+      "labels": {
+        "en": "Autel",
+        "ar": "Autel"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_parrot",
+      "name": "Parrot",
+      "labels": {
+        "en": "Parrot",
+        "ar": "Parrot"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_ryze",
+      "name": "Ryze",
+      "labels": {
+        "en": "Ryze",
+        "ar": "Ryze"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_bose",
+      "name": "Bose",
+      "labels": {
+        "en": "Bose",
+        "ar": "Bose"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_jbl",
+      "name": "JBL",
+      "labels": {
+        "en": "JBL",
+        "ar": "JBL"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_sennheiser",
+      "name": "Sennheiser",
+      "labels": {
+        "en": "Sennheiser",
+        "ar": "Sennheiser"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_beats",
+      "name": "Beats",
+      "labels": {
+        "en": "Beats",
+        "ar": "Beats"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_anker",
+      "name": "Anker",
+      "labels": {
+        "en": "Anker",
+        "ar": "Anker"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_marshall",
+      "name": "Marshall",
+      "labels": {
+        "en": "Marshall",
+        "ar": "Marshall"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_audio_technica",
+      "name": "Audio-Technica",
+      "labels": {
+        "en": "Audio-Technica",
+        "ar": "Audio-Technica"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_skullcandy",
+      "name": "Skullcandy",
+      "labels": {
+        "en": "Skullcandy",
+        "ar": "Skullcandy"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_tcl",
+      "name": "TCL",
+      "labels": {
+        "en": "TCL",
+        "ar": "TCL"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_hisense",
+      "name": "Hisense",
+      "labels": {
+        "en": "Hisense",
+        "ar": "Hisense"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_benq",
+      "name": "BenQ",
+      "labels": {
+        "en": "BenQ",
+        "ar": "BenQ"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_epson",
+      "name": "Epson",
+      "labels": {
+        "en": "Epson",
+        "ar": "Epson"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_roku",
+      "name": "Roku",
+      "labels": {
+        "en": "Roku",
+        "ar": "Roku"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_philips",
+      "name": "Philips",
+      "labels": {
+        "en": "Philips",
+        "ar": "Philips"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_sharp",
+      "name": "Sharp",
+      "labels": {
+        "en": "Sharp",
+        "ar": "Sharp"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_tp_link",
+      "name": "TP-Link",
+      "labels": {
+        "en": "TP-Link",
+        "ar": "TP-Link"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_netgear",
+      "name": "Netgear",
+      "labels": {
+        "en": "Netgear",
+        "ar": "Netgear"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_linksys",
+      "name": "Linksys",
+      "labels": {
+        "en": "Linksys",
+        "ar": "Linksys"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_ubiquiti",
+      "name": "Ubiquiti",
+      "labels": {
+        "en": "Ubiquiti",
+        "ar": "Ubiquiti"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_philips_hue",
+      "name": "Philips Hue",
+      "labels": {
+        "en": "Philips Hue",
+        "ar": "Philips Hue"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_tp_link_tapo",
+      "name": "TP-Link Tapo",
+      "labels": {
+        "en": "TP-Link Tapo",
+        "ar": "TP-Link Tapo"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_aqara",
+      "name": "Aqara",
+      "labels": {
+        "en": "Aqara",
+        "ar": "Aqara"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_eufy",
+      "name": "Eufy",
+      "labels": {
+        "en": "Eufy",
+        "ar": "Eufy"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_ring",
+      "name": "Ring",
+      "labels": {
+        "en": "Ring",
+        "ar": "Ring"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_google_nest",
+      "name": "Google Nest",
+      "labels": {
+        "en": "Google Nest",
+        "ar": "Google Nest"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_brother",
+      "name": "Brother",
+      "labels": {
+        "en": "Brother",
+        "ar": "Brother"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_moulinex",
+      "name": "Moulinex",
+      "labels": {
+        "en": "Moulinex",
+        "ar": "Moulinex"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_tefal",
+      "name": "Tefal",
+      "labels": {
+        "en": "Tefal",
+        "ar": "Tefal"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_kenwood",
+      "name": "Kenwood",
+      "labels": {
+        "en": "Kenwood",
+        "ar": "Kenwood"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_braun",
+      "name": "Braun",
+      "labels": {
+        "en": "Braun",
+        "ar": "Braun"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_black_decker",
+      "name": "Black+Decker",
+      "labels": {
+        "en": "Black+Decker",
+        "ar": "Black+Decker"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_bosch",
+      "name": "Bosch",
+      "labels": {
+        "en": "Bosch",
+        "ar": "Bosch"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_ninja",
+      "name": "Ninja",
+      "labels": {
+        "en": "Ninja",
+        "ar": "Ninja"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_haier",
+      "name": "Haier",
+      "labels": {
+        "en": "Haier",
+        "ar": "Haier"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_whirlpool",
+      "name": "Whirlpool",
+      "labels": {
+        "en": "Whirlpool",
+        "ar": "Whirlpool"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_hitachi",
+      "name": "Hitachi",
+      "labels": {
+        "en": "Hitachi",
+        "ar": "Hitachi"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_electrolux",
+      "name": "Electrolux",
+      "labels": {
+        "en": "Electrolux",
+        "ar": "Electrolux"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_midea",
+      "name": "Midea",
+      "labels": {
+        "en": "Midea",
+        "ar": "Midea"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_gree",
+      "name": "Gree",
+      "labels": {
+        "en": "Gree",
+        "ar": "Gree"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_dewalt",
+      "name": "DeWalt",
+      "labels": {
+        "en": "DeWalt",
+        "ar": "DeWalt"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_stanley",
+      "name": "Stanley",
+      "labels": {
+        "en": "Stanley",
+        "ar": "Stanley"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_makita",
+      "name": "Makita",
+      "labels": {
+        "en": "Makita",
+        "ar": "Makita"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_milwaukee",
+      "name": "Milwaukee",
+      "labels": {
+        "en": "Milwaukee",
+        "ar": "Milwaukee"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_dremel",
+      "name": "Dremel",
+      "labels": {
+        "en": "Dremel",
+        "ar": "Dremel"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_garmin",
+      "name": "Garmin",
+      "labels": {
+        "en": "Garmin",
+        "ar": "Garmin"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_fitbit",
+      "name": "Fitbit",
+      "labels": {
+        "en": "Fitbit",
+        "ar": "Fitbit"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_amazfit",
+      "name": "Amazfit",
+      "labels": {
+        "en": "Amazfit",
+        "ar": "Amazfit"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nike",
+      "name": "Nike",
+      "labels": {
+        "en": "Nike",
+        "ar": "Nike"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_adidas",
+      "name": "adidas",
+      "labels": {
+        "en": "adidas",
+        "ar": "adidas"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_puma",
+      "name": "Puma",
+      "labels": {
+        "en": "Puma",
+        "ar": "Puma"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_under_armour",
+      "name": "Under Armour",
+      "labels": {
+        "en": "Under Armour",
+        "ar": "Under Armour"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_new_balance",
+      "name": "New Balance",
+      "labels": {
+        "en": "New Balance",
+        "ar": "New Balance"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_reebok",
+      "name": "Reebok",
+      "labels": {
+        "en": "Reebok",
+        "ar": "Reebok"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_converse",
+      "name": "Converse",
+      "labels": {
+        "en": "Converse",
+        "ar": "Converse"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_vans",
+      "name": "Vans",
+      "labels": {
+        "en": "Vans",
+        "ar": "Vans"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_skechers",
+      "name": "Skechers",
+      "labels": {
+        "en": "Skechers",
+        "ar": "Skechers"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_asics",
+      "name": "ASICS",
+      "labels": {
+        "en": "ASICS",
+        "ar": "ASICS"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_jordan",
+      "name": "Jordan",
+      "labels": {
+        "en": "Jordan",
+        "ar": "Jordan"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_samsonite",
+      "name": "Samsonite",
+      "labels": {
+        "en": "Samsonite",
+        "ar": "Samsonite"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_herschel",
+      "name": "Herschel",
+      "labels": {
+        "en": "Herschel",
+        "ar": "Herschel"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_jansport",
+      "name": "JanSport",
+      "labels": {
+        "en": "JanSport",
+        "ar": "JanSport"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_rayban",
+      "name": "Ray-Ban",
+      "labels": {
+        "en": "Ray-Ban",
+        "ar": "Ray-Ban"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_oakley",
+      "name": "Oakley",
+      "labels": {
+        "en": "Oakley",
+        "ar": "Oakley"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_belkin",
+      "name": "Belkin",
+      "labels": {
+        "en": "Belkin",
+        "ar": "Belkin"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_western_digital",
+      "name": "Western Digital",
+      "labels": {
+        "en": "Western Digital",
+        "ar": "Western Digital"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_seagate",
+      "name": "Seagate",
+      "labels": {
+        "en": "Seagate",
+        "ar": "Seagate"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_kingston",
+      "name": "Kingston",
+      "labels": {
+        "en": "Kingston",
+        "ar": "Kingston"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_sandisk",
+      "name": "SanDisk",
+      "labels": {
+        "en": "SanDisk",
+        "ar": "SanDisk"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_crucial",
+      "name": "Crucial",
+      "labels": {
+        "en": "Crucial",
+        "ar": "Crucial"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_casio",
+      "name": "Casio",
+      "labels": {
+        "en": "Casio",
+        "ar": "Casio"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_texas_instruments",
+      "name": "Texas Instruments",
+      "labels": {
+        "en": "Texas Instruments",
+        "ar": "Texas Instruments"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_triban",
+      "name": "Triban",
+      "labels": {
+        "en": "Triban",
+        "ar": "Triban"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_btwin",
+      "name": "B'Twin",
+      "labels": {
+        "en": "B'Twin",
+        "ar": "B'Twin"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_giant",
+      "name": "Giant",
+      "labels": {
+        "en": "Giant",
+        "ar": "Giant"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_trek",
+      "name": "Trek",
+      "labels": {
+        "en": "Trek",
+        "ar": "Trek"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_specialized",
+      "name": "Specialized",
+      "labels": {
+        "en": "Specialized",
+        "ar": "Specialized"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_merida",
+      "name": "Merida",
+      "labels": {
+        "en": "Merida",
+        "ar": "Merida"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_cannondale",
+      "name": "Cannondale",
+      "labels": {
+        "en": "Cannondale",
+        "ar": "Cannondale"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_asrock",
+      "name": "ASRock",
+      "labels": {
+        "en": "ASRock",
+        "ar": "ASRock"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_intel",
+      "name": "Intel",
+      "labels": {
+        "en": "Intel",
+        "ar": "Intel"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_amd",
+      "name": "AMD",
+      "labels": {
+        "en": "AMD",
+        "ar": "AMD"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nvidia",
+      "name": "NVIDIA",
+      "labels": {
+        "en": "NVIDIA",
+        "ar": "NVIDIA"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_evga",
+      "name": "EVGA",
+      "labels": {
+        "en": "EVGA",
+        "ar": "EVGA"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_cooler_master",
+      "name": "Cooler Master",
+      "labels": {
+        "en": "Cooler Master",
+        "ar": "Cooler Master"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "brand_nzxt",
+      "name": "NZXT",
+      "labels": {
+        "en": "NZXT",
+        "ar": "NZXT"
+      },
+      "status": "candidate",
+      "source": "legacy-catalog"
+    }
+  ],
+  "models": [
+    {
+      "id": "model_macbook_air_m1",
+      "brandId": "brand_apple",
+      "name": "MacBook Air (M1)",
+      "labels": {
+        "en": "MacBook Air (M1)",
+        "ar": "MacBook Air (M1)"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_macbook_air_m2",
+      "brandId": "brand_apple",
+      "name": "MacBook Air (M2)",
+      "labels": {
+        "en": "MacBook Air (M2)",
+        "ar": "MacBook Air (M2)"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_macbook_pro_m1",
+      "brandId": "brand_apple",
+      "name": "MacBook Pro (M1)",
+      "labels": {
+        "en": "MacBook Pro (M1)",
+        "ar": "MacBook Pro (M1)"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_macbook_pro_m2",
+      "brandId": "brand_apple",
+      "name": "MacBook Pro (M2)",
+      "labels": {
+        "en": "MacBook Pro (M2)",
+        "ar": "MacBook Pro (M2)"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_macbook_pro_14",
+      "brandId": "brand_apple",
+      "name": "MacBook Pro 14\"",
+      "labels": {
+        "en": "MacBook Pro 14\"",
+        "ar": "MacBook Pro 14\""
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_macbook_pro_16",
+      "brandId": "brand_apple",
+      "name": "MacBook Pro 16\"",
+      "labels": {
+        "en": "MacBook Pro 16\"",
+        "ar": "MacBook Pro 16\""
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_xps_13",
+      "brandId": "brand_dell",
+      "name": "XPS 13",
+      "labels": {
+        "en": "XPS 13",
+        "ar": "XPS 13"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_xps_15",
+      "brandId": "brand_dell",
+      "name": "XPS 15",
+      "labels": {
+        "en": "XPS 15",
+        "ar": "XPS 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_inspiron_15",
+      "brandId": "brand_dell",
+      "name": "Inspiron 15",
+      "labels": {
+        "en": "Inspiron 15",
+        "ar": "Inspiron 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_thinkpad_x1",
+      "brandId": "brand_lenovo",
+      "name": "ThinkPad X1",
+      "labels": {
+        "en": "ThinkPad X1",
+        "ar": "ThinkPad X1"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_thinkpad_x1_carbon",
+      "brandId": "brand_lenovo",
+      "name": "ThinkPad X1 Carbon",
+      "labels": {
+        "en": "ThinkPad X1 Carbon",
+        "ar": "ThinkPad X1 Carbon"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_ideapad_5",
+      "brandId": "brand_lenovo",
+      "name": "IdeaPad 5",
+      "labels": {
+        "en": "IdeaPad 5",
+        "ar": "IdeaPad 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_legion_5",
+      "brandId": "brand_lenovo",
+      "name": "Legion 5",
+      "labels": {
+        "en": "Legion 5",
+        "ar": "Legion 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_envy_13",
+      "brandId": "brand_hp",
+      "name": "Envy 13",
+      "labels": {
+        "en": "Envy 13",
+        "ar": "Envy 13"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_pavilion_15",
+      "brandId": "brand_hp",
+      "name": "Pavilion 15",
+      "labels": {
+        "en": "Pavilion 15",
+        "ar": "Pavilion 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_omen_16",
+      "brandId": "brand_hp",
+      "name": "OMEN 16",
+      "labels": {
+        "en": "OMEN 16",
+        "ar": "OMEN 16"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_zenbook_14",
+      "brandId": "brand_asus",
+      "name": "Zenbook 14",
+      "labels": {
+        "en": "Zenbook 14",
+        "ar": "Zenbook 14"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_rog_zephyrus",
+      "brandId": "brand_asus",
+      "name": "ROG Zephyrus",
+      "labels": {
+        "en": "ROG Zephyrus",
+        "ar": "ROG Zephyrus"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_rog_zephyrus_g14",
+      "brandId": "brand_asus",
+      "name": "ROG Zephyrus G14",
+      "labels": {
+        "en": "ROG Zephyrus G14",
+        "ar": "ROG Zephyrus G14"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_aspire_5",
+      "brandId": "brand_acer",
+      "name": "Aspire 5",
+      "labels": {
+        "en": "Aspire 5",
+        "ar": "Aspire 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_nitro_5",
+      "brandId": "brand_acer",
+      "name": "Nitro 5",
+      "labels": {
+        "en": "Nitro 5",
+        "ar": "Nitro 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_stealth_15",
+      "brandId": "brand_msi",
+      "name": "Stealth 15",
+      "labels": {
+        "en": "Stealth 15",
+        "ar": "Stealth 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_katana_15",
+      "brandId": "brand_msi",
+      "name": "Katana 15",
+      "labels": {
+        "en": "Katana 15",
+        "ar": "Katana 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_surface_laptop_5",
+      "brandId": "brand_microsoft",
+      "name": "Surface Laptop 5",
+      "labels": {
+        "en": "Surface Laptop 5",
+        "ar": "Surface Laptop 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_iphone_13",
+      "brandId": "brand_apple",
+      "name": "iPhone 13",
+      "labels": {
+        "en": "iPhone 13",
+        "ar": "iPhone 13"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_iphone_14",
+      "brandId": "brand_apple",
+      "name": "iPhone 14",
+      "labels": {
+        "en": "iPhone 14",
+        "ar": "iPhone 14"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_iphone_15",
+      "brandId": "brand_apple",
+      "name": "iPhone 15",
+      "labels": {
+        "en": "iPhone 15",
+        "ar": "iPhone 15"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_galaxy_s23",
+      "brandId": "brand_samsung",
+      "name": "Galaxy S23",
+      "labels": {
+        "en": "Galaxy S23",
+        "ar": "Galaxy S23"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_galaxy_s24",
+      "brandId": "brand_samsung",
+      "name": "Galaxy S24",
+      "labels": {
+        "en": "Galaxy S24",
+        "ar": "Galaxy S24"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_galaxy_a54",
+      "brandId": "brand_samsung",
+      "name": "Galaxy A54",
+      "labels": {
+        "en": "Galaxy A54",
+        "ar": "Galaxy A54"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_pixel_7",
+      "brandId": "brand_google",
+      "name": "Pixel 7",
+      "labels": {
+        "en": "Pixel 7",
+        "ar": "Pixel 7"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_pixel_8",
+      "brandId": "brand_google",
+      "name": "Pixel 8",
+      "labels": {
+        "en": "Pixel 8",
+        "ar": "Pixel 8"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_oneplus_11",
+      "brandId": "brand_oneplus",
+      "name": "OnePlus 11",
+      "labels": {
+        "en": "OnePlus 11",
+        "ar": "OnePlus 11"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_xiaomi_13",
+      "brandId": "brand_xiaomi",
+      "name": "Xiaomi 13",
+      "labels": {
+        "en": "Xiaomi 13",
+        "ar": "Xiaomi 13"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_redmi_note_12",
+      "brandId": "brand_xiaomi",
+      "name": "Redmi Note 12",
+      "labels": {
+        "en": "Redmi Note 12",
+        "ar": "Redmi Note 12"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_huawei_p50",
+      "brandId": "brand_huawei",
+      "name": "P50",
+      "labels": {
+        "en": "P50",
+        "ar": "P50"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_huawei_mate_50",
+      "brandId": "brand_huawei",
+      "name": "Mate 50",
+      "labels": {
+        "en": "Mate 50",
+        "ar": "Mate 50"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_ipad_10th",
+      "brandId": "brand_apple",
+      "name": "iPad (10th gen)",
+      "labels": {
+        "en": "iPad (10th gen)",
+        "ar": "iPad (10th gen)"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_ipad_air",
+      "brandId": "brand_apple",
+      "name": "iPad Air",
+      "labels": {
+        "en": "iPad Air",
+        "ar": "iPad Air"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_ipad_pro_11",
+      "brandId": "brand_apple",
+      "name": "iPad Pro 11\"",
+      "labels": {
+        "en": "iPad Pro 11\"",
+        "ar": "iPad Pro 11\""
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_galaxy_tab_s8",
+      "brandId": "brand_samsung",
+      "name": "Galaxy Tab S8",
+      "labels": {
+        "en": "Galaxy Tab S8",
+        "ar": "Galaxy Tab S8"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_galaxy_tab_s9",
+      "brandId": "brand_samsung",
+      "name": "Galaxy Tab S9",
+      "labels": {
+        "en": "Galaxy Tab S9",
+        "ar": "Galaxy Tab S9"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_ps5",
+      "brandId": "brand_sony",
+      "name": "PlayStation 5",
+      "labels": {
+        "en": "PlayStation 5",
+        "ar": "PlayStation 5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_xbox_series_x",
+      "brandId": "brand_microsoft",
+      "name": "Xbox Series X",
+      "labels": {
+        "en": "Xbox Series X",
+        "ar": "Xbox Series X"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_xbox_series_s",
+      "brandId": "brand_microsoft",
+      "name": "Xbox Series S",
+      "labels": {
+        "en": "Xbox Series S",
+        "ar": "Xbox Series S"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_nintendo_switch",
+      "brandId": "brand_nintendo",
+      "name": "Nintendo Switch",
+      "labels": {
+        "en": "Nintendo Switch",
+        "ar": "Nintendo Switch"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_canon_eos_r6",
+      "brandId": "brand_canon",
+      "name": "EOS R6",
+      "labels": {
+        "en": "EOS R6",
+        "ar": "EOS R6"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_nikon_z6",
+      "brandId": "brand_nikon",
+      "name": "Z6",
+      "labels": {
+        "en": "Z6",
+        "ar": "Z6"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_sony_a7_iii",
+      "brandId": "brand_sony",
+      "name": "Alpha a7 III",
+      "labels": {
+        "en": "Alpha a7 III",
+        "ar": "Alpha a7 III"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_fujifilm_xt4",
+      "brandId": "brand_fujifilm",
+      "name": "X-T4",
+      "labels": {
+        "en": "X-T4",
+        "ar": "X-T4"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_gopro_hero_12",
+      "brandId": "brand_gopro",
+      "name": "HERO12 Black",
+      "labels": {
+        "en": "HERO12 Black",
+        "ar": "HERO12 Black"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_dji_osmo_action",
+      "brandId": "brand_dji",
+      "name": "Osmo Action",
+      "labels": {
+        "en": "Osmo Action",
+        "ar": "Osmo Action"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_airpods_pro",
+      "brandId": "brand_apple",
+      "name": "AirPods Pro",
+      "labels": {
+        "en": "AirPods Pro",
+        "ar": "AirPods Pro"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_sony_wh_1000xm5",
+      "brandId": "brand_sony",
+      "name": "WH-1000XM5",
+      "labels": {
+        "en": "WH-1000XM5",
+        "ar": "WH-1000XM5"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_bose_qc45",
+      "brandId": "brand_bose",
+      "name": "QuietComfort 45",
+      "labels": {
+        "en": "QuietComfort 45",
+        "ar": "QuietComfort 45"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    },
+    {
+      "id": "model_jbl_flip_6",
+      "brandId": "brand_jbl",
+      "name": "Flip 6",
+      "labels": {
+        "en": "Flip 6",
+        "ar": "Flip 6"
+      },
+      "status": "candidate-review-required",
+      "source": "legacy-catalog"
+    }
+  ],
+  "brandDomains": [
+    {
+      "key": "generic",
+      "brandIds": [
+        "brand_generic",
+        "brand_other"
+      ]
+    },
+    {
+      "key": "smartphones",
+      "brandIds": [
+        "brand_apple",
+        "brand_samsung",
+        "brand_google",
+        "brand_oneplus",
+        "brand_xiaomi",
+        "brand_huawei",
+        "brand_honor",
+        "brand_nokia",
+        "brand_realme",
+        "brand_oppo",
+        "brand_vivo",
+        "brand_motorola",
+        "brand_sony",
+        "brand_infinix",
+        "brand_tecno"
+      ],
+      "modelIds": [
+        "model_iphone_13",
+        "model_iphone_14",
+        "model_iphone_15",
+        "model_galaxy_s23",
+        "model_galaxy_s24",
+        "model_galaxy_a54",
+        "model_pixel_7",
+        "model_pixel_8",
+        "model_oneplus_11",
+        "model_xiaomi_13",
+        "model_redmi_note_12",
+        "model_huawei_p50",
+        "model_huawei_mate_50"
+      ]
+    },
+    {
+      "key": "phones",
+      "brandIds": [
+        "brand_apple",
+        "brand_samsung",
+        "brand_google",
+        "brand_oneplus",
+        "brand_xiaomi",
+        "brand_huawei",
+        "brand_oppo",
+        "brand_vivo",
+        "brand_realme",
+        "brand_motorola",
+        "brand_nokia",
+        "brand_sony",
+        "brand_honor",
+        "brand_infinix",
+        "brand_tecno",
+        "brand_other"
+      ],
+      "modelIds": [
+        "model_iphone_13",
+        "model_iphone_14",
+        "model_iphone_15",
+        "model_galaxy_s23",
+        "model_galaxy_s24",
+        "model_galaxy_a54",
+        "model_pixel_7",
+        "model_pixel_8",
+        "model_oneplus_11",
+        "model_xiaomi_13",
+        "model_redmi_note_12",
+        "model_huawei_p50",
+        "model_huawei_mate_50"
+      ]
+    },
+    {
+      "key": "tablets",
+      "brandIds": [
+        "brand_apple",
+        "brand_samsung",
+        "brand_microsoft",
+        "brand_lenovo",
+        "brand_huawei",
+        "brand_amazon",
+        "brand_xiaomi"
+      ],
+      "modelIds": [
+        "model_ipad_10th",
+        "model_ipad_air",
+        "model_ipad_pro_11",
+        "model_galaxy_tab_s8",
+        "model_galaxy_tab_s9"
+      ]
+    },
+    {
+      "key": "laptops",
+      "brandIds": [
+        "brand_apple",
+        "brand_dell",
+        "brand_lenovo",
+        "brand_hp",
+        "brand_asus",
+        "brand_acer",
+        "brand_msi",
+        "brand_microsoft",
+        "brand_razer",
+        "brand_huawei"
+      ],
+      "modelIds": [
+        "model_macbook_air_m1",
+        "model_macbook_air_m2",
+        "model_macbook_pro_m1",
+        "model_macbook_pro_m2",
+        "model_macbook_pro_14",
+        "model_macbook_pro_16",
+        "model_xps_13",
+        "model_xps_15",
+        "model_inspiron_15",
+        "model_thinkpad_x1",
+        "model_thinkpad_x1_carbon",
+        "model_ideapad_5",
+        "model_legion_5",
+        "model_envy_13",
+        "model_pavilion_15",
+        "model_omen_16",
+        "model_zenbook_14",
+        "model_rog_zephyrus",
+        "model_rog_zephyrus_g14",
+        "model_aspire_5",
+        "model_nitro_5",
+        "model_stealth_15",
+        "model_katana_15",
+        "model_surface_laptop_5"
+      ]
+    },
+    {
+      "key": "computing",
+      "brandIds": [
+        "brand_apple",
+        "brand_dell",
+        "brand_lenovo",
+        "brand_hp",
+        "brand_asus",
+        "brand_acer",
+        "brand_msi",
+        "brand_microsoft",
+        "brand_samsung",
+        "brand_huawei",
+        "brand_razer",
+        "brand_lg",
+        "brand_gigabyte",
+        "brand_other"
+      ],
+      "modelIds": [
+        "model_macbook_air_m1",
+        "model_macbook_air_m2",
+        "model_macbook_pro_m1",
+        "model_macbook_pro_m2",
+        "model_macbook_pro_14",
+        "model_macbook_pro_16",
+        "model_xps_13",
+        "model_xps_15",
+        "model_inspiron_15",
+        "model_thinkpad_x1",
+        "model_thinkpad_x1_carbon",
+        "model_ideapad_5",
+        "model_legion_5",
+        "model_envy_13",
+        "model_pavilion_15",
+        "model_omen_16",
+        "model_zenbook_14",
+        "model_rog_zephyrus",
+        "model_rog_zephyrus_g14",
+        "model_aspire_5",
+        "model_nitro_5",
+        "model_stealth_15",
+        "model_katana_15",
+        "model_surface_laptop_5"
+      ]
+    },
+    {
+      "key": "televisions",
+      "brandIds": [
+        "brand_samsung",
+        "brand_lg",
+        "brand_sony",
+        "brand_tcl",
+        "brand_hisense",
+        "brand_panasonic",
+        "brand_philips",
+        "brand_sharp"
+      ]
+    },
+    {
+      "key": "gaming",
+      "brandIds": [
+        "brand_sony",
+        "brand_microsoft",
+        "brand_nintendo",
+        "brand_valve",
+        "brand_logitech",
+        "brand_razer",
+        "brand_steelseries",
+        "brand_corsair",
+        "brand_asus",
+        "brand_other"
+      ],
+      "modelIds": [
+        "model_ps5",
+        "model_xbox_series_x",
+        "model_xbox_series_s",
+        "model_nintendo_switch"
+      ]
+    },
+    {
+      "key": "cameras",
+      "brandIds": [
+        "brand_canon",
+        "brand_nikon",
+        "brand_sony",
+        "brand_fujifilm",
+        "brand_panasonic",
+        "brand_gopro",
+        "brand_dji",
+        "brand_other"
+      ],
+      "modelIds": [
+        "model_canon_eos_r6",
+        "model_nikon_z6",
+        "model_sony_a7_iii",
+        "model_fujifilm_xt4",
+        "model_gopro_hero_12",
+        "model_dji_osmo_action"
+      ]
+    },
+    {
+      "key": "drones",
+      "brandIds": [
+        "brand_dji",
+        "brand_autel",
+        "brand_parrot",
+        "brand_ryze"
+      ]
+    },
+    {
+      "key": "audio",
+      "brandIds": [
+        "brand_apple",
+        "brand_sony",
+        "brand_bose",
+        "brand_jbl",
+        "brand_samsung",
+        "brand_sennheiser",
+        "brand_beats",
+        "brand_anker",
+        "brand_marshall",
+        "brand_audio_technica",
+        "brand_skullcandy",
+        "brand_other"
+      ],
+      "modelIds": [
+        "model_airpods_pro",
+        "model_sony_wh_1000xm5",
+        "model_bose_qc45",
+        "model_jbl_flip_6"
+      ]
+    },
+    {
+      "key": "accessories_tech",
+      "brandIds": [
+        "brand_anker",
+        "brand_belkin",
+        "brand_logitech",
+        "brand_razer",
+        "brand_corsair",
+        "brand_steelseries",
+        "brand_samsung",
+        "brand_apple",
+        "brand_sony",
+        "brand_microsoft",
+        "brand_kingston",
+        "brand_sandisk",
+        "brand_western_digital",
+        "brand_seagate",
+        "brand_crucial",
+        "brand_other"
+      ]
+    },
+    {
+      "key": "home_entertainment",
+      "brandIds": [
+        "brand_samsung",
+        "brand_lg",
+        "brand_sony",
+        "brand_tcl",
+        "brand_hisense",
+        "brand_panasonic",
+        "brand_philips",
+        "brand_benq",
+        "brand_epson",
+        "brand_roku",
+        "brand_amazon",
+        "brand_google",
+        "brand_apple",
+        "brand_other"
+      ]
+    },
+    {
+      "key": "networking",
+      "brandIds": [
+        "brand_tp_link",
+        "brand_asus",
+        "brand_netgear",
+        "brand_linksys",
+        "brand_ubiquiti",
+        "brand_xiaomi",
+        "brand_huawei"
+      ]
+    },
+    {
+      "key": "smart_home",
+      "brandIds": [
+        "brand_philips_hue",
+        "brand_tp_link_tapo",
+        "brand_xiaomi",
+        "brand_aqara",
+        "brand_eufy",
+        "brand_ring",
+        "brand_google_nest",
+        "brand_amazon"
+      ]
+    },
+    {
+      "key": "printers",
+      "brandIds": [
+        "brand_hp",
+        "brand_canon",
+        "brand_epson",
+        "brand_brother"
+      ]
+    },
+    {
+      "key": "appliances_small",
+      "brandIds": [
+        "brand_moulinex",
+        "brand_tefal",
+        "brand_kenwood",
+        "brand_philips",
+        "brand_braun",
+        "brand_black_decker",
+        "brand_bosch",
+        "brand_panasonic",
+        "brand_ninja"
+      ]
+    },
+    {
+      "key": "appliances_large",
+      "brandIds": [
+        "brand_samsung",
+        "brand_lg",
+        "brand_bosch",
+        "brand_haier",
+        "brand_whirlpool",
+        "brand_hitachi",
+        "brand_electrolux",
+        "brand_midea",
+        "brand_gree"
+      ]
+    },
+    {
+      "key": "tools",
+      "brandIds": [
+        "brand_dewalt",
+        "brand_bosch",
+        "brand_black_decker",
+        "brand_stanley",
+        "brand_makita",
+        "brand_milwaukee",
+        "brand_dremel"
+      ]
+    },
+    {
+      "key": "shoes",
+      "brandIds": [
+        "brand_nike",
+        "brand_adidas",
+        "brand_puma",
+        "brand_reebok",
+        "brand_converse",
+        "brand_vans",
+        "brand_skechers",
+        "brand_new_balance",
+        "brand_under_armour",
+        "brand_asics",
+        "brand_jordan"
+      ]
+    },
+    {
+      "key": "calculators",
+      "brandIds": [
+        "brand_casio",
+        "brand_texas_instruments",
+        "brand_sharp"
+      ]
+    },
+    {
+      "key": "bicycles",
+      "brandIds": [
+        "brand_triban",
+        "brand_btwin",
+        "brand_giant",
+        "brand_trek",
+        "brand_specialized",
+        "brand_merida",
+        "brand_cannondale"
+      ]
+    },
+    {
+      "key": "pc_parts",
+      "brandIds": [
+        "brand_asus",
+        "brand_msi",
+        "brand_gigabyte",
+        "brand_asrock",
+        "brand_intel",
+        "brand_amd",
+        "brand_nvidia",
+        "brand_corsair",
+        "brand_kingston",
+        "brand_crucial",
+        "brand_samsung",
+        "brand_western_digital",
+        "brand_seagate",
+        "brand_evga",
+        "brand_cooler_master",
+        "brand_nzxt"
+      ]
+    },
+    {
+      "key": "bags_accessories",
+      "brandIds": [
+        "brand_samsonite",
+        "brand_herschel",
+        "brand_jansport",
+        "brand_nike",
+        "brand_adidas",
+        "brand_puma",
+        "brand_under_armour",
+        "brand_new_balance",
+        "brand_rayban",
+        "brand_oakley",
+        "brand_other"
+      ]
+    }
+  ],
+  "allowedByCategoryKey": [
+    {
+      "categoryKey": "smartphones",
+      "brandIds": [
+        "brand_apple",
+        "brand_samsung",
+        "brand_google",
+        "brand_oneplus",
+        "brand_xiaomi",
+        "brand_huawei",
+        "brand_honor",
+        "brand_nokia",
+        "brand_realme",
+        "brand_oppo",
+        "brand_vivo",
+        "brand_motorola",
+        "brand_sony",
+        "brand_infinix",
+        "brand_tecno"
+      ],
+      "modelIds": [
+        "model_iphone_13",
+        "model_iphone_14",
+        "model_iphone_15",
+        "model_galaxy_s23",
+        "model_galaxy_s24",
+        "model_galaxy_a54",
+        "model_pixel_7",
+        "model_pixel_8",
+        "model_oneplus_11",
+        "model_xiaomi_13",
+        "model_redmi_note_12",
+        "model_huawei_p50",
+        "model_huawei_mate_50"
+      ]
+    },
+    {
+      "categoryKey": "tablets",
+      "brandIds": [
+        "brand_apple",
+        "brand_samsung",
+        "brand_microsoft",
+        "brand_lenovo",
+        "brand_huawei",
+        "brand_amazon",
+        "brand_xiaomi"
+      ],
+      "modelIds": [
+        "model_ipad_10th",
+        "model_ipad_air",
+        "model_ipad_pro_11",
+        "model_galaxy_tab_s8",
+        "model_galaxy_tab_s9"
+      ]
+    },
+    {
+      "categoryKey": "laptops",
+      "brandIds": [
+        "brand_apple",
+        "brand_dell",
+        "brand_lenovo",
+        "brand_hp",
+        "brand_asus",
+        "brand_acer",
+        "brand_msi",
+        "brand_microsoft",
+        "brand_razer",
+        "brand_huawei"
+      ],
+      "modelIds": []
+    },
+    {
+      "categoryKey": "gaming-laptops",
+      "brandIds": [
+        "brand_asus",
+        "brand_msi",
+        "brand_dell",
+        "brand_lenovo",
+        "brand_hp",
+        "brand_acer",
+        "brand_razer",
+        "brand_gigabyte"
+      ],
+      "modelIds": []
+    }
+  ],
+  "categoryOverrides": [
+    {
+      "categoryKey": "smartphones",
+      "profileKey": "P_MOBILE_DEVICE",
+      "fieldOverrides": {
+        "storage_gb": {
+          "enum": [
+            "64",
+            "128",
+            "256",
+            "512",
+            "1024"
+          ]
+        },
+        "ram_gb": {
+          "enum": [
+            "4",
+            "6",
+            "8",
+            "12",
+            "16"
+          ]
+        }
+      }
+    },
+    {
+      "categoryKey": "tablets",
+      "profileKey": "P_MOBILE_DEVICE",
+      "fieldOverrides": {
+        "storage_gb": {
+          "enum": [
+            "32",
+            "64",
+            "128",
+            "256",
+            "512",
+            "1024"
+          ]
+        },
+        "ram_gb": {
+          "enum": [
+            "4",
+            "6",
+            "8",
+            "12",
+            "16"
+          ]
+        }
+      }
+    },
+    {
+      "categoryKey": "laptops",
+      "profileKey": "P_LAPTOP_COMPUTER",
+      "fieldOverrides": {
+        "cpu_family": {
+          "enum": [
+            "Intel Core i3",
+            "Intel Core i5",
+            "Intel Core i7",
+            "Intel Core i9",
+            "AMD Ryzen 3",
+            "AMD Ryzen 5",
+            "AMD Ryzen 7",
+            "AMD Ryzen 9",
+            "Apple M1",
+            "Apple M2",
+            "Apple M3",
+            "Apple M4"
+          ]
+        },
+        "ram_gb": {
+          "enum": [
+            "8",
+            "16",
+            "24",
+            "32",
+            "64"
+          ]
+        },
+        "storage_gb": {
+          "enum": [
+            "256",
+            "512",
+            "1024",
+            "2048",
+            "4096"
+          ]
+        }
+      }
+    }
+  ]
+}

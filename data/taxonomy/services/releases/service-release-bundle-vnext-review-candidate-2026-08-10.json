@@ -1,0 +1,51 @@
+{
+  "release": {
+    "id": "service-release-bundle-vnext-review-candidate-2026-08-10",
+    "version": "0.2.0-candidate.1",
+    "status": "candidate",
+    "domain": "services",
+    "generatedAt": "2026-08-10",
+    "source": "VNX1-D inert exact-four Services review candidate",
+    "activationRule": "Historical review validation only; not manifest-listed, owner-approved, published, runtime-resolvable, or selectable.",
+    "componentSummary": {
+      "taxonomyReleaseId": "service-taxonomy-vnext-composition-candidate-2026-08-10",
+      "gigSchemaReleaseId": "service-gig-schema-vnext-candidate-2026-08-10",
+      "briefSchemaReleaseId": "service-brief-schema-vnext-candidate-2026-08-10",
+      "availabilityReleaseId": "service-launch-availability-vnext-candidate-2026-08-10",
+      "componentCount": 4,
+      "ownerApproved": false,
+      "runtimeActive": false,
+      "publishReady": false
+    }
+  },
+  "components": {
+    "taxonomy": {
+      "id": "service-taxonomy-vnext-composition-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-composition-candidate-2026-08-10.json",
+      "sha256": "c064a8f3aa96621be33d06bec774375dc49dd2178c981d9f6c8c158e89c3d42e"
+    },
+    "gigSchema": {
+      "id": "service-gig-schema-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-vnext-candidate-2026-08-10.json",
+      "sha256": "a4a1ce3788d944ca1b5af1b30a328526b3ddd3e3777a928912e0f20663083d80"
+    },
+    "briefSchema": {
+      "id": "service-brief-schema-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-vnext-candidate-2026-08-10.json",
+      "sha256": "c396089ec79a19029e4dc3f79d77214fc072198bef216602a81d7786fd143db8"
+    },
+    "availability": {
+      "id": "service-launch-availability-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-vnext-candidate-2026-08-10.json",
+      "sha256": "51fd2b4e40c8c5526db94438093e0d9f927c6fe6a600fbaf7b82446a780b4aee"
+    }
+  }
+}

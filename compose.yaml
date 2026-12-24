@@ -1,0 +1,62 @@
+# JNBK V2 production DEPLOY contract (immutable image only — no build).
+#
+# Production architecture:
+#   Cloudflare -> Docker-managed nginx (jnbk-nginx, G0 lifecycle)
+#              -> jnbk-app:3000 on shared Docker network
+#
+# CANONICAL PRODUCTION ENV AUTHORITY: /srv/jnbk/config/jnbk.production.env
+# Do not inline secret values here. Compose does not rewrite `$` characters
+# inside env_file contents; secret values are safe.
+#
+# BUILD (separate step — never during promote):
+#   export JNBK_RELEASE_SHA=<immutable-sha>
+#   docker compose -f compose.build.yaml build
+#   OR: docker build -t jnbk/app:${JNBK_RELEASE_SHA} .
+#
+# DEPLOY/PROMOTE (must not rebuild):
+#   export JNBK_RELEASE_SHA=<same-immutable-sha>
+#   export JNBK_DOCKER_NETWORK=<shared-docker-network>
+#   docker compose up -d --no-build
+#
+# REQUIRED HOST VARIABLES:
+#   JNBK_RELEASE_SHA     — immutable image digest or tag (no default)
+#   JNBK_DOCKER_NETWORK  — pre-created Docker network shared with jnbk-nginx
+#   JNBK_APP_ENV_FILE    — optional override for controlled tooling/tests only;
+#                          MUST NOT be used to create a second production default
+
+name: jnbk
+
+services:
+  jnbk-app:
+    container_name: jnbk-app
+    image: jnbk/app:${JNBK_RELEASE_SHA}
+    restart: unless-stopped
+    init: true
+    expose:
+      - "3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+    env_file:
+      - path: ${JNBK_APP_ENV_FILE:-/srv/jnbk/config/jnbk.production.env}
+        required: true
+    healthcheck:
+      # Canonical trusted-proxy-aware probe (same contract as Dockerfile HEALTHCHECK).
+      test: ["CMD", "node", "/opt/jnbk/scripts/container-healthcheck.cjs"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+    networks:
+      - app_net
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+networks:
+  app_net:
+    # Pre-created on the host by G0. jnbk-nginx (separate compose/lifecycle) must
+    # attach to this same network so nginx can proxy to jnbk-app:3000.
+    name: ${JNBK_DOCKER_NETWORK}
+    external: true

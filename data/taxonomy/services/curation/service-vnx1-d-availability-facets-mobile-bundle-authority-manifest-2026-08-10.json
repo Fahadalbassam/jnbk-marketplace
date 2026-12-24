@@ -1,0 +1,236 @@
+{
+  "schema": "service-vnx1-d-availability-facets-mobile-bundle-authority-manifest/v1",
+  "release": {
+    "id": "service-vnx1-d-availability-facets-mobile-bundle-authority-manifest-2026-08-10",
+    "domain": "services",
+    "version": "0.1.0-candidate.1",
+    "status": "candidate",
+    "generatedAt": "2026-08-10",
+    "timezone": "Asia/Riyadh",
+    "ownerApproved": false,
+    "runtimeActive": false,
+    "publishReady": false
+  },
+  "pinnedInputAuthorities": {
+    "structureCandidate": {
+      "id": "service-taxonomy-vnext-structure-candidate-2026-08-06-2",
+      "version": "0.2.0-candidate.2",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-structure-candidate-2026-08-06-2.json",
+      "sha256": "f2a16c44dc8307c79e063d789ce16f8d98b1769e41e3a581e96c8ca23baeb6b6"
+    },
+    "b2bVocabularyCandidate": {
+      "id": "service-vocabularies-vnext-semantic-candidate-2026-08-09-2",
+      "version": "0.2.0-candidate.2",
+      "artifactPath": "data/taxonomy/services/curation/service-vocabularies-vnext-semantic-candidate-2026-08-09-2.json",
+      "sha256": "fd713f4185c3975363b138576eba5a17bae9de4e09447c1da6ff3c9d5ba2a99e"
+    },
+    "b2bMigrationCandidate": {
+      "id": "service-vocabulary-source-migration-vnext-semantic-candidate-2026-08-09-2",
+      "version": "0.2.0-candidate.2",
+      "artifactPath": "data/taxonomy/services/curation/service-vocabulary-source-migration-vnext-semantic-candidate-2026-08-09-2.json",
+      "sha256": "da9090563fd48f34b1b6c3aac3b950974464bd14ed6a4c06ad082c20e518ede1"
+    },
+    "b2bAuthorityManifest": {
+      "id": "service-vocabulary-b2b-composition-authority-manifest-2026-08-09-2",
+      "version": "0.2.0-candidate.2",
+      "artifactPath": "data/taxonomy/services/curation/service-vocabulary-b2b-composition-authority-manifest-2026-08-09-2.json",
+      "sha256": "95db897be55802f892316233c4951e9e951126b0aa72f72debce24b980dfc0aa"
+    },
+    "leafExpansionAuthority": {
+      "id": "service-gig-brief-vnext-leaf-expansion-candidate-2026-08-10",
+      "version": "0.1.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/curation/service-gig-brief-vnext-leaf-expansion-candidate-2026-08-10.json",
+      "sha256": "cb89dcce5b204424e51c6efc7671b2636c4f6c24a456dffaa9ab6c21f7522fda"
+    },
+    "gigSchemaCandidate": {
+      "id": "service-gig-schema-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-vnext-candidate-2026-08-10.json",
+      "sha256": "a4a1ce3788d944ca1b5af1b30a328526b3ddd3e3777a928912e0f20663083d80"
+    },
+    "briefSchemaCandidate": {
+      "id": "service-brief-schema-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-vnext-candidate-2026-08-10.json",
+      "sha256": "c396089ec79a19029e4dc3f79d77214fc072198bef216602a81d7786fd143db8"
+    },
+    "vnx1CAuthorityManifest": {
+      "id": "service-vnx1-c-gig-brief-authority-manifest-2026-08-10",
+      "version": "0.1.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/curation/service-vnx1-c-gig-brief-authority-manifest-2026-08-10.json",
+      "sha256": "272b522cf7f722d3f8b2da8d672413e5d3153b1498ecc97e846b81fc270c4b7b"
+    },
+    "legacyAvailabilityCandidate": {
+      "id": "service-launch-availability-review-candidate-2026-08-05-3",
+      "version": "0.1.0-candidate.3",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-review-candidate-2026-08-05-3.json",
+      "sha256": "d4a7d73b791d09e47b50435a282bd27c896e7d3fb76b9e05b65e02c08890d6cd"
+    }
+  },
+  "outputAuthorities": {
+    "taxonomyComponent": {
+      "id": "service-taxonomy-vnext-composition-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-composition-candidate-2026-08-10.json",
+      "sha256": "c064a8f3aa96621be33d06bec774375dc49dd2178c981d9f6c8c158e89c3d42e"
+    },
+    "availability": {
+      "id": "service-launch-availability-vnext-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-vnext-candidate-2026-08-10.json",
+      "sha256": "51fd2b4e40c8c5526db94438093e0d9f927c6fe6a600fbaf7b82446a780b4aee"
+    },
+    "facets": {
+      "id": "service-public-facets-vnext-candidate-2026-08-10",
+      "version": "0.1.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/curation/service-public-facets-vnext-candidate-2026-08-10.json",
+      "sha256": "1ef070ff26480b5a27715d2c3cec2bdd89fd5517a446b3bf2a02b1bcfcf45ad4"
+    },
+    "mobileExport": {
+      "id": "service-taxonomy-vnext-mobile-development-candidate-2026-08-10",
+      "version": "0.1.0-candidate.1",
+      "artifactPath": "data/taxonomy/mobile/service-taxonomy-vnext-mobile-development-candidate-2026-08-10.json",
+      "sha256": "3cb6018d7c0d6e9336d4776a3de53599daedd707cc8e69755a9e49bf5af9569f"
+    },
+    "reviewBundle": {
+      "id": "service-release-bundle-vnext-review-candidate-2026-08-10",
+      "version": "0.2.0-candidate.1",
+      "artifactPath": "data/taxonomy/services/releases/service-release-bundle-vnext-review-candidate-2026-08-10.json",
+      "sha256": "f34acb2fc311b1c559dff03e816d8f136ecc826f312f29e88ddc90c29fd1f147"
+    }
+  },
+  "compositionContract": {
+    "leafSetRule": "STRUCTURE_EQUALS_EXPANSION_EQUALS_GIG_EQUALS_BRIEF_EQUALS_AVAILABILITY_EQUALS_FACETS_EQUALS_MOBILE",
+    "leafSetsEqual": true,
+    "rootOrGroupSpecCount": 0,
+    "orphanSpecCount": 0,
+    "mobileAuthoritySetEqual": true,
+    "bundleComponentNames": [
+      "taxonomy",
+      "gigSchema",
+      "briefSchema",
+      "availability"
+    ],
+    "bundleComponentCount": 4,
+    "bundleComponentRefs": {
+      "taxonomy": {
+        "id": "service-taxonomy-vnext-composition-candidate-2026-08-10",
+        "version": "0.2.0-candidate.1",
+        "status": "candidate",
+        "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-composition-candidate-2026-08-10.json",
+        "sha256": "c064a8f3aa96621be33d06bec774375dc49dd2178c981d9f6c8c158e89c3d42e"
+      },
+      "gigSchema": {
+        "id": "service-gig-schema-vnext-candidate-2026-08-10",
+        "version": "0.2.0-candidate.1",
+        "status": "candidate",
+        "artifactPath": "data/taxonomy/services/releases/service-gig-schema-vnext-candidate-2026-08-10.json",
+        "sha256": "a4a1ce3788d944ca1b5af1b30a328526b3ddd3e3777a928912e0f20663083d80"
+      },
+      "briefSchema": {
+        "id": "service-brief-schema-vnext-candidate-2026-08-10",
+        "version": "0.2.0-candidate.1",
+        "status": "candidate",
+        "artifactPath": "data/taxonomy/services/releases/service-brief-schema-vnext-candidate-2026-08-10.json",
+        "sha256": "c396089ec79a19029e4dc3f79d77214fc072198bef216602a81d7786fd143db8"
+      },
+      "availability": {
+        "id": "service-launch-availability-vnext-candidate-2026-08-10",
+        "version": "0.2.0-candidate.1",
+        "status": "candidate",
+        "artifactPath": "data/taxonomy/services/releases/service-launch-availability-vnext-candidate-2026-08-10.json",
+        "sha256": "51fd2b4e40c8c5526db94438093e0d9f927c6fe6a600fbaf7b82446a780b4aee"
+      }
+    },
+    "facetsAreBundleComponent": false,
+    "mobileExportIsBundleComponent": false,
+    "vocabularyIsBundleComponent": false,
+    "runtimeManifestRegistration": false,
+    "pointerMovement": false,
+    "runtimeReachable": false,
+    "applicationImportClosure": false,
+    "publicRouteImportClosure": false,
+    "curationImportBoundary": "PASS",
+    "ownerApproved": false,
+    "publishReady": false
+  },
+  "pointerGuard": {
+    "bundleManifest": {
+      "artifactPath": "data/taxonomy/services/service-release-bundle.release-manifest.json",
+      "sha256": "de617c24960ebd5e69690bd5c8ad3a12cd1eda3af5d64f2ee180abbe6df5aa17",
+      "currentReviewId": "service-release-bundle-review-candidate-2026-08-06",
+      "currentPublishedId": null
+    },
+    "reviewBundle": {
+      "artifactPath": "data/taxonomy/services/releases/service-release-bundle-review-candidate-2026-08-06.json",
+      "sha256": "12eafacd6eee96d8032c5723c3aadd4624f2b9c052be93b983f8c6d7c49874ba",
+      "id": "service-release-bundle-review-candidate-2026-08-06"
+    },
+    "taxonomyManifest": {
+      "artifactPath": "data/taxonomy/services/service-taxonomy.release-manifest.json",
+      "sha256": "63013dd1285268e9c1cf2d20102488c6346d45ee166bccc65a3dae392933bfa9",
+      "currentReviewId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "currentPublishedId": null
+    },
+    "gigManifest": {
+      "artifactPath": "data/taxonomy/services/service-gig-schema.release-manifest.json",
+      "sha256": "149539cc27cdc5fa9e41ddc483f90aefb11c104b165d21e5a460ec709a305480",
+      "currentReviewId": "service-gig-schema-legacy-candidate-2026-08-01",
+      "currentPublishedId": null
+    },
+    "briefManifest": {
+      "artifactPath": "data/taxonomy/services/service-brief-schema.release-manifest.json",
+      "sha256": "44278d57e604f4b2768e862c6d65fd66b23c18b0bfe4aa41041130ed6bd619b8",
+      "currentReviewId": "service-brief-schema-arabic-editorial-candidate-2026-08-05",
+      "currentPublishedId": null
+    },
+    "availabilityManifest": {
+      "artifactPath": "data/taxonomy/services/service-launch-availability.release-manifest.json",
+      "sha256": "0b5dab581ea1f7e25a1c72374a311e09db7c7e1531d38495682d044d43350ab9",
+      "currentReviewId": "service-launch-availability-review-candidate-2026-08-05-3",
+      "currentPublishedId": null
+    },
+    "currentManifestBytesUnchanged": true,
+    "currentReviewPointersUnchanged": true,
+    "currentPublishedPointersAbsent": true
+  },
+  "securityReview": {
+    "exactKeyValidation": true,
+    "prototypeDollarDottedKeyRejection": true,
+    "clientBriefLeakage": false,
+    "credentialEvidenceLeakage": false,
+    "contactPaymentLeakage": false,
+    "rawStorageLeakage": false,
+    "routesImplemented": false,
+    "indexesDefined": false,
+    "indexesApplied": false,
+    "runtimeImportsAdded": false,
+    "applicationImportsAdded": false,
+    "publicRouteImportsAdded": false
+  },
+  "summary": {
+    "nodeCount": 198,
+    "rootCount": 14,
+    "groupCount": 48,
+    "selectableLeafCount": 136,
+    "gigSpecCount": 136,
+    "briefSpecCount": 136,
+    "rootOrGroupSpecCount": 0,
+    "orphanSpecCount": 0,
+    "availabilityCoverage": "136/136",
+    "facetLeafCoverage": "136/136",
+    "mobileNodeCount": 198,
+    "safetyReviewCount": 42,
+    "credentialEvidenceReviewCount": 27,
+    "arabicEditorialFieldCount": 129,
+    "arabicOwnerApprovedFieldCount": 0,
+    "b2bDeferredSourceCount": 65,
+    "b2bDeferredPromotedCount": 0,
+    "taxonomyRegistryCount": 12,
+    "semanticRelationshipCount": 92,
+    "semanticRelationshipRetirementCount": 1,
+    "ownerApproved": false,
+    "runtimeActive": false,
+    "publishReady": false
+  }
+}

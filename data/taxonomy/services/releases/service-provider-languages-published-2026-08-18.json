@@ -1,0 +1,143 @@
+{
+  "schema": "service-provider-languages-published/v1",
+  "release": {
+    "id": "service-provider-languages-published-2026-08-18",
+    "domain": "services",
+    "version": "1.0.0",
+    "status": "published",
+    "generatedAt": "2026-08-18",
+    "timezone": "Asia/Riyadh",
+    "ownerApproved": true,
+    "runtimeActive": true,
+    "currentPublished": true,
+    "predecessorId": "service-provider-languages-vnext-candidate-2026-08-17",
+    "predecessorSha256": "1a90361f6a1b241f84f39a808c6d4c611f911f47fa19ef0837b21fb472d6c66d",
+    "note": "Published provider spoken-language authority. Provider runtime resolves language codes and labels from this artifact only; free-text language input is rejected."
+  },
+  "languages": [
+    {
+      "iso639_1": "ar",
+      "naturalLanguageId": "natural-language.arabic",
+      "labels": {
+        "en": "Arabic",
+        "ar": "العربية"
+      }
+    },
+    {
+      "iso639_1": "en",
+      "naturalLanguageId": "natural-language.english",
+      "labels": {
+        "en": "English",
+        "ar": "الإنجليزية"
+      }
+    },
+    {
+      "iso639_1": "fa",
+      "naturalLanguageId": "natural-language.persian",
+      "labels": {
+        "en": "Persian",
+        "ar": "الفارسية"
+      }
+    },
+    {
+      "iso639_1": "ur",
+      "naturalLanguageId": "natural-language.urdu",
+      "labels": {
+        "en": "Urdu",
+        "ar": "الأردية"
+      }
+    },
+    {
+      "iso639_1": "hi",
+      "naturalLanguageId": "natural-language.hindi",
+      "labels": {
+        "en": "Hindi",
+        "ar": "الهندية"
+      }
+    },
+    {
+      "iso639_1": "bn",
+      "naturalLanguageId": "natural-language.bengali",
+      "labels": {
+        "en": "Bengali",
+        "ar": "البنغالية"
+      }
+    },
+    {
+      "iso639_1": "id",
+      "naturalLanguageId": "natural-language.indonesian",
+      "labels": {
+        "en": "Indonesian",
+        "ar": "الإندونيسية"
+      }
+    },
+    {
+      "iso639_1": "fr",
+      "naturalLanguageId": "natural-language.french",
+      "labels": {
+        "en": "French",
+        "ar": "الفرنسية"
+      }
+    },
+    {
+      "iso639_1": "de",
+      "naturalLanguageId": "natural-language.german",
+      "labels": {
+        "en": "German",
+        "ar": "الألمانية"
+      }
+    },
+    {
+      "iso639_1": "es",
+      "naturalLanguageId": "natural-language.spanish",
+      "labels": {
+        "en": "Spanish",
+        "ar": "الإسبانية"
+      }
+    },
+    {
+      "iso639_1": "it",
+      "naturalLanguageId": "natural-language.italian",
+      "labels": {
+        "en": "Italian",
+        "ar": "الإيطالية"
+      }
+    },
+    {
+      "iso639_1": "tr",
+      "naturalLanguageId": "natural-language.turkish",
+      "labels": {
+        "en": "Turkish",
+        "ar": "التركية"
+      }
+    },
+    {
+      "iso639_1": "zh",
+      "naturalLanguageId": "natural-language.chinese",
+      "labels": {
+        "en": "Chinese",
+        "ar": "الصينية"
+      }
+    },
+    {
+      "iso639_1": "ja",
+      "naturalLanguageId": "natural-language.japanese",
+      "labels": {
+        "en": "Japanese",
+        "ar": "اليابانية"
+      }
+    },
+    {
+      "iso639_1": "ko",
+      "naturalLanguageId": "natural-language.korean",
+      "labels": {
+        "en": "Korean",
+        "ar": "الكورية"
+      }
+    }
+  ],
+  "summary": {
+    "languageCount": 15,
+    "standard": "ISO-639-1"
+  }
+}

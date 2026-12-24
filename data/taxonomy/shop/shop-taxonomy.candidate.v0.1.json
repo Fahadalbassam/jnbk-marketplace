@@ -1,0 +1,2835 @@
+{
+  "release": {
+    "id": "shop-taxonomy-legacy-core-candidate-2026-07-30",
+    "domain": "shop",
+    "version": "0.1.0-candidate.1",
+    "status": "candidate",
+    "generatedAt": "2026-07-30",
+    "source": "JNBK.SA-JNBKsa legacy taxonomy.v1.json",
+    "activationRule": "Not public or publishable until an approved immutable release is created."
+  },
+  "currency": "SAR",
+  "roots": [
+    "electronics",
+    "home-living",
+    "fashion",
+    "books-stationery",
+    "sports-outdoors"
+  ],
+  "categories": [
+    {
+      "key": "electronics",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Electronics",
+        "ar": "إلكترونيات"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "home-living",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Home & Living",
+        "ar": "المنزل والمعيشة"
+      },
+      "sort": 20,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "fashion",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Fashion",
+        "ar": "الأزياء"
+      },
+      "sort": 30,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "books-stationery",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Books & Stationery",
+        "ar": "الكتب والقرطاسية"
+      },
+      "sort": 40,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "sports-outdoors",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Sports & Outdoors",
+        "ar": "الرياضة والهواء الطلق"
+      },
+      "sort": 50,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "books",
+      "parentKey": "books-stationery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Books",
+        "ar": "كتب"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "fitness",
+      "parentKey": "sports-outdoors",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Fitness",
+        "ar": "لياقة"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "furniture",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Furniture",
+        "ar": "الأثاث"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mobiles-tablets",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Mobiles & Tablets",
+        "ar": "الجوالات والأجهزة اللوحية"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "womens-fashion",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Women's Fashion",
+        "ar": "أزياء نسائية"
+      },
+      "sort": 10,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "computers",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Computers",
+        "ar": "الكمبيوتر"
+      },
+      "sort": 20,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cycling",
+      "parentKey": "sports-outdoors",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cycling",
+        "ar": "دراجات"
+      },
+      "sort": 20,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mens-fashion",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Men's Fashion",
+        "ar": "أزياء رجالية"
+      },
+      "sort": 20,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "stationery",
+      "parentKey": "books-stationery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Stationery",
+        "ar": "قرطاسية"
+      },
+      "sort": 20,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "kitchen-dining",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Kitchen & Dining",
+        "ar": "المطبخ والطعام"
+      },
+      "sort": 30,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "office-supplies",
+      "parentKey": "books-stationery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Office Supplies",
+        "ar": "مستلزمات مكتبية"
+      },
+      "sort": 30,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "shoes",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Shoes",
+        "ar": "أحذية"
+      },
+      "sort": 30,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "tv-home-entertainment",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "TVs & Home Entertainment",
+        "ar": "التلفزيونات والترفيه المنزلي"
+      },
+      "sort": 30,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "bags-accessories",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Bags & Accessories",
+        "ar": "شنط وإكسسوارات"
+      },
+      "sort": 40,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "gaming",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Gaming",
+        "ar": "الألعاب"
+      },
+      "sort": 40,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "small-appliances",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Small Appliances",
+        "ar": "أجهزة منزلية صغيرة"
+      },
+      "sort": 40,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "audio",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Audio",
+        "ar": "الصوتيات"
+      },
+      "sort": 50,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "large-appliances",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Large Appliances",
+        "ar": "أجهزة منزلية كبيرة"
+      },
+      "sort": 50,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "watches-jewelry",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Watches & Jewelry",
+        "ar": "ساعات ومجوهرات"
+      },
+      "sort": 50,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "bedding-linen",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Bedding & Linen",
+        "ar": "المفارش والبياضات"
+      },
+      "sort": 60,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cameras-drones",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cameras & Drones",
+        "ar": "الكاميرات والدرون"
+      },
+      "sort": 60,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "networking-smart-home",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Networking & Smart Home",
+        "ar": "الشبكات والبيت الذكي"
+      },
+      "sort": 70,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "storage-organization",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Storage & Organization",
+        "ar": "التخزين والتنظيم"
+      },
+      "sort": 70,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cleaning-laundry",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cleaning & Laundry",
+        "ar": "التنظيف والغسيل"
+      },
+      "sort": 80,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "printers-office",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Printers & Office",
+        "ar": "الطابعات والمكتب"
+      },
+      "sort": 80,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "accessories-components",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Accessories & Components",
+        "ar": "الاكسسوارات والمكونات"
+      },
+      "sort": 90,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "home-decor",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Home Decor",
+        "ar": "ديكور المنزل"
+      },
+      "sort": 100,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "tools-diy",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Tools & DIY",
+        "ar": "الأدوات والأعمال اليدوية"
+      },
+      "sort": 110,
+      "isLeaf": false,
+      "selectable": false,
+      "aspectProfileKey": null,
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "backpacks",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Backpacks",
+        "ar": "حقائب ظهر"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BAGS_ACCESSORIES",
+      "brandDomainKey": "bags_accessories",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "bedding-sets",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bedding Sets",
+        "ar": "أطقم سرير"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BEDDING_LINEN",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "bicycles",
+      "parentKey": "cycling",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bicycles",
+        "ar": "دراجات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BICYCLES",
+      "brandDomainKey": "bicycles",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "chargers-adapters",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Chargers & Adapters",
+        "ar": "شواحن ومحولات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cleaning-supplies",
+      "parentKey": "cleaning-laundry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cleaning Supplies",
+        "ar": "مواد تنظيف"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CONSUMABLES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "consoles",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Consoles",
+        "ar": "أجهزة ألعاب"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_DEVICE",
+      "brandDomainKey": "gaming",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cookware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cookware",
+        "ar": "أواني طبخ"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOUSEWARES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "dumbbells-weights",
+      "parentKey": "fitness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dumbbells & Weights",
+        "ar": "أثقال ودمبل"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FITNESS_EQUIPMENT",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "laptops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Laptops",
+        "ar": "لابتوبات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LAPTOP_COMPUTER",
+      "brandDomainKey": "laptops",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mens-clothing",
+      "parentKey": "mens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Clothing",
+        "ar": "ملابس رجالية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CLOTHING",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "microwaves",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Microwaves",
+        "ar": "ميكروويف"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mirrorless-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mirrorless Cameras",
+        "ar": "كاميرات ميرورليس"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CAMERA",
+      "brandDomainKey": "cameras",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "notebooks-planners",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Notebooks & Planners",
+        "ar": "دفاتر ومخططات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STATIONERY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "paper",
+      "parentKey": "office-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Paper",
+        "ar": "ورق"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STATIONERY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "power-tools",
+      "parentKey": "tools-diy",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Power Tools",
+        "ar": "أدوات كهربائية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_TOOLS_DYI",
+      "brandDomainKey": "tools",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "printers",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Printers",
+        "ar": "طابعات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_PRINTER_OFFICE",
+      "brandDomainKey": "printers",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "refrigerators-freezers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Refrigerators & Freezers",
+        "ar": "ثلاجات وفريزرات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LARGE_APPLIANCE",
+      "brandDomainKey": "appliances_large",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "routers",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Routers",
+        "ar": "راوترات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_NETWORKING_DEVICE",
+      "brandDomainKey": "networking",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "smartphones",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smartphones",
+        "ar": "هواتف ذكية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_MOBILE_DEVICE",
+      "brandDomainKey": "smartphones",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "sneakers",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sneakers",
+        "ar": "سنيكرز"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SHOES",
+      "brandDomainKey": "shoes",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "sofas-seating",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sofas & Seating",
+        "ar": "كنب وجلسات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "storage-boxes-bins",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Storage Boxes & Bins",
+        "ar": "صناديق تخزين"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STORAGE_ORG",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "televisions",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Televisions",
+        "ar": "تلفزيونات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_TV_DISPLAY",
+      "brandDomainKey": "televisions",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "textbooks",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Textbooks",
+        "ar": "كتب جامعية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BOOKS",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "true-wireless-earbuds",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "True Wireless Earbuds",
+        "ar": "سماعات لاسلكية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_AUDIO_DEVICE",
+      "brandDomainKey": "audio",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "wall-art-frames",
+      "parentKey": "home-decor",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wall Art & Frames",
+        "ar": "لوحات وإطارات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOME_DECOR",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "watches",
+      "parentKey": "watches-jewelry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Watches",
+        "ar": "ساعات"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_WATCHES_JEWELRY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "womens-clothing",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Clothing",
+        "ar": "ملابس نسائية"
+      },
+      "sort": 10,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CLOTHING",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "abayas-modest",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Abayas & Modest Wear",
+        "ar": "عبايات وملابس محتشمة"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CLOTHING_MODEST",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "air-fryers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Air Fryers",
+        "ar": "قلايات هوائية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "beds-mattresses",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Beds & Mattresses",
+        "ar": "أسرة ومراتب"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "binders-folders",
+      "parentKey": "office-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Binders & Folders",
+        "ar": "ملفات ومجلدات"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STATIONERY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "cables",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cables",
+        "ar": "كوابل"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "closet-organizers",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Closet Organizers",
+        "ar": "منظمات دولاب"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STORAGE_ORG",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "console-games",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Console Games",
+        "ar": "ألعاب أجهزة"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CONSOLE_GAME",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "dinnerware-serveware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dinnerware & Serveware",
+        "ar": "أطقم وتقديم"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOUSEWARES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "dslr-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "DSLR Cameras",
+        "ar": "كاميرات DSLR"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CAMERA",
+      "brandDomainKey": "cameras",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "gaming-laptops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Gaming Laptops",
+        "ar": "لابتوبات ألعاب"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LAPTOP_COMPUTER",
+      "brandDomainKey": "laptops",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "hand-tools",
+      "parentKey": "tools-diy",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Hand Tools",
+        "ar": "أدوات يدوية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_TOOLS_DYI",
+      "brandDomainKey": "tools",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "handbags",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Handbags",
+        "ar": "شنط يد"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BAGS_ACCESSORIES",
+      "brandDomainKey": "bags_accessories",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "headphones",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Headphones",
+        "ar": "سماعات رأس"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_AUDIO_DEVICE",
+      "brandDomainKey": "audio",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "jewelry",
+      "parentKey": "watches-jewelry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Jewelry",
+        "ar": "مجوهرات"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_WATCHES_JEWELRY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mens-activewear",
+      "parentKey": "mens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Activewear",
+        "ar": "ملابس رياضية رجالية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CLOTHING",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mens-shoes",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Shoes",
+        "ar": "أحذية رجالية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SHOES",
+      "brandDomainKey": "shoes",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mesh-systems",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mesh Systems",
+        "ar": "شبكات Mesh"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_NETWORKING_DEVICE",
+      "brandDomainKey": "networking",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "mops-brooms",
+      "parentKey": "cleaning-laundry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mops & Brooms",
+        "ar": "مماسح ومكانس"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CONSUMABLES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "pens-pencils",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pens & Pencils",
+        "ar": "أقلام"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STATIONERY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "pillows-duvets",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pillows & Duvets",
+        "ar": "مخدات ولحافات"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BEDDING_LINEN",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "projectors",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Projectors",
+        "ar": "بروجكترات"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_PROJECTOR",
+      "brandDomainKey": "home_entertainment",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "rugs-carpets",
+      "parentKey": "home-decor",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Rugs & Carpets",
+        "ar": "سجاد"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOME_DECOR",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "scanners",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Scanners",
+        "ar": "ماسحات ضوئية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_PRINTER_OFFICE",
+      "brandDomainKey": "printers",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "study-guides",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Study Guides",
+        "ar": "ملخصات ودلائل مذاكرة"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BOOKS",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "tablets",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Tablets",
+        "ar": "أجهزة لوحية"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_MOBILE_DEVICE",
+      "brandDomainKey": "tablets",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "washing-machines-dryers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Washing Machines & Dryers",
+        "ar": "غسالات ونشافات"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LARGE_APPLIANCE",
+      "brandDomainKey": "appliances_large",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "yoga-mats",
+      "parentKey": "fitness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Yoga Mats",
+        "ar": "حصائر يوغا"
+      },
+      "sort": 20,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FITNESS_EQUIPMENT",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "action-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Action Cameras",
+        "ar": "كاميرات أكشن"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CAMERA",
+      "brandDomainKey": "cameras",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "art-supplies",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Art Supplies",
+        "ar": "أدوات رسم"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STATIONERY",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "blenders-mixers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Blenders & Mixers",
+        "ar": "خلاطات ومضارب"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "controllers-accessories",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Controllers & Accessories",
+        "ar": "يد التحكم والملحقات"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "curtains-blinds",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Curtains & Blinds",
+        "ar": "ستائر وستائر رول"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BEDDING_LINEN",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "desktops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Desktops",
+        "ar": "أجهزة مكتبية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_DESKTOP_COMPUTER",
+      "brandDomainKey": "laptops",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "dishwashers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dishwashers",
+        "ar": "غسالات صحون"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LARGE_APPLIANCE",
+      "brandDomainKey": "appliances_large",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "drinkware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Drinkware",
+        "ar": "أكواب ومشروبات"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOUSEWARES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "fiction",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Fiction",
+        "ar": "روايات"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BOOKS",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "power-banks",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Power Banks",
+        "ar": "باور بانك"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "printer-ink-toner",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Printer Ink & Toner",
+        "ar": "حبر وتونر"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_PRINTER_CONSUMABLE",
+      "brandDomainKey": "printers",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "shoe-racks",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shoe Racks",
+        "ar": "رفوف أحذية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STORAGE_ORG",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "smart-security-cameras",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smart Security Cameras",
+        "ar": "كاميرات مراقبة ذكية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMART_SECURITY",
+      "brandDomainKey": "smart_home",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "smartwatches",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smartwatches",
+        "ar": "ساعات ذكية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_DEVICE",
+      "brandDomainKey": "smartphones",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "speakers",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Speakers",
+        "ar": "سماعات"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_AUDIO_DEVICE",
+      "brandDomainKey": "audio",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "streaming-devices",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Streaming Devices",
+        "ar": "أجهزة بث"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_STREAMING_DEVICE",
+      "brandDomainKey": "home_entertainment",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "wallets",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wallets",
+        "ar": "محافظ"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BAGS_ACCESSORIES",
+      "brandDomainKey": "bags_accessories",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "wardrobes-closets",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wardrobes & Closets",
+        "ar": "دواليب وخزائن"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "womens-activewear",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Activewear",
+        "ar": "ملابس رياضية نسائية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CLOTHING",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "womens-shoes",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Shoes",
+        "ar": "أحذية نسائية"
+      },
+      "sort": 30,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SHOES",
+      "brandDomainKey": "shoes",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "calculators",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Calculators",
+        "ar": "آلات حاسبة"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_CALCULATORS",
+      "brandDomainKey": "calculators",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "drones",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Drones",
+        "ar": "درون"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_DRONE",
+      "brandDomainKey": "drones",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "kettles",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Kettles",
+        "ar": "غلايات"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "kitchen-tools-utensils",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Kitchen Tools & Utensils",
+        "ar": "أدوات مطبخ"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOUSEWARES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "microphones",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Microphones",
+        "ar": "مايكروفونات"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_AUDIO_DEVICE",
+      "brandDomainKey": "audio",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "monitors",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Monitors",
+        "ar": "شاشات"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_TV_DISPLAY",
+      "brandDomainKey": "televisions",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "non-fiction",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Non-fiction",
+        "ar": "كتب غير روائية"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BOOKS",
+      "brandDomainKey": null,
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "ovens-stoves",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Ovens & Stoves",
+        "ar": "أفران وأسطح"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LARGE_APPLIANCE",
+      "brandDomainKey": "appliances_large",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "phone-accessories",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Phone Accessories",
+        "ar": "ملحقات الجوال"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "smartphones",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "sandals-slides",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sandals & Slides",
+        "ar": "صنادل وشباشب"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SHOES",
+      "brandDomainKey": "shoes",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "shelves-bookcases",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shelves & Bookcases",
+        "ar": "رفوف ومكتبات"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "smart-lights",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smart Lights",
+        "ar": "إضاءة ذكية"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMART_LIGHTING",
+      "brandDomainKey": "smart_home",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "soundbars",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Soundbars",
+        "ar": "ساوند بار"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_AUDIO_DEVICE",
+      "brandDomainKey": "audio",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "storage-memory",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Storage & Memory",
+        "ar": "تخزين وذاكرة"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "sunglasses",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sunglasses",
+        "ar": "نظارات شمسية"
+      },
+      "sort": 40,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_BAGS_ACCESSORIES",
+      "brandDomainKey": "bags_accessories",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "air-conditioners",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Air Conditioners",
+        "ar": "مكيفات"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_LARGE_APPLIANCE",
+      "brandDomainKey": "appliances_large",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "coffee-makers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coffee Makers",
+        "ar": "ماكينات قهوة"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "computer-accessories",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Computer Accessories",
+        "ar": "ملحقات الكمبيوتر"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_ELECTRONICS_ACCESSORY",
+      "brandDomainKey": "accessories_tech",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "dining-furniture",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dining Furniture",
+        "ar": "أثاث طعام"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "food-storage-containers",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Food Storage Containers",
+        "ar": "علب حفظ"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_HOUSEWARES",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "pc-parts",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "PC Parts",
+        "ar": "قطع كمبيوتر"
+      },
+      "sort": 50,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_PC_PARTS",
+      "brandDomainKey": "pc_parts",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "coffee-side-tables",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coffee & Side Tables",
+        "ar": "طاولات جانبية"
+      },
+      "sort": 60,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "rice-cookers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Rice Cookers",
+        "ar": "طباخات رز"
+      },
+      "sort": 60,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "toasters-sandwich-makers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Toasters & Sandwich Makers",
+        "ar": "توست وسندويتش"
+      },
+      "sort": 70,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "tv-stands",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "TV Stands",
+        "ar": "طاولات تلفزيون"
+      },
+      "sort": 70,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_FURNITURE",
+      "brandDomainKey": "generic",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    },
+    {
+      "key": "vacuum-cleaners",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Vacuum Cleaners",
+        "ar": "مكانس كهربائية"
+      },
+      "sort": 80,
+      "isLeaf": true,
+      "selectable": true,
+      "aspectProfileKey": "P_SMALL_APPLIANCE",
+      "brandDomainKey": "appliances_small",
+      "releaseWave": "R1_REVIEW_REQUIRED",
+      "status": "candidate",
+      "source": {
+        "kind": "legacy-salvage",
+        "specVersion": "shop.taxonomy.v1"
+      }
+    }
+  ]
+}

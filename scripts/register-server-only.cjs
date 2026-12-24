@@ -1,0 +1,13 @@
+const Module = require("node:module")
+
+const originalLoad = Module._load
+
+Module._load = function load(request, parent, isMain) {
+  if (
+    request === "server-only" ||
+    (typeof request === "string" && /[/\\]server-only(?:[/\\]|$)/.test(request))
+  ) {
+    return {}
+  }
+  return originalLoad.call(this, request, parent, isMain)
+}

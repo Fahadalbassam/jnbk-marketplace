@@ -1,0 +1,20 @@
+# JNBK V2 production BUILD contract.
+# Produces jnbk/app:${JNBK_RELEASE_SHA}. Deploy via compose.yaml with --no-build.
+#
+# Usage:
+#   export JNBK_RELEASE_SHA=<immutable-sha>
+#   docker compose -f compose.build.yaml build
+#
+# Optional:
+#   NODE_BOOKWORM_DIGEST — override pinned Node base digest
+
+name: jnbk-build
+
+services:
+  jnbk-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NODE_BOOKWORM_DIGEST: ${NODE_BOOKWORM_DIGEST:-sha256:752ea8a2f758c34002a0461bd9f1cee4f9a3c36d48494586f60ffce1fc708e0e}
+    image: jnbk/app:${JNBK_RELEASE_SHA}

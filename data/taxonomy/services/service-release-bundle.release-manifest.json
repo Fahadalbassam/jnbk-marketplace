@@ -1,0 +1,22 @@
+{
+  "schema": "service-release-bundle-manifest/v1",
+  "domain": "services",
+  "currentReviewBundleId": "service-release-bundle-review-candidate-2026-08-06",
+  "bundles": [
+    {
+      "id": "service-release-bundle-review-candidate-2026-08-06",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-release-bundle-review-candidate-2026-08-06.json",
+      "sha256": "12eafacd6eee96d8032c5723c3aadd4624f2b9c052be93b983f8c6d7c49874ba"
+    },
+    {
+      "id": "service-release-bundle-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-release-bundle-published-vnext-2026-08-17.json",
+      "sha256": "23c37db5f9950f59f60c8087f27c536d23861b1109a98568464bded93fdfb6f3"
+    }
+  ],
+  "currentPublishedBundleId": "service-release-bundle-published-vnext-2026-08-17"
+}

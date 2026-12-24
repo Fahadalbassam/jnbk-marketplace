@@ -1,0 +1,2864 @@
+{
+  "version": "jnbk.shop-taxonomy.proposal.v0.1",
+  "status": "owner-review-only",
+  "generatedAt": "2026-07-30",
+  "principles": [
+    "Managed Shop contains physical goods only.",
+    "Services remain a separate taxonomy.",
+    "Vehicles, real estate, jobs and live animals are not managed-Shop categories.",
+    "Every leaf receives attribute, brand/catalog, moderation and fulfillment bindings before activation.",
+    "R1 is not permission to activate every proposed node; policy and OTO compatibility remain release gates."
+  ],
+  "roots": [
+    {
+      "key": "electronics",
+      "labels": {
+        "en": "Electronics",
+        "ar": "الإلكترونيات"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "mobiles-tablets",
+          "labels": {
+            "en": "Mobiles & Tablets",
+            "ar": "الجوالات والأجهزة اللوحية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "smartphones",
+              "labels": {
+                "en": "Smartphones",
+                "ar": "الهواتف الذكية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "tablets",
+              "labels": {
+                "en": "Tablets",
+                "ar": "الأجهزة اللوحية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "smartwatches",
+              "labels": {
+                "en": "Smartwatches",
+                "ar": "الساعات الذكية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "mobile-accessories",
+              "labels": {
+                "en": "Mobile Accessories",
+                "ar": "ملحقات الجوال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "tablet-accessories",
+              "labels": {
+                "en": "Tablet Accessories",
+                "ar": "ملحقات الأجهزة اللوحية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "computers",
+          "labels": {
+            "en": "Computers & Laptops",
+            "ar": "الكمبيوتر واللابتوب"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "laptops",
+              "labels": {
+                "en": "Laptops",
+                "ar": "أجهزة اللابتوب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "desktops",
+              "labels": {
+                "en": "Desktop Computers",
+                "ar": "أجهزة الكمبيوتر المكتبية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "monitors",
+              "labels": {
+                "en": "Monitors",
+                "ar": "الشاشات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "computer-components",
+              "labels": {
+                "en": "Computer Components",
+                "ar": "مكونات الكمبيوتر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "computer-accessories",
+              "labels": {
+                "en": "Computer Accessories",
+                "ar": "ملحقات الكمبيوتر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "storage-devices",
+              "labels": {
+                "en": "Storage Devices",
+                "ar": "أجهزة التخزين"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "networking",
+              "labels": {
+                "en": "Networking",
+                "ar": "معدات الشبكات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "gaming",
+          "labels": {
+            "en": "Gaming",
+            "ar": "الألعاب الإلكترونية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "gaming-consoles",
+              "labels": {
+                "en": "Gaming Consoles",
+                "ar": "أجهزة الألعاب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "video-games",
+              "labels": {
+                "en": "Video Games",
+                "ar": "ألعاب الفيديو"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "gaming-controllers",
+              "labels": {
+                "en": "Controllers & Accessories",
+                "ar": "وحدات التحكم والملحقات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "gaming-pc-accessories",
+              "labels": {
+                "en": "PC Gaming Accessories",
+                "ar": "ملحقات ألعاب الكمبيوتر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "tv-entertainment",
+          "labels": {
+            "en": "TV & Home Entertainment",
+            "ar": "التلفزيون والترفيه المنزلي"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "televisions",
+              "labels": {
+                "en": "Televisions",
+                "ar": "أجهزة التلفزيون"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "streaming-devices",
+              "labels": {
+                "en": "Streaming Devices",
+                "ar": "أجهزة البث"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "projectors",
+              "labels": {
+                "en": "Projectors",
+                "ar": "أجهزة العرض"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "home-theater",
+              "labels": {
+                "en": "Home Theater",
+                "ar": "المسرح المنزلي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "audio",
+          "labels": {
+            "en": "Audio",
+            "ar": "الصوتيات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "headphones-earbuds",
+              "labels": {
+                "en": "Headphones & Earbuds",
+                "ar": "سماعات الرأس والأذن"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "speakers",
+              "labels": {
+                "en": "Speakers",
+                "ar": "مكبرات الصوت"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "microphones",
+              "labels": {
+                "en": "Microphones",
+                "ar": "الميكروفونات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "professional-audio",
+              "labels": {
+                "en": "Professional Audio",
+                "ar": "الصوتيات الاحترافية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "cameras-drones",
+          "labels": {
+            "en": "Cameras & Drones",
+            "ar": "الكاميرات والطائرات بدون طيار"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "digital-cameras",
+              "labels": {
+                "en": "Digital Cameras",
+                "ar": "الكاميرات الرقمية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "camera-lenses",
+              "labels": {
+                "en": "Camera Lenses",
+                "ar": "عدسات الكاميرا"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "action-cameras",
+              "labels": {
+                "en": "Action Cameras",
+                "ar": "كاميرات الحركة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "drones",
+              "labels": {
+                "en": "Drones",
+                "ar": "الطائرات بدون طيار"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "controlled"
+            },
+            {
+              "key": "camera-accessories",
+              "labels": {
+                "en": "Camera Accessories",
+                "ar": "ملحقات الكاميرا"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "smart-home",
+          "labels": {
+            "en": "Smart Home",
+            "ar": "المنزل الذكي"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "smart-security",
+              "labels": {
+                "en": "Smart Security",
+                "ar": "الأمن الذكي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "smart-lighting",
+              "labels": {
+                "en": "Smart Lighting",
+                "ar": "الإضاءة الذكية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "smart-speakers-displays",
+              "labels": {
+                "en": "Smart Speakers & Displays",
+                "ar": "السماعات والشاشات الذكية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "printers-office-electronics",
+          "labels": {
+            "en": "Printers & Office Electronics",
+            "ar": "الطابعات وإلكترونيات المكتب"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "printers",
+              "labels": {
+                "en": "Printers",
+                "ar": "الطابعات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "scanners",
+              "labels": {
+                "en": "Scanners",
+                "ar": "الماسحات الضوئية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "ink-toner",
+              "labels": {
+                "en": "Ink & Toner",
+                "ar": "الحبر والتونر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "calculators",
+              "labels": {
+                "en": "Calculators",
+                "ar": "الآلات الحاسبة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "home-kitchen",
+      "labels": {
+        "en": "Home & Kitchen",
+        "ar": "المنزل والمطبخ"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "furniture",
+          "labels": {
+            "en": "Furniture",
+            "ar": "الأثاث"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "living-room-furniture",
+              "labels": {
+                "en": "Living Room Furniture",
+                "ar": "أثاث غرفة المعيشة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "bedroom-furniture",
+              "labels": {
+                "en": "Bedroom Furniture",
+                "ar": "أثاث غرف النوم"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "dining-furniture",
+              "labels": {
+                "en": "Dining Furniture",
+                "ar": "أثاث غرف الطعام"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "home-office-furniture",
+              "labels": {
+                "en": "Home Office Furniture",
+                "ar": "أثاث المكتب المنزلي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "outdoor-furniture",
+              "labels": {
+                "en": "Outdoor Furniture",
+                "ar": "الأثاث الخارجي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "home-decor",
+          "labels": {
+            "en": "Home Décor",
+            "ar": "ديكور المنزل"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "lighting",
+              "labels": {
+                "en": "Lighting",
+                "ar": "الإضاءة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "rugs-carpets",
+              "labels": {
+                "en": "Rugs & Carpets",
+                "ar": "السجاد والموكيت"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "curtains-blinds",
+              "labels": {
+                "en": "Curtains & Blinds",
+                "ar": "الستائر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "decorative-accessories",
+              "labels": {
+                "en": "Decorative Accessories",
+                "ar": "إكسسوارات الديكور"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "mirrors",
+              "labels": {
+                "en": "Mirrors",
+                "ar": "المرايا"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "fragile"
+            }
+          ]
+        },
+        {
+          "key": "kitchen-dining",
+          "labels": {
+            "en": "Kitchen & Dining",
+            "ar": "المطبخ والسفرة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "cookware",
+              "labels": {
+                "en": "Cookware",
+                "ar": "أواني الطبخ"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "bakeware",
+              "labels": {
+                "en": "Bakeware",
+                "ar": "أدوات الخَبز"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "tableware",
+              "labels": {
+                "en": "Tableware",
+                "ar": "أدوات المائدة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "kitchen-storage",
+              "labels": {
+                "en": "Kitchen Storage",
+                "ar": "تخزين المطبخ"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "kitchen-tools",
+              "labels": {
+                "en": "Kitchen Tools",
+                "ar": "أدوات المطبخ"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "bedding-bath",
+          "labels": {
+            "en": "Bedding & Bath",
+            "ar": "المفروشات والحمام"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "bedding",
+              "labels": {
+                "en": "Bedding",
+                "ar": "مفروشات السرير"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "towels",
+              "labels": {
+                "en": "Towels",
+                "ar": "المناشف"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "bathroom-accessories",
+              "labels": {
+                "en": "Bathroom Accessories",
+                "ar": "إكسسوارات الحمام"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "storage-cleaning",
+          "labels": {
+            "en": "Storage & Cleaning",
+            "ar": "التخزين والتنظيف"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "home-organization",
+              "labels": {
+                "en": "Home Organization",
+                "ar": "تنظيم المنزل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "cleaning-tools",
+              "labels": {
+                "en": "Cleaning Tools",
+                "ar": "أدوات التنظيف"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "laundry-care",
+              "labels": {
+                "en": "Laundry Care",
+                "ar": "العناية بالغسيل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "garden-outdoor",
+          "labels": {
+            "en": "Garden & Outdoor",
+            "ar": "الحديقة والخارج"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "garden-tools",
+              "labels": {
+                "en": "Garden Tools",
+                "ar": "أدوات الحدائق"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "outdoor-living",
+              "labels": {
+                "en": "Outdoor Living",
+                "ar": "المعيشة الخارجية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "barbecue",
+              "labels": {
+                "en": "Barbecue",
+                "ar": "الشواء"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appliances",
+      "labels": {
+        "en": "Appliances",
+        "ar": "الأجهزة المنزلية"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "large-appliances",
+          "labels": {
+            "en": "Large Appliances",
+            "ar": "الأجهزة الكبيرة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "refrigerators",
+              "labels": {
+                "en": "Refrigerators",
+                "ar": "الثلاجات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "freezers",
+              "labels": {
+                "en": "Freezers",
+                "ar": "المجمّدات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "washing-machines",
+              "labels": {
+                "en": "Washing Machines",
+                "ar": "الغسالات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "dryers",
+              "labels": {
+                "en": "Dryers",
+                "ar": "النشافات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "dishwashers",
+              "labels": {
+                "en": "Dishwashers",
+                "ar": "غسالات الصحون"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "ovens-cookers",
+              "labels": {
+                "en": "Ovens & Cookers",
+                "ar": "الأفران والمواقد"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "air-conditioners",
+              "labels": {
+                "en": "Air Conditioners",
+                "ar": "المكيفات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "small-appliances",
+          "labels": {
+            "en": "Small Appliances",
+            "ar": "الأجهزة الصغيرة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "coffee-machines",
+              "labels": {
+                "en": "Coffee Machines",
+                "ar": "آلات القهوة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "kettles",
+              "labels": {
+                "en": "Kettles",
+                "ar": "الغلايات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "blenders-mixers",
+              "labels": {
+                "en": "Blenders & Mixers",
+                "ar": "الخلاطات والعجانات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "air-fryers",
+              "labels": {
+                "en": "Air Fryers",
+                "ar": "القلايات الهوائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "vacuum-cleaners",
+              "labels": {
+                "en": "Vacuum Cleaners",
+                "ar": "المكانس الكهربائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "irons-steamers",
+              "labels": {
+                "en": "Irons & Steamers",
+                "ar": "المكاوي وأجهزة البخار"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "fans-heaters",
+              "labels": {
+                "en": "Fans & Heaters",
+                "ar": "المراوح والدفايات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "water-dispensers",
+              "labels": {
+                "en": "Water Dispensers",
+                "ar": "برادات وموزعات المياه"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fashion-accessories",
+      "labels": {
+        "en": "Fashion & Accessories",
+        "ar": "الأزياء والإكسسوارات"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "mens-fashion",
+          "labels": {
+            "en": "Men",
+            "ar": "رجال"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "mens-clothing",
+              "labels": {
+                "en": "Men’s Clothing",
+                "ar": "ملابس رجالية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "mens-shoes",
+              "labels": {
+                "en": "Men’s Shoes",
+                "ar": "أحذية رجالية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "mens-accessories",
+              "labels": {
+                "en": "Men’s Accessories",
+                "ar": "إكسسوارات رجالية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "womens-fashion",
+          "labels": {
+            "en": "Women",
+            "ar": "نساء"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "womens-clothing",
+              "labels": {
+                "en": "Women’s Clothing",
+                "ar": "ملابس نسائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "womens-shoes",
+              "labels": {
+                "en": "Women’s Shoes",
+                "ar": "أحذية نسائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "womens-accessories",
+              "labels": {
+                "en": "Women’s Accessories",
+                "ar": "إكسسوارات نسائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "modest-fashion",
+              "labels": {
+                "en": "Modest Fashion",
+                "ar": "الأزياء المحتشمة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "kids-fashion",
+          "labels": {
+            "en": "Kids",
+            "ar": "أطفال"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "boys-clothing",
+              "labels": {
+                "en": "Boys’ Clothing",
+                "ar": "ملابس أولاد"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "girls-clothing",
+              "labels": {
+                "en": "Girls’ Clothing",
+                "ar": "ملابس بنات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "kids-shoes",
+              "labels": {
+                "en": "Kids’ Shoes",
+                "ar": "أحذية أطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "bags-luggage",
+          "labels": {
+            "en": "Bags & Luggage",
+            "ar": "الحقائب والأمتعة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "handbags",
+              "labels": {
+                "en": "Handbags",
+                "ar": "حقائب اليد"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "backpacks",
+              "labels": {
+                "en": "Backpacks",
+                "ar": "حقائب الظهر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "travel-luggage",
+              "labels": {
+                "en": "Travel Luggage",
+                "ar": "حقائب السفر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "watches-jewelry",
+          "labels": {
+            "en": "Watches & Jewelry",
+            "ar": "الساعات والمجوهرات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "watches",
+              "labels": {
+                "en": "Watches",
+                "ar": "الساعات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "high-value"
+            },
+            {
+              "key": "fashion-jewelry",
+              "labels": {
+                "en": "Fashion Jewelry",
+                "ar": "المجوهرات والإكسسوارات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "fine-jewelry",
+              "labels": {
+                "en": "Fine Jewelry",
+                "ar": "المجوهرات الثمينة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "high-value"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beauty-personal-care",
+      "labels": {
+        "en": "Beauty & Personal Care",
+        "ar": "الجمال والعناية الشخصية"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "beauty",
+          "labels": {
+            "en": "Beauty",
+            "ar": "الجمال"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "skincare",
+              "labels": {
+                "en": "Skincare",
+                "ar": "العناية بالبشرة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            },
+            {
+              "key": "makeup",
+              "labels": {
+                "en": "Makeup",
+                "ar": "المكياج"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            },
+            {
+              "key": "fragrance",
+              "labels": {
+                "en": "Fragrance",
+                "ar": "العطور"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            },
+            {
+              "key": "haircare",
+              "labels": {
+                "en": "Haircare",
+                "ar": "العناية بالشعر"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            }
+          ]
+        },
+        {
+          "key": "personal-care",
+          "labels": {
+            "en": "Personal Care",
+            "ar": "العناية الشخصية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "grooming",
+              "labels": {
+                "en": "Grooming",
+                "ar": "العناية والحلاقة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "hygiene"
+            },
+            {
+              "key": "oral-care",
+              "labels": {
+                "en": "Oral Care",
+                "ar": "العناية بالفم"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            },
+            {
+              "key": "beauty-tools",
+              "labels": {
+                "en": "Beauty Tools",
+                "ar": "أدوات التجميل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "hygiene"
+            },
+            {
+              "key": "personal-care-devices",
+              "labels": {
+                "en": "Personal Care Devices",
+                "ar": "أجهزة العناية الشخصية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "hygiene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "baby-kids",
+      "labels": {
+        "en": "Baby & Kids",
+        "ar": "الأم والطفل"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "baby-care",
+          "labels": {
+            "en": "Baby Care",
+            "ar": "العناية بالطفل"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "diapers-wipes",
+              "labels": {
+                "en": "Diapers & Wipes",
+                "ar": "الحفاضات والمناديل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "sealed-new-only"
+            },
+            {
+              "key": "feeding",
+              "labels": {
+                "en": "Feeding",
+                "ar": "الرضاعة والتغذية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "hygiene"
+            },
+            {
+              "key": "baby-health-safety",
+              "labels": {
+                "en": "Baby Health & Safety",
+                "ar": "صحة وسلامة الطفل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "controlled"
+            }
+          ]
+        },
+        {
+          "key": "baby-gear",
+          "labels": {
+            "en": "Baby Gear",
+            "ar": "مستلزمات الطفل"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "strollers",
+              "labels": {
+                "en": "Strollers",
+                "ar": "عربات الأطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "car-seats",
+              "labels": {
+                "en": "Car Seats",
+                "ar": "مقاعد السيارة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "safety-critical"
+            },
+            {
+              "key": "baby-carriers",
+              "labels": {
+                "en": "Baby Carriers",
+                "ar": "حمّالات الأطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "nursery",
+              "labels": {
+                "en": "Nursery",
+                "ar": "غرف ومستلزمات الرضع"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "kids-essentials",
+          "labels": {
+            "en": "Kids Essentials",
+            "ar": "مستلزمات الأطفال"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "kids-bedding",
+              "labels": {
+                "en": "Kids Bedding",
+                "ar": "مفروشات الأطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "school-essentials",
+              "labels": {
+                "en": "School Essentials",
+                "ar": "مستلزمات المدرسة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "kids-accessories",
+              "labels": {
+                "en": "Kids Accessories",
+                "ar": "إكسسوارات الأطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sports-outdoors",
+      "labels": {
+        "en": "Sports & Outdoors",
+        "ar": "الرياضة والأنشطة الخارجية"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "fitness",
+          "labels": {
+            "en": "Fitness",
+            "ar": "اللياقة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "fitness-equipment",
+              "labels": {
+                "en": "Fitness Equipment",
+                "ar": "معدات اللياقة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "mixed",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "weights-strength",
+              "labels": {
+                "en": "Weights & Strength",
+                "ar": "الأوزان وتمارين القوة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "mixed",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "yoga-pilates",
+              "labels": {
+                "en": "Yoga & Pilates",
+                "ar": "اليوغا والبيلاتس"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "sports",
+          "labels": {
+            "en": "Sports",
+            "ar": "الرياضات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "football",
+              "labels": {
+                "en": "Football",
+                "ar": "كرة القدم"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "racket-sports",
+              "labels": {
+                "en": "Racket Sports",
+                "ar": "رياضات المضرب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "team-sports",
+              "labels": {
+                "en": "Team Sports",
+                "ar": "الرياضات الجماعية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "cycling",
+              "labels": {
+                "en": "Cycling",
+                "ar": "ركوب الدراجات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "mixed",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "water-sports",
+              "labels": {
+                "en": "Water Sports",
+                "ar": "الرياضات المائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "outdoors",
+          "labels": {
+            "en": "Outdoor Recreation",
+            "ar": "الأنشطة الخارجية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "camping-hiking",
+              "labels": {
+                "en": "Camping & Hiking",
+                "ar": "التخييم والمشي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "fishing",
+              "labels": {
+                "en": "Fishing",
+                "ar": "الصيد"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "outdoor-accessories",
+              "labels": {
+                "en": "Outdoor Accessories",
+                "ar": "إكسسوارات الأنشطة الخارجية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "books-stationery-media",
+      "labels": {
+        "en": "Books, Stationery & Media",
+        "ar": "الكتب والقرطاسية والوسائط"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "books",
+          "labels": {
+            "en": "Books",
+            "ar": "الكتب"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "fiction",
+              "labels": {
+                "en": "Fiction",
+                "ar": "الروايات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "non-fiction",
+              "labels": {
+                "en": "Non-fiction",
+                "ar": "الكتب غير الروائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "academic-textbooks",
+              "labels": {
+                "en": "Academic & Textbooks",
+                "ar": "الكتب الأكاديمية والمناهج"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "childrens-books",
+              "labels": {
+                "en": "Children’s Books",
+                "ar": "كتب الأطفال"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "religious-books",
+              "labels": {
+                "en": "Religious Books",
+                "ar": "الكتب الدينية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "stationery-art",
+          "labels": {
+            "en": "Stationery & Art Supplies",
+            "ar": "القرطاسية وأدوات الفن"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "stationery",
+              "labels": {
+                "en": "Stationery",
+                "ar": "القرطاسية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "art-supplies",
+              "labels": {
+                "en": "Art Supplies",
+                "ar": "أدوات الرسم والفن"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "school-supplies",
+              "labels": {
+                "en": "School Supplies",
+                "ar": "المستلزمات المدرسية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "office-supplies",
+              "labels": {
+                "en": "Office Supplies",
+                "ar": "المستلزمات المكتبية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "physical-media",
+          "labels": {
+            "en": "Physical Media",
+            "ar": "الوسائط المادية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R2",
+          "children": [
+            {
+              "key": "music-media",
+              "labels": {
+                "en": "Music Media",
+                "ar": "وسائط الموسيقى"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "movies-tv-media",
+              "labels": {
+                "en": "Movies & TV Media",
+                "ar": "وسائط الأفلام والتلفزيون"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "toys-games-hobbies",
+      "labels": {
+        "en": "Toys, Games & Hobbies",
+        "ar": "الألعاب والهوايات"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "toys",
+          "labels": {
+            "en": "Toys",
+            "ar": "الألعاب"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "action-figures",
+              "labels": {
+                "en": "Action Figures",
+                "ar": "مجسمات وشخصيات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "building-toys",
+              "labels": {
+                "en": "Building Toys",
+                "ar": "ألعاب التركيب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "dolls-accessories",
+              "labels": {
+                "en": "Dolls & Accessories",
+                "ar": "الدمى وملحقاتها"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "educational-toys",
+              "labels": {
+                "en": "Educational Toys",
+                "ar": "الألعاب التعليمية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "remote-control-toys",
+              "labels": {
+                "en": "Remote Control Toys",
+                "ar": "ألعاب التحكم عن بُعد"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "games-puzzles",
+          "labels": {
+            "en": "Games & Puzzles",
+            "ar": "الألعاب والألغاز"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "board-games",
+              "labels": {
+                "en": "Board Games",
+                "ar": "ألعاب الطاولة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "card-games",
+              "labels": {
+                "en": "Card Games",
+                "ar": "ألعاب البطاقات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "puzzles",
+              "labels": {
+                "en": "Puzzles",
+                "ar": "الألغاز"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "hobbies",
+          "labels": {
+            "en": "Hobbies",
+            "ar": "الهوايات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "model-kits",
+              "labels": {
+                "en": "Model Kits",
+                "ar": "نماذج ومجسمات تركيب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "craft-supplies",
+              "labels": {
+                "en": "Craft Supplies",
+                "ar": "مستلزمات الحرف"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "musical-instruments",
+              "labels": {
+                "en": "Musical Instruments",
+                "ar": "الآلات الموسيقية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "fragile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "automotive-parts",
+      "labels": {
+        "en": "Automotive Parts & Accessories",
+        "ar": "قطع وإكسسوارات المركبات"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "car-parts",
+          "labels": {
+            "en": "Car Parts",
+            "ar": "قطع السيارات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "engine-parts",
+              "labels": {
+                "en": "Engine Parts",
+                "ar": "قطع المحرك"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "brakes-suspension",
+              "labels": {
+                "en": "Brakes & Suspension",
+                "ar": "الفرامل ونظام التعليق"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "electrical-parts",
+              "labels": {
+                "en": "Electrical Parts",
+                "ar": "القطع الكهربائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "body-parts",
+              "labels": {
+                "en": "Body Parts",
+                "ar": "قطع الهيكل"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "mixed",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "car-accessories",
+          "labels": {
+            "en": "Car Accessories",
+            "ar": "إكسسوارات السيارات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "interior-accessories",
+              "labels": {
+                "en": "Interior Accessories",
+                "ar": "الإكسسوارات الداخلية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "exterior-accessories",
+              "labels": {
+                "en": "Exterior Accessories",
+                "ar": "الإكسسوارات الخارجية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "car-electronics",
+              "labels": {
+                "en": "Car Electronics",
+                "ar": "إلكترونيات السيارات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "car-care",
+              "labels": {
+                "en": "Car Care",
+                "ar": "العناية بالسيارة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "motorcycle",
+          "labels": {
+            "en": "Motorcycle",
+            "ar": "الدراجات النارية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "motorcycle-parts",
+              "labels": {
+                "en": "Motorcycle Parts",
+                "ar": "قطع الدراجات النارية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "helmets-riding-gear",
+              "labels": {
+                "en": "Helmets & Riding Gear",
+                "ar": "الخوذ ومعدات القيادة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "safety-critical"
+            }
+          ]
+        }
+      ],
+      "notes": "Vehicles themselves are excluded from managed Shop; only parts/accessories are proposed."
+    },
+    {
+      "key": "collectibles-art",
+      "labels": {
+        "en": "Collectibles & Art",
+        "ar": "المقتنيات والفنون"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "collectibles",
+          "labels": {
+            "en": "Collectibles",
+            "ar": "المقتنيات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "trading-cards",
+              "labels": {
+                "en": "Trading Cards",
+                "ar": "بطاقات الاقتناء"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "high-value"
+            },
+            {
+              "key": "coins-stamps",
+              "labels": {
+                "en": "Coins & Stamps",
+                "ar": "العملات والطوابع"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "high-value"
+            },
+            {
+              "key": "memorabilia",
+              "labels": {
+                "en": "Memorabilia",
+                "ar": "التذكارات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "antiques",
+              "labels": {
+                "en": "Antiques",
+                "ar": "التحف"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "high-value"
+            }
+          ]
+        },
+        {
+          "key": "art",
+          "labels": {
+            "en": "Art",
+            "ar": "الفنون"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "paintings",
+              "labels": {
+                "en": "Paintings",
+                "ar": "اللوحات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "fragile"
+            },
+            {
+              "key": "prints-posters",
+              "labels": {
+                "en": "Prints & Posters",
+                "ar": "المطبوعات والملصقات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "sculptures",
+              "labels": {
+                "en": "Sculptures",
+                "ar": "المنحوتات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "fragile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pet-supplies",
+      "labels": {
+        "en": "Pet Supplies",
+        "ar": "مستلزمات الحيوانات الأليفة"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "pet-care",
+          "labels": {
+            "en": "Pet Care",
+            "ar": "العناية بالحيوانات الأليفة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "dog-supplies",
+              "labels": {
+                "en": "Dog Supplies",
+                "ar": "مستلزمات الكلاب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "cat-supplies",
+              "labels": {
+                "en": "Cat Supplies",
+                "ar": "مستلزمات القطط"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "bird-supplies",
+              "labels": {
+                "en": "Bird Supplies",
+                "ar": "مستلزمات الطيور"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "aquarium-supplies",
+              "labels": {
+                "en": "Aquarium Supplies",
+                "ar": "مستلزمات الأحواض"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "small-animal-supplies",
+              "labels": {
+                "en": "Small Animal Supplies",
+                "ar": "مستلزمات الحيوانات الصغيرة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "pet-grooming",
+              "labels": {
+                "en": "Pet Grooming",
+                "ar": "العناية بالحيوانات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ],
+      "notes": "Live animals are excluded."
+    },
+    {
+      "key": "tools-home-improvement",
+      "labels": {
+        "en": "Tools & Home Improvement",
+        "ar": "الأدوات وتحسين المنزل"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "tools",
+          "labels": {
+            "en": "Tools",
+            "ar": "الأدوات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "power-tools",
+              "labels": {
+                "en": "Power Tools",
+                "ar": "الأدوات الكهربائية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "hand-tools",
+              "labels": {
+                "en": "Hand Tools",
+                "ar": "الأدوات اليدوية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "measuring-tools",
+              "labels": {
+                "en": "Measuring Tools",
+                "ar": "أدوات القياس"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "tool-storage",
+              "labels": {
+                "en": "Tool Storage",
+                "ar": "تخزين الأدوات"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "home-improvement",
+          "labels": {
+            "en": "Home Improvement",
+            "ar": "تحسين المنزل"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "hardware",
+              "labels": {
+                "en": "Hardware",
+                "ar": "العدد والقطع"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "plumbing",
+              "labels": {
+                "en": "Plumbing",
+                "ar": "السباكة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "electrical",
+              "labels": {
+                "en": "Electrical",
+                "ar": "الكهرباء"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "controlled"
+            },
+            {
+              "key": "safety-equipment",
+              "labels": {
+                "en": "Safety Equipment",
+                "ar": "معدات السلامة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "safety-critical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "office-business",
+      "labels": {
+        "en": "Office & Business Supplies",
+        "ar": "مستلزمات المكاتب والأعمال"
+      },
+      "nodeType": "root",
+      "releaseWave": "R1",
+      "children": [
+        {
+          "key": "office",
+          "labels": {
+            "en": "Office",
+            "ar": "المكتب"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "office-machines",
+              "labels": {
+                "en": "Office Machines",
+                "ar": "أجهزة المكتب"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "filing-organization",
+              "labels": {
+                "en": "Filing & Organization",
+                "ar": "الأرشفة والتنظيم"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "shipping-packaging",
+              "labels": {
+                "en": "Shipping & Packaging",
+                "ar": "الشحن والتغليف"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "presentation-supplies",
+              "labels": {
+                "en": "Presentation Supplies",
+                "ar": "مستلزمات العروض"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        },
+        {
+          "key": "commercial",
+          "labels": {
+            "en": "Commercial Equipment",
+            "ar": "المعدات التجارية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "pos-equipment",
+              "labels": {
+                "en": "POS Equipment",
+                "ar": "أجهزة نقاط البيع"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "retail-displays",
+              "labels": {
+                "en": "Retail Displays",
+                "ar": "تجهيزات العرض"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R1",
+              "fulfillmentClass": "mixed",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "commercial-kitchen",
+              "labels": {
+                "en": "Commercial Kitchen Equipment",
+                "ar": "معدات المطابخ التجارية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health-wellness",
+      "labels": {
+        "en": "Health & Wellness",
+        "ar": "الصحة والعافية"
+      },
+      "nodeType": "root",
+      "releaseWave": "R2",
+      "children": [
+        {
+          "key": "health-devices",
+          "labels": {
+            "en": "Health Devices",
+            "ar": "الأجهزة الصحية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "health-monitors",
+              "labels": {
+                "en": "Health Monitors",
+                "ar": "أجهزة القياس الصحي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "regulated"
+            },
+            {
+              "key": "mobility-aids",
+              "labels": {
+                "en": "Mobility Aids",
+                "ar": "مساعدات الحركة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "regulated"
+            },
+            {
+              "key": "first-aid",
+              "labels": {
+                "en": "First Aid",
+                "ar": "الإسعافات الأولية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "regulated"
+            }
+          ]
+        },
+        {
+          "key": "wellness",
+          "labels": {
+            "en": "Wellness",
+            "ar": "العافية"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "massage-relaxation",
+              "labels": {
+                "en": "Massage & Relaxation",
+                "ar": "التدليك والاسترخاء"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "sleep-wellness",
+              "labels": {
+                "en": "Sleep Wellness",
+                "ar": "العناية بالنوم"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            },
+            {
+              "key": "wellness-accessories",
+              "labels": {
+                "en": "Wellness Accessories",
+                "ar": "إكسسوارات العافية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R2",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "standard"
+            }
+          ]
+        }
+      ],
+      "notes": "Medication, prescription products, supplements and medical claims require a separate compliance decision."
+    },
+    {
+      "key": "food-beverage",
+      "labels": {
+        "en": "Food & Beverage",
+        "ar": "الأغذية والمشروبات"
+      },
+      "nodeType": "root",
+      "releaseWave": "R3",
+      "children": [
+        {
+          "key": "packaged-food",
+          "labels": {
+            "en": "Packaged Food",
+            "ar": "الأغذية المعبأة"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "snacks",
+              "labels": {
+                "en": "Snacks",
+                "ar": "الوجبات الخفيفة"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R3",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "expiry-controlled"
+            },
+            {
+              "key": "pantry",
+              "labels": {
+                "en": "Pantry",
+                "ar": "مؤونة المطبخ"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R3",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "expiry-controlled"
+            },
+            {
+              "key": "coffee-tea",
+              "labels": {
+                "en": "Coffee & Tea",
+                "ar": "القهوة والشاي"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R3",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "expiry-controlled"
+            }
+          ]
+        },
+        {
+          "key": "beverages",
+          "labels": {
+            "en": "Beverages",
+            "ar": "المشروبات"
+          },
+          "nodeType": "group",
+          "releaseWave": "R1",
+          "children": [
+            {
+              "key": "non-alcoholic-drinks",
+              "labels": {
+                "en": "Non-alcoholic Drinks",
+                "ar": "المشروبات غير الكحولية"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R3",
+              "fulfillmentClass": "parcel",
+              "policyRisk": "expiry-controlled"
+            },
+            {
+              "key": "water",
+              "labels": {
+                "en": "Water",
+                "ar": "المياه"
+              },
+              "nodeType": "leaf",
+              "releaseWave": "R3",
+              "fulfillmentClass": "bulky",
+              "policyRisk": "expiry-controlled"
+            }
+          ]
+        }
+      ],
+      "notes": "Deferred until expiry, food-safety, storage and delivery policies are approved."
+    }
+  ],
+  "excludedOrSeparateVerticals": [
+    {
+      "key": "vehicles",
+      "reason": "not parcel commerce; separate classifieds vertical if ever approved"
+    },
+    {
+      "key": "real-estate",
+      "reason": "not managed physical-goods commerce"
+    },
+    {
+      "key": "jobs",
+      "reason": "belongs outside Shop"
+    },
+    {
+      "key": "live-animals",
+      "reason": "safety/compliance and not pet supplies"
+    },
+    {
+      "key": "services",
+      "reason": "uses the Services taxonomy"
+    },
+    {
+      "key": "digital-goods-accounts",
+      "reason": "fraud/fulfillment policy not approved"
+    },
+    {
+      "key": "weapons-regulated-items",
+      "reason": "prohibited/restricted policy"
+    }
+  ]
+}

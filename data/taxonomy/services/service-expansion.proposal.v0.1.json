@@ -1,0 +1,140 @@
+{
+  "version": "jnbk.service-taxonomy-delta.proposal.v0.1",
+  "status": "owner-review-only",
+  "generatedAt": "2026-07-30",
+  "retainRoots": [
+    "graphics-design",
+    "digital-marketing",
+    "writing-translation",
+    "video-animation",
+    "music-audio",
+    "programming-tech",
+    "data",
+    "business",
+    "lifestyle",
+    "tutoring-education"
+  ],
+  "proposedNewRoots": [
+    {
+      "key": "ai-services",
+      "labels": {
+        "en": "AI Services",
+        "ar": "خدمات الذكاء الاصطناعي"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "ai-applications",
+        "ai-agents-automation",
+        "prompt-engineering",
+        "generative-ai-content",
+        "ai-model-integration",
+        "ai-consulting"
+      ]
+    },
+    {
+      "key": "consulting",
+      "labels": {
+        "en": "Consulting",
+        "ar": "الاستشارات"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "business-consulting",
+        "strategy-consulting",
+        "operations-consulting",
+        "hr-consulting",
+        "supply-chain-consulting"
+      ]
+    },
+    {
+      "key": "photography",
+      "labels": {
+        "en": "Photography",
+        "ar": "التصوير"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "product-photography",
+        "portrait-photography",
+        "event-photography",
+        "photo-editing-retouching",
+        "real-estate-photography"
+      ]
+    },
+    {
+      "key": "finance-accounting",
+      "labels": {
+        "en": "Finance & Accounting",
+        "ar": "المالية والمحاسبة"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "bookkeeping",
+        "financial-modeling",
+        "tax-preparation-support",
+        "budgeting-forecasting",
+        "financial-analysis"
+      ],
+      "notes": "Regulated financial advice and guarantees must be excluded or separately approved."
+    },
+    {
+      "key": "architecture-interior",
+      "labels": {
+        "en": "Architecture & Interior Design",
+        "ar": "العمارة والتصميم الداخلي"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "architectural-design",
+        "interior-design",
+        "3d-modeling-rendering",
+        "floor-plans",
+        "landscape-design"
+      ]
+    },
+    {
+      "key": "admin-customer-support",
+      "labels": {
+        "en": "Admin & Customer Support",
+        "ar": "الإدارة ودعم العملاء"
+      },
+      "releaseWave": "S1",
+      "leafCandidates": [
+        "virtual-assistance",
+        "customer-support",
+        "data-entry",
+        "transcription",
+        "research-assistance",
+        "project-coordination"
+      ]
+    }
+  ],
+  "normalizationDecisions": [
+    {
+      "from": "business.accounting-bookkeeping",
+      "to": "finance-accounting.bookkeeping",
+      "action": "migrate-alias"
+    },
+    {
+      "from": "business.virtual-assistant",
+      "to": "admin-customer-support.virtual-assistance",
+      "action": "migrate-alias"
+    },
+    {
+      "from": "graphics-design.ui-ux-design",
+      "to": "graphics-design.ui-ux-design",
+      "action": "retain"
+    },
+    {
+      "from": "data.machine-learning",
+      "to": "data.machine-learning",
+      "action": "retain-with-cross-link-to-ai-services"
+    },
+    {
+      "from": "lifestyle.events",
+      "to": "lifestyle.events",
+      "action": "review-in-person-scope"
+    }
+  ],
+  "releaseBoundary": "Release 1 should prefer remote/digital delivery. In-person services require location, safety, scheduling and dispute policies."
+}

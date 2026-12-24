@@ -1,0 +1,66 @@
+{
+  "schema": "b2a2-wave1-technical-curation-seal-manifest/v1",
+  "id": "b2a2-wave1-technical-curation-seal-manifest-2026-08-07",
+  "runId": "2026-08-07_1717",
+  "generatedAt": "2026-08-07",
+  "timezone": "Asia/Riyadh",
+  "candidate1": {
+    "id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07",
+    "version": "0.1.0-candidate.1",
+    "sha256": "4580301b9f40040570bb19b1b2e70e8f464adf3ea02d21b1090c7facb50bdd6f"
+  },
+  "candidate2": {
+    "id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07-2",
+    "version": "0.1.0-candidate.2",
+    "sha256": "55a4213687ad336c9145cee5dd51c1c3240f732db0fd74e0891db66158359c39"
+  },
+  "candidate3": {
+    "id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07-3",
+    "version": "0.1.0-candidate.3",
+    "sha256": "d7eeda5840412950cb0996487bb73e199dd4161ff9c514a3de3ab42c0878c311"
+  },
+  "explicitDecisionRegistry": {
+    "id": "b2a2-wave1-technical-explicit-decision-registry-2026-08-07",
+    "sha256": "c456008d4fe9691a64d4adabe4496b07bac0edc7175b4a79ef683dc7bd9f1b6f",
+    "entryCount": 222
+  },
+  "candidate1AddDispositionMap": {
+    "id": "b2a2-wave1-candidate1-add-disposition-map-2026-08-07",
+    "sha256": "7b89d2685afad7dd1d2bdaf7cc04e56e09adbe0edd7857753755ecdae5cb1283",
+    "entryCount": 148
+  },
+  "agentAudits": [
+    {
+      "scope": "tools-software",
+      "taskId": "9e557a3c-cc76-433a-8d94-e49c2bdda72d",
+      "artifactPath": "docs/agent-runs/2026-08-07_1717_agent-a-tools-software-matrix.json",
+      "artifactSha256": "e5381aca25961840d1da1e76700ed5c82423264f18e1ee1687d953e9603bd383",
+      "rowCount": 133
+    },
+    {
+      "scope": "platform",
+      "taskId": "97bf5a27-adb7-4ff0-862e-6ac58bdf92c2",
+      "artifactPath": "docs/agent-runs/2026-08-07_1717_agent-b-platform-matrix.json",
+      "artifactSha256": "acda2663fe9ea9c75201b97fbb390d709290e9935c9f7a5d15cfce3b3722e149",
+      "rowCount": 41
+    },
+    {
+      "scope": "framework-runtime",
+      "taskId": "a4f43e16-0619-48c8-b007-6c18e21d7018",
+      "artifactPath": "docs/agent-runs/2026-08-07_1717_agent-c-framework-runtime-matrix.json",
+      "artifactSha256": "f8e32bb2fceb548885c7a4a2c96a4565b5e97917aaee1e0540b3153ebeea4dcd",
+      "rowCount": 29
+    },
+    {
+      "scope": "languages-adversarial",
+      "taskId": "d8e0a14a-99e9-4525-9d51-616e68d4dfc5",
+      "artifactPath": "docs/agent-runs/2026-08-07_1717_agent-d-languages-adversarial-matrix.json",
+      "artifactSha256": "0835f047e2c1eb58ca6c6301801e0e702fc1190ac06fbeef168a5f739d3d81d9",
+      "rowCount": 19
+    }
+  ],
+  "ownerApproved": false,
+  "runtimeActive": false,
+  "publishReady": false,
+  "bundleComponent": false
+}

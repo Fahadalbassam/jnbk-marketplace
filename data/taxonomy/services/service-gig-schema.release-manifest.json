@@ -1,0 +1,29 @@
+{
+  "schema": "service-gig-schema-release-manifest/v1",
+  "domain": "services",
+  "currentReviewReleaseId": "service-gig-schema-legacy-candidate-2026-08-01",
+  "releases": [
+    {
+      "id": "service-gig-schema-legacy-candidate-2026-07-30",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-legacy-candidate-2026-07-30.json",
+      "sha256": "c9b73c84363a5de6d366ad248de5513a8659d19611e0b5b9752d74242a395f5d"
+    },
+    {
+      "id": "service-gig-schema-legacy-candidate-2026-08-01",
+      "version": "0.1.0-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-legacy-candidate-2026-08-01.json",
+      "sha256": "505ce04feb90bf7713f77ef70054a4773c41a941bbab23068489f76f0532872e"
+    },
+    {
+      "id": "service-gig-schema-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-published-vnext-2026-08-17.json",
+      "sha256": "9992f902b6c9bd11904c36f7650d950164aa6aee4b6b69f056e3a7799bdb401e"
+    }
+  ],
+  "currentPublishedReleaseId": "service-gig-schema-published-vnext-2026-08-17"
+}

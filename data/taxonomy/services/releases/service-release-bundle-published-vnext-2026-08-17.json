@@ -1,0 +1,47 @@
+{
+  "release": {
+    "id": "service-release-bundle-published-vnext-2026-08-17",
+    "version": "1.0.0",
+    "status": "published",
+    "domain": "services",
+    "generatedAt": "2026-08-17",
+    "source": "R2 published exact-four Services runtime bundle from reviewed VNX1-E3 authorities.",
+    "activationRule": "Published bundle pins taxonomy, Gig schema, Client Brief schema, and launch availability for production published-only resolution.",
+    "componentSummary": {
+      "taxonomyReleaseId": "service-taxonomy-published-vnext-2026-08-17",
+      "gigSchemaReleaseId": "service-gig-schema-published-vnext-2026-08-17",
+      "briefSchemaReleaseId": "service-brief-schema-published-vnext-2026-08-17",
+      "availabilityReleaseId": "service-launch-availability-published-vnext-2026-08-17"
+    }
+  },
+  "components": {
+    "taxonomy": {
+      "id": "service-taxonomy-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-published-vnext-2026-08-17.json",
+      "sha256": "f6941f4ebebcb75cf7199e16562a3238fa16b6df76b332d6f7732204be9d560b"
+    },
+    "gigSchema": {
+      "id": "service-gig-schema-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-published-vnext-2026-08-17.json",
+      "sha256": "9992f902b6c9bd11904c36f7650d950164aa6aee4b6b69f056e3a7799bdb401e"
+    },
+    "briefSchema": {
+      "id": "service-brief-schema-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-published-vnext-2026-08-17.json",
+      "sha256": "36e39f9b23d8f4f270ec6c97350b898e632eb571ea200655ec8a775c9e6a4b4f"
+    },
+    "availability": {
+      "id": "service-launch-availability-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-published-vnext-2026-08-17.json",
+      "sha256": "5627838e5e263a5c79826f7a56f971685026dc4886cd29da66805fbe7cb3c9b6"
+    }
+  }
+}

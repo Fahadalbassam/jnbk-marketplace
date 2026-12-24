@@ -1,0 +1,2738 @@
+[
+  {
+    "sectionKey": "need-type",
+    "enLabel": "Need Type",
+    "enHelp": "",
+    "count": 68
+  },
+  {
+    "sectionKey": "overview",
+    "enLabel": "Overview",
+    "enHelp": "1-3 sentences.",
+    "count": 68
+  },
+  {
+    "sectionKey": "scope-bullets",
+    "enLabel": "Scope of work",
+    "enHelp": "Outline the scope in short bullet lines.",
+    "count": 68
+  },
+  {
+    "sectionKey": "deliverables-format",
+    "enLabel": "Deliverables and format",
+    "enHelp": "Deliverables and format.",
+    "count": 68
+  },
+  {
+    "sectionKey": "timeline",
+    "enLabel": "Timeline",
+    "enHelp": "Timeline details.",
+    "count": 68
+  },
+  {
+    "sectionKey": "budget",
+    "enLabel": "Budget",
+    "enHelp": "Budget type, range, and currency.",
+    "count": 68
+  },
+  {
+    "sectionKey": "references-attachments",
+    "enLabel": "References Attachments",
+    "enHelp": "References links list, upload attachments, and access notes.",
+    "count": 68
+  },
+  {
+    "sectionKey": "style-references",
+    "enLabel": "Style References",
+    "enHelp": "",
+    "count": 21
+  },
+  {
+    "sectionKey": "output-format",
+    "enLabel": "Output Format",
+    "enHelp": "",
+    "count": 16
+  },
+  {
+    "sectionKey": "competitors",
+    "enLabel": "Competitors",
+    "enHelp": "",
+    "count": 14
+  },
+  {
+    "sectionKey": "deliverables",
+    "enLabel": "Deliverables",
+    "enHelp": "",
+    "count": 13
+  },
+  {
+    "sectionKey": "objective",
+    "enLabel": "Objective",
+    "enHelp": "",
+    "count": 10
+  },
+  {
+    "sectionKey": "purpose",
+    "enLabel": "Purpose",
+    "enHelp": "",
+    "count": 9
+  },
+  {
+    "sectionKey": "brand-overview",
+    "enLabel": "Brand Overview",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "color-preferences",
+    "enLabel": "Color Preferences",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "typography-preferences",
+    "enLabel": "Typography Preferences",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "existing-assets",
+    "enLabel": "Existing Assets",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "dimensions",
+    "enLabel": "Dimensions",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "formats-required",
+    "enLabel": "Formats Required",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "usage-context",
+    "enLabel": "Usage Context",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "goal-users",
+    "enLabel": "Goal Users",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "features-list",
+    "enLabel": "Features List",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "programming-languages",
+    "enLabel": "Programming languages",
+    "enHelp": "Pick or add programming languages.",
+    "count": 8
+  },
+  {
+    "sectionKey": "frameworks-tools",
+    "enLabel": "Frameworks & tools",
+    "enHelp": "Pick or add frameworks, libraries, or tools.",
+    "count": 8
+  },
+  {
+    "sectionKey": "design-assets",
+    "enLabel": "Design Assets",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "integrations",
+    "enLabel": "Integrations",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "hosting-deployment",
+    "enLabel": "Hosting Deployment",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "security-compliance",
+    "enLabel": "Security Compliance",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "access-needed",
+    "enLabel": "Access Needed",
+    "enHelp": "",
+    "count": 8
+  },
+  {
+    "sectionKey": "delivery-format",
+    "enLabel": "Delivery Format",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "business-overview",
+    "enLabel": "Business Overview",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "target-audience-geo",
+    "enLabel": "Target Audience Geo",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "current-channels",
+    "enLabel": "Current Channels",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "goals-kpis",
+    "enLabel": "Goals Kpis",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "brand-voice",
+    "enLabel": "Brand Voice",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "access-permissions",
+    "enLabel": "Access Permissions",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "reporting-cadence",
+    "enLabel": "Reporting Cadence",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "audience-tone",
+    "enLabel": "Audience Tone",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "language-locale",
+    "enLabel": "Language Locale",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "references-sources",
+    "enLabel": "References Sources",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "formatting-style-guide",
+    "enLabel": "Formatting Style Guide",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "citations",
+    "enLabel": "Citations",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "sensitive-topics",
+    "enLabel": "Sensitive Topics",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "platform-aspect-ratio",
+    "enLabel": "Platform Aspect Ratio",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "resolution",
+    "enLabel": "Resolution",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "brand-assets",
+    "enLabel": "Brand Assets",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "script-status",
+    "enLabel": "Script Status",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "audio-voice",
+    "enLabel": "Audio Voice",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "source-assets",
+    "enLabel": "Source Assets",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "captions",
+    "enLabel": "Captions",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "company-overview",
+    "enLabel": "Company Overview",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "target-market",
+    "enLabel": "Target Market",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "assumptions-constraints",
+    "enLabel": "Assumptions Constraints",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "availability",
+    "enLabel": "Availability",
+    "enHelp": "",
+    "count": 7
+  },
+  {
+    "sectionKey": "length",
+    "enLabel": "Length",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "usage-rights",
+    "enLabel": "Usage Rights",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "materials-provided",
+    "enLabel": "Materials Provided",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "quality-notes",
+    "enLabel": "Quality Notes",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "data-sources-access",
+    "enLabel": "Data Sources Access",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "sample-data",
+    "enLabel": "Sample Data",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "questions-kpis",
+    "enLabel": "Questions Kpis",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "refresh-frequency",
+    "enLabel": "Refresh Frequency",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "audience-permissions",
+    "enLabel": "Audience Permissions",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "privacy",
+    "enLabel": "Privacy",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "goal-current-state",
+    "enLabel": "Goal Current State",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "preferences",
+    "enLabel": "Preferences",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "accountability",
+    "enLabel": "Accountability",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "non-medical-disclaimer",
+    "enLabel": "Non Medical Disclaimer",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "current-level",
+    "enLabel": "Current Level",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "topics-syllabus",
+    "enLabel": "Topics Syllabus",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "exam-date",
+    "enLabel": "Exam Date",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "learning-style",
+    "enLabel": "Learning Style",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "availability-sessions",
+    "enLabel": "Availability Sessions",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "materials",
+    "enLabel": "Materials",
+    "enHelp": "",
+    "count": 6
+  },
+  {
+    "sectionKey": "tools",
+    "enLabel": "Tools",
+    "enHelp": "",
+    "count": 4
+  },
+  {
+    "sectionKey": "platforms",
+    "enLabel": "Platforms",
+    "enHelp": "",
+    "count": 3
+  },
+  {
+    "sectionKey": "audience",
+    "enLabel": "Audience",
+    "enHelp": "",
+    "count": 3
+  },
+  {
+    "sectionKey": "goal",
+    "enLabel": "Goal",
+    "enHelp": "",
+    "count": 3
+  },
+  {
+    "sectionKey": "brand-kit",
+    "enLabel": "Brand Kit",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "content-provided",
+    "enLabel": "Content Provided",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "distribution",
+    "enLabel": "Distribution",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "voice-examples",
+    "enLabel": "Voice Examples",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "compliance",
+    "enLabel": "Compliance",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "tracking",
+    "enLabel": "Tracking",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "channels",
+    "enLabel": "Channels",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "reporting",
+    "enLabel": "Reporting",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "references",
+    "enLabel": "References",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "tone",
+    "enLabel": "Tone",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "language",
+    "enLabel": "Language",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "deadline",
+    "enLabel": "Deadline",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "format",
+    "enLabel": "Format",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "citation-style",
+    "enLabel": "Citation Style",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "duration",
+    "enLabel": "Duration",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "style-refs",
+    "enLabel": "Style Refs",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "features",
+    "enLabel": "Features",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "design-figma",
+    "enLabel": "Design Figma",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "migration",
+    "enLabel": "Migration",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "depth",
+    "enLabel": "Depth",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "outputs",
+    "enLabel": "Outputs",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "schedule",
+    "enLabel": "Schedule",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "level",
+    "enLabel": "Level",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "cadence",
+    "enLabel": "Cadence",
+    "enHelp": "",
+    "count": 2
+  },
+  {
+    "sectionKey": "logo-type-preference",
+    "enLabel": "Logo Type Preference",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "usage-context-details",
+    "enLabel": "Usage Context Details",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-keywords",
+    "enLabel": "Brand Keywords",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "inspiration-links",
+    "enLabel": "Inspiration Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "color-avoidance",
+    "enLabel": "Color Avoidance",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "logo-deliverables",
+    "enLabel": "Logo Deliverables",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "existing-brand-assets",
+    "enLabel": "Existing Brand Assets",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-personality",
+    "enLabel": "Brand Personality",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "palette-direction",
+    "enLabel": "Palette Direction",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "typography-direction",
+    "enLabel": "Typography Direction",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-applications",
+    "enLabel": "Brand Applications",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "do-dont-examples",
+    "enLabel": "Do Dont Examples",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-type",
+    "enLabel": "Product Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-users-primary-goal",
+    "enLabel": "Target Users Primary Goal",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "required-flows",
+    "enLabel": "Required Flows",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platform-breakpoints",
+    "enLabel": "Platform Breakpoints",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "existing-design-links",
+    "enLabel": "Existing Design Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "accessibility-rtl",
+    "enLabel": "Accessibility Rtl",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "handoff-expectations",
+    "enLabel": "Handoff Expectations",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "post-types",
+    "enLabel": "Post Types",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "quantity-schedule",
+    "enLabel": "Quantity Schedule",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-kit-available",
+    "enLabel": "Brand Kit Available",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "copy-provided",
+    "enLabel": "Copy Provided",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "campaign-cta",
+    "enLabel": "Campaign Cta",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deck-purpose",
+    "enLabel": "Deck Purpose",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "audience-type",
+    "enLabel": "Audience Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "slide-count-structure",
+    "enLabel": "Slide Count Structure",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "content-readiness",
+    "enLabel": "Content Readiness",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "charts-data",
+    "enLabel": "Charts Data",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "illustration-style-links",
+    "enLabel": "Illustration Style Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "subject-details",
+    "enLabel": "Subject Details",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "background-complexity",
+    "enLabel": "Background Complexity",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "usage",
+    "enLabel": "Usage",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dimensions-resolution",
+    "enLabel": "Dimensions Resolution",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "count-variations",
+    "enLabel": "Count Variations",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "color-style",
+    "enLabel": "Color Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-type-size-shape",
+    "enLabel": "Product Type Size Shape",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dieline-availability",
+    "enLabel": "Dieline Availability",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "materials-printing",
+    "enLabel": "Materials Printing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "required-text-legal",
+    "enLabel": "Required Text Legal",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "variants-count",
+    "enLabel": "Variants Count",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "mockup-needs",
+    "enLabel": "Mockup Needs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "print-specs",
+    "enLabel": "Print Specs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "print-item-type",
+    "enLabel": "Print Item Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "final-dimensions-bleed",
+    "enLabel": "Final Dimensions Bleed",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "print-vendor-reqs",
+    "enLabel": "Print Vendor Reqs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "paper-finish",
+    "enLabel": "Paper Finish",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "distribution-context",
+    "enLabel": "Distribution Context",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "file-delivery",
+    "enLabel": "File Delivery",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platform-priority",
+    "enLabel": "Platform Priority",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "audience-geo",
+    "enLabel": "Audience Geo",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-voice-details",
+    "enLabel": "Brand Voice Details",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "content-pillars",
+    "enLabel": "Content Pillars",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "posting-frequency",
+    "enLabel": "Posting Frequency",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "account-access",
+    "enLabel": "Account Access",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "reporting-kpis",
+    "enLabel": "Reporting Kpis",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "website-urls",
+    "enLabel": "Website Urls",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-geo-language",
+    "enLabel": "Target Geo Language",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cms-stack",
+    "enLabel": "Cms Stack",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access-tools",
+    "enLabel": "Access Tools",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deliverable-type",
+    "enLabel": "Deliverable Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "keywords",
+    "enLabel": "Keywords",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "topics-niche",
+    "enLabel": "Topics Niche",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "audience-funnel-stage",
+    "enLabel": "Audience Funnel Stage",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "seo-requirement",
+    "enLabel": "Seo Requirement",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "volume-schedule",
+    "enLabel": "Volume Schedule",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "sources-links",
+    "enLabel": "Sources Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cta-goal",
+    "enLabel": "Cta Goal",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "esp-tool",
+    "enLabel": "Esp Tool",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "list-size-segmentation",
+    "enLabel": "List Size Segmentation",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "campaign-type",
+    "enLabel": "Campaign Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "templates-branding",
+    "enLabel": "Templates Branding",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "budget-pacing",
+    "enLabel": "Budget Pacing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "landing-page-conversion",
+    "enLabel": "Landing Page Conversion",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "creatives",
+    "enLabel": "Creatives",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "tracking-pixel",
+    "enLabel": "Tracking Pixel",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "targeting",
+    "enLabel": "Targeting",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-pricing",
+    "enLabel": "Product Pricing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "audience-market",
+    "enLabel": "Audience Market",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "current-performance",
+    "enLabel": "Current Performance",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "competitors-differentiators",
+    "enLabel": "Competitors Differentiators",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "budget-timeline",
+    "enLabel": "Budget Timeline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "launch-plan",
+    "enLabel": "Launch Plan",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "tools-stack",
+    "enLabel": "Tools Stack",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "events-list",
+    "enLabel": "Events List",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platform-connections",
+    "enLabel": "Platform Connections",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access-admin",
+    "enLabel": "Access Admin",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dashboard-requirements",
+    "enLabel": "Dashboard Requirements",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "privacy-requirements",
+    "enLabel": "Privacy Requirements",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "qa-testing",
+    "enLabel": "Qa Testing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "topic-audience",
+    "enLabel": "Topic Audience",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "tone-style",
+    "enLabel": "Tone Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "length-range",
+    "enLabel": "Length Range",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "seo-keywords",
+    "enLabel": "Seo Keywords",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "links",
+    "enLabel": "Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cta-purpose",
+    "enLabel": "Cta Purpose",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "asset-type",
+    "enLabel": "Asset Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-usp",
+    "enLabel": "Product Usp",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "audience-painpoints",
+    "enLabel": "Audience Painpoints",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cta-links",
+    "enLabel": "Cta Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "seo",
+    "enLabel": "Seo",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "compliance-claims",
+    "enLabel": "Compliance Claims",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "document-type",
+    "enLabel": "Document Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "locale",
+    "enLabel": "Locale",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "editing-level",
+    "enLabel": "Editing Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style-guide",
+    "enLabel": "Style Guide",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "track-changes",
+    "enLabel": "Track Changes",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "file-format",
+    "enLabel": "File Format",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "source-target-locale",
+    "enLabel": "Source Target Locale",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "domain",
+    "enLabel": "Domain",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "glossary",
+    "enLabel": "Glossary",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "layout-preservation",
+    "enLabel": "Layout Preservation",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "certification",
+    "enLabel": "Certification",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "qa-review",
+    "enLabel": "Qa Review",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-role-industry",
+    "enLabel": "Target Role Industry",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "current-cv",
+    "enLabel": "Current Cv",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "ats",
+    "enLabel": "Ats",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style",
+    "enLabel": "Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "linkedin",
+    "enLabel": "Linkedin",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-overview",
+    "enLabel": "Product Overview",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access",
+    "enLabel": "Access",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "structure",
+    "enLabel": "Structure",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "diagrams-screens",
+    "enLabel": "Diagrams Screens",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "versioning",
+    "enLabel": "Versioning",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "research-question",
+    "enLabel": "Research Question",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "sources-allowed",
+    "enLabel": "Sources Allowed",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "depth-level",
+    "enLabel": "Depth Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "length-deadline",
+    "enLabel": "Length Deadline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "market-focus",
+    "enLabel": "Market Focus",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "footage-links",
+    "enLabel": "Footage Links",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "duration-target",
+    "enLabel": "Duration Target",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platform-ratio",
+    "enLabel": "Platform Ratio",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "color-grade",
+    "enLabel": "Color Grade",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "music-licensing",
+    "enLabel": "Music Licensing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "clips-count",
+    "enLabel": "Clips Count",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-length",
+    "enLabel": "Target Length",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "caption-style",
+    "enLabel": "Caption Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "hook-style",
+    "enLabel": "Hook Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "schedule-quantity",
+    "enLabel": "Schedule Quantity",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cta-hashtags",
+    "enLabel": "Cta Hashtags",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "message-summary",
+    "enLabel": "Message Summary",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-audience",
+    "enLabel": "Target Audience",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "script-provided",
+    "enLabel": "Script Provided",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "visual-style",
+    "enLabel": "Visual Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "voiceover",
+    "enLabel": "Voiceover",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "assets-provided",
+    "enLabel": "Assets Provided",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "background",
+    "enLabel": "Background",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "sound",
+    "enLabel": "Sound",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "characters",
+    "enLabel": "Characters",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "script-outline",
+    "enLabel": "Script Outline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "storyboard-needed",
+    "enLabel": "Storyboard Needed",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "background-level",
+    "enLabel": "Background Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "fps-duration",
+    "enLabel": "Fps Duration",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "voice-lipsync",
+    "enLabel": "Voice Lipsync",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "models-availability",
+    "enLabel": "Models Availability",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "scene-env",
+    "enLabel": "Scene Env",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "duration-camera",
+    "enLabel": "Duration Camera",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "render-style",
+    "enLabel": "Render Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "output-spec",
+    "enLabel": "Output Spec",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "product-refs",
+    "enLabel": "Product Refs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "subtitle-language",
+    "enLabel": "Subtitle Language",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "speaker-labels",
+    "enLabel": "Speaker Labels",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style-rules",
+    "enLabel": "Style Rules",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "volume-minutes",
+    "enLabel": "Volume Minutes",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deadline-priority",
+    "enLabel": "Deadline Priority",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "script-text",
+    "enLabel": "Script Text",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "accent-language",
+    "enLabel": "Accent Language",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "pacing-style",
+    "enLabel": "Pacing Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "takes-versions",
+    "enLabel": "Takes Versions",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "stems-count-format",
+    "enLabel": "Stems Count Format",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "genre-references",
+    "enLabel": "Genre References",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "loudness-target",
+    "enLabel": "Loudness Target",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "noise-issues",
+    "enLabel": "Noise Issues",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "turnaround",
+    "enLabel": "Turnaround",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "episodes-length",
+    "enLabel": "Episodes Length",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cleanup-level",
+    "enLabel": "Cleanup Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "intro-outro",
+    "enLabel": "Intro Outro",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "ads-markers",
+    "enLabel": "Ads Markers",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "chapters",
+    "enLabel": "Chapters",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "brand-tagline",
+    "enLabel": "Brand Tagline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "vibe",
+    "enLabel": "Vibe",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "lyrics",
+    "enLabel": "Lyrics",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "reference-jingles",
+    "enLabel": "Reference Jingles",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "use-case",
+    "enLabel": "Use Case",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "asset-list",
+    "enLabel": "Asset List",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "looping",
+    "enLabel": "Looping",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "naming",
+    "enLabel": "Naming",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "genre-bpm-key",
+    "enLabel": "Genre Bpm Key",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "vocals",
+    "enLabel": "Vocals",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "instruments",
+    "enLabel": "Instruments",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "complexity",
+    "enLabel": "Complexity",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "site-type",
+    "enLabel": "Site Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "pages-count",
+    "enLabel": "Pages Count",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "content-ready",
+    "enLabel": "Content Ready",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "domain-hosting",
+    "enLabel": "Domain Hosting",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "seo-performance",
+    "enLabel": "Seo Performance",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "backend-exists",
+    "enLabel": "Backend Exists",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "auth-method",
+    "enLabel": "Auth Method",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "push-notifications",
+    "enLabel": "Push Notifications",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "store-deploy",
+    "enLabel": "Store Deploy",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "release-timeline",
+    "enLabel": "Release Timeline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platform",
+    "enLabel": "Platform",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "products-variants",
+    "enLabel": "Products Variants",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "payments",
+    "enLabel": "Payments",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "shipping-logistics",
+    "enLabel": "Shipping Logistics",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "vat-tax",
+    "enLabel": "Vat Tax",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "theme-design",
+    "enLabel": "Theme Design",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "apps-plugins",
+    "enLabel": "Apps Plugins",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "new-vs-redesign",
+    "enLabel": "New Vs Redesign",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "theme",
+    "enLabel": "Theme",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "plugins",
+    "enLabel": "Plugins",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "speed-seo",
+    "enLabel": "Speed Seo",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "security-hardening",
+    "enLabel": "Security Hardening",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "hosting-access",
+    "enLabel": "Hosting Access",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "app-build-env",
+    "enLabel": "App Build Env",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "platforms-devices",
+    "enLabel": "Platforms Devices",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "scope-type",
+    "enLabel": "Scope Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "testcases-exist",
+    "enLabel": "Testcases Exist",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "bug-reporting",
+    "enLabel": "Bug Reporting",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access-credentials",
+    "enLabel": "Access Credentials",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-type",
+    "enLabel": "Target Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "authorization",
+    "enLabel": "Authorization",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "allowed-methods",
+    "enLabel": "Allowed Methods",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "retest",
+    "enLabel": "Retest",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "current-infra",
+    "enLabel": "Current Infra",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-cloud",
+    "enLabel": "Target Cloud",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cicd-needs",
+    "enLabel": "Cicd Needs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dockerization",
+    "enLabel": "Dockerization",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "monitoring-logging",
+    "enLabel": "Monitoring Logging",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "secrets",
+    "enLabel": "Secrets",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "rollback",
+    "enLabel": "Rollback",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "systems-list",
+    "enLabel": "Systems List",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "auth",
+    "enLabel": "Auth",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "endpoints-mapping",
+    "enLabel": "Endpoints Mapping",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "webhooks",
+    "enLabel": "Webhooks",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "retries-errors",
+    "enLabel": "Retries Errors",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "test-env",
+    "enLabel": "Test Env",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dataset-format",
+    "enLabel": "Dataset Format",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "kpis-questions",
+    "enLabel": "Kpis Questions",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "output",
+    "enLabel": "Output",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "confidentiality",
+    "enLabel": "Confidentiality",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "story-goal",
+    "enLabel": "Story Goal",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style-branding",
+    "enLabel": "Style Branding",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "tool",
+    "enLabel": "Tool",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "rtl-accessibility",
+    "enLabel": "Rtl Accessibility",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dashboard-tool",
+    "enLabel": "Dashboard Tool",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "data-sources",
+    "enLabel": "Data Sources",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "pages-tabs",
+    "enLabel": "Pages Tabs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "kpis",
+    "enLabel": "Kpis",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "rls-roles",
+    "enLabel": "Rls Roles",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "refresh",
+    "enLabel": "Refresh",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "handover-training",
+    "enLabel": "Handover Training",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "source-type",
+    "enLabel": "Source Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "fields-template",
+    "enLabel": "Fields Template",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "output-template",
+    "enLabel": "Output Template",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "volume-units",
+    "enLabel": "Volume Units",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "quality",
+    "enLabel": "Quality",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "sources-access",
+    "enLabel": "Sources Access",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "destination",
+    "enLabel": "Destination",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "transforms",
+    "enLabel": "Transforms",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "scheduling",
+    "enLabel": "Scheduling",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "monitoring-alerts",
+    "enLabel": "Monitoring Alerts",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "documentation",
+    "enLabel": "Documentation",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "problem-type",
+    "enLabel": "Problem Type",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "data-size",
+    "enLabel": "Data Size",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "labels-features",
+    "enLabel": "Labels Features",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "metric",
+    "enLabel": "Metric",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deployment",
+    "enLabel": "Deployment",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "interpretability",
+    "enLabel": "Interpretability",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "business-model",
+    "enLabel": "Business Model",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "market-geo",
+    "enLabel": "Market Geo",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "pricing-revenue",
+    "enLabel": "Pricing Revenue",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "funding",
+    "enLabel": "Funding",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "financials",
+    "enLabel": "Financials",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deadline-reviews",
+    "enLabel": "Deadline Reviews",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "research-objective",
+    "enLabel": "Research Objective",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "geo-segments",
+    "enLabel": "Geo Segments",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "method",
+    "enLabel": "Method",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "slides",
+    "enLabel": "Slides",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "charts",
+    "enLabel": "Charts",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "tasks-priority",
+    "enLabel": "Tasks Priority",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "hours-schedule",
+    "enLabel": "Hours Schedule",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "timezone-response",
+    "enLabel": "Timezone Response",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access-security",
+    "enLabel": "Access Security",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "methodology",
+    "enLabel": "Methodology",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "scope-timeline",
+    "enLabel": "Scope Timeline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "stakeholders",
+    "enLabel": "Stakeholders",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "artifacts",
+    "enLabel": "Artifacts",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "risk-tracking",
+    "enLabel": "Risk Tracking",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "system",
+    "enLabel": "System",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "period",
+    "enLabel": "Period",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "inputs",
+    "enLabel": "Inputs",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "vat",
+    "enLabel": "Vat",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "access-confidentiality",
+    "enLabel": "Access Confidentiality",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "roles-seniority",
+    "enLabel": "Roles Seniority",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "volume-timeline",
+    "enLabel": "Volume Timeline",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "criteria",
+    "enLabel": "Criteria",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "interview-support",
+    "enLabel": "Interview Support",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "employer-brand",
+    "enLabel": "Employer Brand",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "goal-success",
+    "enLabel": "Goal Success",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "current-situation",
+    "enLabel": "Current Situation",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "sessions-frequency",
+    "enLabel": "Sessions Frequency",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style-preference",
+    "enLabel": "Style Preference",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "boundaries",
+    "enLabel": "Boundaries",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "checkins",
+    "enLabel": "Checkins",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "goals",
+    "enLabel": "Goals",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "equipment",
+    "enLabel": "Equipment",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "diet",
+    "enLabel": "Diet",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "injuries",
+    "enLabel": "Injuries",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "focus-area",
+    "enLabel": "Focus Area",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "blockers",
+    "enLabel": "Blockers",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "routine",
+    "enLabel": "Routine",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "destinations-dates",
+    "enLabel": "Destinations Dates",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "budget-level",
+    "enLabel": "Budget Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "traveler-profile",
+    "enLabel": "Traveler Profile",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "interests",
+    "enLabel": "Interests",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "pace",
+    "enLabel": "Pace",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "constraints",
+    "enLabel": "Constraints",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "hotel-flight",
+    "enLabel": "Hotel Flight",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "event-details",
+    "enLabel": "Event Details",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "location-venue",
+    "enLabel": "Location Venue",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "guest-count",
+    "enLabel": "Guest Count",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "theme-style",
+    "enLabel": "Theme Style",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "budget-priorities",
+    "enLabel": "Budget Priorities",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "vendors",
+    "enLabel": "Vendors",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "run-of-show",
+    "enLabel": "Run Of Show",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "style-goal",
+    "enLabel": "Style Goal",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "occasions",
+    "enLabel": "Occasions",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "colors-avoid",
+    "enLabel": "Colors Avoid",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "wardrobe-photos",
+    "enLabel": "Wardrobe Photos",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "budget-brands",
+    "enLabel": "Budget Brands",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "outfit-count",
+    "enLabel": "Outfit Count",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "subject-level",
+    "enLabel": "Subject Level",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "topics",
+    "enLabel": "Topics",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "exam-name-date",
+    "enLabel": "Exam Name Date",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-score",
+    "enLabel": "Target Score",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "weak-areas",
+    "enLabel": "Weak Areas",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "plan-length",
+    "enLabel": "Plan Length",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "mock-exams",
+    "enLabel": "Mock Exams",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "dialect",
+    "enLabel": "Dialect",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "topics-interest",
+    "enLabel": "Topics Interest",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "homework",
+    "enLabel": "Homework",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "language-topics",
+    "enLabel": "Language Topics",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "code-sharing",
+    "enLabel": "Code Sharing",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deliverable",
+    "enLabel": "Deliverable",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "rubric",
+    "enLabel": "Rubric",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "deadline-milestones",
+    "enLabel": "Deadline Milestones",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "policy",
+    "enLabel": "Policy",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "target-role",
+    "enLabel": "Target Role",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "cv-linkedin",
+    "enLabel": "Cv Linkedin",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "portfolio-review",
+    "enLabel": "Portfolio Review",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "interview-stage",
+    "enLabel": "Interview Stage",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "timeline-constraints",
+    "enLabel": "Timeline Constraints",
+    "enHelp": "",
+    "count": 1
+  },
+  {
+    "sectionKey": "salary-discussion",
+    "enLabel": "Salary Discussion",
+    "enHelp": "",
+    "count": 1
+  }
+]

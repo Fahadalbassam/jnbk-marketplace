@@ -1,0 +1,36 @@
+{
+  "schema": "service-launch-availability-release-manifest/v1",
+  "domain": "services",
+  "currentReviewReleaseId": "service-launch-availability-review-candidate-2026-08-05-3",
+  "releases": [
+    {
+      "id": "service-launch-availability-review-candidate-2026-08-05",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-review-candidate-2026-08-05.json",
+      "sha256": "25a37631bf998b42fac56f9df7014a764113946f369cd40978f3206006f09770"
+    },
+    {
+      "id": "service-launch-availability-review-candidate-2026-08-05-2",
+      "version": "0.1.0-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-review-candidate-2026-08-05-2.json",
+      "sha256": "d6f8936fe97676b658bc0654370b82b44b2171f1655064b67f5c6eb53267b61f"
+    },
+    {
+      "id": "service-launch-availability-review-candidate-2026-08-05-3",
+      "version": "0.1.0-candidate.3",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-review-candidate-2026-08-05-3.json",
+      "sha256": "d4a7d73b791d09e47b50435a282bd27c896e7d3fb76b9e05b65e02c08890d6cd"
+    },
+    {
+      "id": "service-launch-availability-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-published-vnext-2026-08-17.json",
+      "sha256": "5627838e5e263a5c79826f7a56f971685026dc4886cd29da66805fbe7cb3c9b6"
+    }
+  ],
+  "currentPublishedReleaseId": "service-launch-availability-published-vnext-2026-08-17"
+}

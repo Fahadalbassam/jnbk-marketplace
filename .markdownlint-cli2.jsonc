@@ -1,0 +1,16 @@
+{
+  "config": {
+    "extends": ".markdownlint.json"
+  },
+  "globs": [
+    "docs/02-experience-brand/design-system.md",
+    "docs/02-experience-brand/shadcn-governance.md",
+    "docs/02-experience-brand/shadcn-preset-candidates.md",
+    "docs/06-engineering/configuration-v2.md",
+    "docs/06-engineering/first-vertical-slice-plan.md",
+    "docs/08-quality/testing-strategy.md",
+    "docs/09-operations/environment-matrix.md",
+    "docs/00-governance/program-status.md",
+    "docs/index.md"
+  ]
+}

@@ -1,0 +1,3883 @@
+{
+  "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+  "status": "proposal",
+  "runtimeActive": false,
+  "published": false,
+  "mobileActive": false,
+  "generatedAt": "2026-08-02",
+  "proposalNotice": "Separated vocabulary research only. It does not replace or activate the current 700-record candidate skill set.",
+  "currentCandidateAudit": {
+    "path": "data/taxonomy/services/service-taxonomy.candidate.v0.1.json",
+    "totalRecords": 700,
+    "observedTypeCounts": {
+      "framework": 28,
+      "language": 19,
+      "platform": 41,
+      "runtime": 1,
+      "tool": 133,
+      "topic": 478
+    },
+    "runtimeActiveRecords": 0
+  },
+  "ordering": "Every registry, relationship list, exact-label mapping and curation-ID list is sorted by immutable ID/key.",
+  "identityRules": [
+    "IDs are immutable and locale-independent.",
+    "Provider proficiency and evidence are separate from vocabulary membership.",
+    "Translation pairs are directional relationships between natural-language IDs, not categories.",
+    "Tools, software, platforms, frameworks and languages never become categories solely for filtering."
+  ],
+  "crossRegistryDisambiguation": {
+    "labelRule": "Labels must be unique within a registry. Cross-registry homonyms are permitted only through an explicit relationship and layer-qualified picker context.",
+    "displayRule": "Selection UIs show the semantic layer when a visible label has members in more than one registry; IDs, not labels, remain stored identity.",
+    "relationships": [
+      {
+        "conceptKey": "bookkeeping",
+        "memberIds": [
+          "skill.bookkeeping",
+          "specialization.bookkeeping"
+        ],
+        "relationshipType": "CAPABILITY_AND_SPECIALIZATION"
+      },
+      {
+        "conceptKey": "color-grading",
+        "memberIds": [
+          "skill.color-grading",
+          "specialization.color-grading"
+        ],
+        "relationshipType": "CAPABILITY_AND_SPECIALIZATION"
+      },
+      {
+        "conceptKey": "data-engineering",
+        "memberIds": [
+          "skill.data-engineering",
+          "specialization.data-engineering"
+        ],
+        "relationshipType": "CAPABILITY_AND_SPECIALIZATION"
+      },
+      {
+        "conceptKey": "devops",
+        "memberIds": [
+          "skill.devops",
+          "specialization.devops"
+        ],
+        "relationshipType": "CAPABILITY_AND_SPECIALIZATION"
+      },
+      {
+        "conceptKey": "education",
+        "memberIds": [
+          "evidence.education",
+          "industry.education"
+        ],
+        "relationshipType": "EVIDENCE_AND_INDUSTRY"
+      },
+      {
+        "conceptKey": "matlab",
+        "memberIds": [
+          "programming-language.matlab",
+          "tool.matlab"
+        ],
+        "relationshipType": "LANGUAGE_AND_TOOL"
+      },
+      {
+        "conceptKey": "seo",
+        "memberIds": [
+          "skill.seo",
+          "specialization.seo"
+        ],
+        "relationshipType": "CAPABILITY_AND_SPECIALIZATION"
+      },
+      {
+        "conceptKey": "web",
+        "memberIds": [
+          "platform.web",
+          "specialization.web"
+        ],
+        "relationshipType": "PLATFORM_AND_SPECIALIZATION"
+      }
+    ],
+    "aliasCanonicalization": [
+      {
+        "canonicalId": "tool.adobe-illustrator",
+        "aliases": [
+          "Illustrator"
+        ],
+        "retiredProposalId": "tool.illustrator"
+      }
+    ]
+  },
+  "registries": {
+    "skills": [
+      {
+        "id": "skill.accessibility-engineering",
+        "labels": {
+          "en": "Accessibility Engineering",
+          "ar": "هندسة إمكانية الوصول"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.accounting",
+        "labels": {
+          "en": "Accounting",
+          "ar": "المحاسبة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.ai-evaluation",
+        "labels": {
+          "en": "AI Evaluation",
+          "ar": "تقييم الذكاء الاصطناعي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.ai-model-integration",
+        "labels": {
+          "en": "AI Model Integration",
+          "ar": "تكامل نماذج الذكاء الاصطناعي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.android-development",
+        "labels": {
+          "en": "Android Development",
+          "ar": "تطوير أندرويد"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.api-design",
+        "labels": {
+          "en": "API Design",
+          "ar": "تصميم واجهات البرمجة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.arabic-copywriting",
+        "labels": {
+          "en": "Arabic Copywriting",
+          "ar": "كتابة المحتوى العربي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.automation-design",
+        "labels": {
+          "en": "Automation Design",
+          "ar": "تصميم الأتمتة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.backend-development",
+        "labels": {
+          "en": "Backend Development",
+          "ar": "تطوير الواجهات الخلفية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.bookkeeping",
+        "labels": {
+          "en": "Bookkeeping",
+          "ar": "مسك الدفاتر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.brand-strategy",
+        "labels": {
+          "en": "Brand Strategy",
+          "ar": "استراتيجية العلامة التجارية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.cloud-architecture",
+        "labels": {
+          "en": "Cloud Architecture",
+          "ar": "هندسة السحابة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.code-review",
+        "labels": {
+          "en": "Code Review",
+          "ar": "مراجعة الشفرة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.color-grading",
+        "labels": {
+          "en": "Color Grading",
+          "ar": "تصحيح الألوان"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.content-strategy",
+        "labels": {
+          "en": "Content Strategy",
+          "ar": "استراتيجية المحتوى"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.conversion-optimization",
+        "labels": {
+          "en": "Conversion Optimization",
+          "ar": "تحسين التحويل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.copy-editing",
+        "labels": {
+          "en": "Copy Editing",
+          "ar": "تحرير النصوص"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.customer-experience",
+        "labels": {
+          "en": "Customer Experience",
+          "ar": "تجربة العملاء"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.data-analysis",
+        "labels": {
+          "en": "Data Analysis",
+          "ar": "تحليل البيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.data-engineering",
+        "labels": {
+          "en": "Data Engineering",
+          "ar": "هندسة البيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.data-visualization",
+        "labels": {
+          "en": "Data Visualization",
+          "ar": "تصور البيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.database-design",
+        "labels": {
+          "en": "Database Design",
+          "ar": "تصميم قواعد البيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.devops",
+        "labels": {
+          "en": "DevOps",
+          "ar": "عمليات التطوير"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.digital-illustration",
+        "labels": {
+          "en": "Digital Illustration",
+          "ar": "الرسم الرقمي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.financial-modeling",
+        "labels": {
+          "en": "Financial Modeling",
+          "ar": "النمذجة المالية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.frontend-development",
+        "labels": {
+          "en": "Frontend Development",
+          "ar": "تطوير الواجهات الأمامية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.full-stack-development",
+        "labels": {
+          "en": "Full-stack Development",
+          "ar": "التطوير المتكامل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.information-architecture",
+        "labels": {
+          "en": "Information Architecture",
+          "ar": "هندسة المعلومات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.ios-development",
+        "labels": {
+          "en": "iOS Development",
+          "ar": "تطوير آي أو إس"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.localization",
+        "labels": {
+          "en": "Localization",
+          "ar": "التوطين"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.machine-learning",
+        "labels": {
+          "en": "Machine Learning",
+          "ar": "تعلم الآلة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.marketing-analytics",
+        "labels": {
+          "en": "Marketing Analytics",
+          "ar": "تحليلات التسويق"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.mobile-architecture",
+        "labels": {
+          "en": "Mobile Architecture",
+          "ar": "هندسة تطبيقات الجوال"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.motion-design",
+        "labels": {
+          "en": "Motion Design",
+          "ar": "تصميم الحركة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.operations-strategy",
+        "labels": {
+          "en": "Operations Strategy",
+          "ar": "استراتيجية العمليات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.performance-testing",
+        "labels": {
+          "en": "Performance Testing",
+          "ar": "اختبار الأداء"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.product-management",
+        "labels": {
+          "en": "Product Management",
+          "ar": "إدارة المنتجات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.project-management",
+        "labels": {
+          "en": "Project Management",
+          "ar": "إدارة المشاريع"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.qa-engineering",
+        "labels": {
+          "en": "QA Engineering",
+          "ar": "هندسة ضمان الجودة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.research-methods",
+        "labels": {
+          "en": "Research Methods",
+          "ar": "مناهج البحث"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.security-testing",
+        "labels": {
+          "en": "Security Testing",
+          "ar": "اختبار الأمن"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.seo",
+        "labels": {
+          "en": "Search Engine Optimization",
+          "ar": "تحسين محركات البحث"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.sound-design",
+        "labels": {
+          "en": "Sound Design",
+          "ar": "تصميم الصوت"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.technical-writing",
+        "labels": {
+          "en": "Technical Writing",
+          "ar": "الكتابة التقنية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.translation",
+        "labels": {
+          "en": "Translation",
+          "ar": "الترجمة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.ui-design",
+        "labels": {
+          "en": "UI Design",
+          "ar": "تصميم واجهات المستخدم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.user-research",
+        "labels": {
+          "en": "User Research",
+          "ar": "أبحاث المستخدم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.ux-design",
+        "labels": {
+          "en": "UX Design",
+          "ar": "تصميم تجربة المستخدم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.video-editing",
+        "labels": {
+          "en": "Video Editing",
+          "ar": "تحرير الفيديو"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "skill.voice-performance",
+        "labels": {
+          "en": "Voice Performance",
+          "ar": "الأداء الصوتي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "toolsSoftware": [
+      {
+        "id": "tool.adobe-after-effects",
+        "labels": {
+          "en": "Adobe After Effects",
+          "ar": "Adobe After Effects"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.adobe-illustrator",
+        "labels": {
+          "en": "Adobe Illustrator",
+          "ar": "Adobe Illustrator"
+        },
+        "aliases": {
+          "en": [
+            "Illustrator"
+          ],
+          "ar": [
+            "Illustrator"
+          ]
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.adobe-photoshop",
+        "labels": {
+          "en": "Adobe Photoshop",
+          "ar": "Adobe Photoshop"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.adobe-premiere-pro",
+        "labels": {
+          "en": "Adobe Premiere Pro",
+          "ar": "Adobe Premiere Pro"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.android-studio",
+        "labels": {
+          "en": "Android Studio",
+          "ar": "Android Studio"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.ansible",
+        "labels": {
+          "en": "Ansible",
+          "ar": "Ansible"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.autocad",
+        "labels": {
+          "en": "AutoCAD",
+          "ar": "AutoCAD"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.blender",
+        "labels": {
+          "en": "Blender",
+          "ar": "Blender"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.canva",
+        "labels": {
+          "en": "Canva",
+          "ar": "Canva"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.cinema-4d",
+        "labels": {
+          "en": "Cinema 4D",
+          "ar": "Cinema 4D"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.davinci-resolve",
+        "labels": {
+          "en": "DaVinci Resolve",
+          "ar": "DaVinci Resolve"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.docker",
+        "labels": {
+          "en": "Docker",
+          "ar": "Docker"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.excel",
+        "labels": {
+          "en": "Microsoft Excel",
+          "ar": "Microsoft Excel"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.figma",
+        "labels": {
+          "en": "Figma",
+          "ar": "Figma"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.final-cut-pro",
+        "labels": {
+          "en": "Final Cut Pro",
+          "ar": "Final Cut Pro"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.firebase-console",
+        "labels": {
+          "en": "Firebase Console",
+          "ar": "Firebase Console"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.git",
+        "labels": {
+          "en": "Git",
+          "ar": "Git"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.github",
+        "labels": {
+          "en": "GitHub",
+          "ar": "GitHub"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.gitlab",
+        "labels": {
+          "en": "GitLab",
+          "ar": "GitLab"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.google-analytics",
+        "labels": {
+          "en": "Google Analytics",
+          "ar": "Google Analytics"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.google-sheets",
+        "labels": {
+          "en": "Google Sheets",
+          "ar": "Google Sheets"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.jira",
+        "labels": {
+          "en": "Jira",
+          "ar": "Jira"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.kubernetes",
+        "labels": {
+          "en": "Kubernetes",
+          "ar": "Kubernetes"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.looker-studio",
+        "labels": {
+          "en": "Looker Studio",
+          "ar": "Looker Studio"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.mailchimp",
+        "labels": {
+          "en": "Mailchimp",
+          "ar": "Mailchimp"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.matlab",
+        "labels": {
+          "en": "MATLAB",
+          "ar": "MATLAB"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.microsoft-word",
+        "labels": {
+          "en": "Microsoft Word",
+          "ar": "Microsoft Word"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.notion",
+        "labels": {
+          "en": "Notion",
+          "ar": "Notion"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.power-bi",
+        "labels": {
+          "en": "Power BI",
+          "ar": "Power BI"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.powerpoint",
+        "labels": {
+          "en": "Microsoft PowerPoint",
+          "ar": "Microsoft PowerPoint"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.pro-tools",
+        "labels": {
+          "en": "Pro Tools",
+          "ar": "Pro Tools"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.quickbooks",
+        "labels": {
+          "en": "QuickBooks",
+          "ar": "QuickBooks"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.reaper",
+        "labels": {
+          "en": "REAPER",
+          "ar": "REAPER"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.salesforce",
+        "labels": {
+          "en": "Salesforce",
+          "ar": "Salesforce"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.semrush",
+        "labels": {
+          "en": "Semrush",
+          "ar": "Semrush"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.slack",
+        "labels": {
+          "en": "Slack",
+          "ar": "Slack"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.tableau",
+        "labels": {
+          "en": "Tableau",
+          "ar": "Tableau"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.terraform",
+        "labels": {
+          "en": "Terraform",
+          "ar": "Terraform"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.visual-studio",
+        "labels": {
+          "en": "Visual Studio",
+          "ar": "Visual Studio"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.visual-studio-code",
+        "labels": {
+          "en": "Visual Studio Code",
+          "ar": "Visual Studio Code"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.xcode",
+        "labels": {
+          "en": "Xcode",
+          "ar": "Xcode"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.zendesk",
+        "labels": {
+          "en": "Zendesk",
+          "ar": "Zendesk"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "tool.zoom",
+        "labels": {
+          "en": "Zoom",
+          "ar": "Zoom"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "platforms": [
+      {
+        "id": "platform.android",
+        "labels": {
+          "en": "Android",
+          "ar": "أندرويد"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.aws",
+        "labels": {
+          "en": "Amazon Web Services",
+          "ar": "Amazon Web Services"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.azure",
+        "labels": {
+          "en": "Microsoft Azure",
+          "ar": "Microsoft Azure"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.cloudflare",
+        "labels": {
+          "en": "Cloudflare",
+          "ar": "Cloudflare"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.discord",
+        "labels": {
+          "en": "Discord",
+          "ar": "Discord"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.facebook",
+        "labels": {
+          "en": "Facebook",
+          "ar": "Facebook"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.google-cloud",
+        "labels": {
+          "en": "Google Cloud",
+          "ar": "Google Cloud"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.instagram",
+        "labels": {
+          "en": "Instagram",
+          "ar": "Instagram"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.ios",
+        "labels": {
+          "en": "iOS",
+          "ar": "آي أو إس"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.linkedin",
+        "labels": {
+          "en": "LinkedIn",
+          "ar": "LinkedIn"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.macos",
+        "labels": {
+          "en": "macOS",
+          "ar": "ماك أو إس"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.salla",
+        "labels": {
+          "en": "Salla",
+          "ar": "سلة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.shopify",
+        "labels": {
+          "en": "Shopify",
+          "ar": "Shopify"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.snapchat",
+        "labels": {
+          "en": "Snapchat",
+          "ar": "Snapchat"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.telegram",
+        "labels": {
+          "en": "Telegram",
+          "ar": "Telegram"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.tiktok",
+        "labels": {
+          "en": "TikTok",
+          "ar": "TikTok"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.vercel",
+        "labels": {
+          "en": "Vercel",
+          "ar": "Vercel"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.web",
+        "labels": {
+          "en": "Web",
+          "ar": "الويب"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.whatsapp",
+        "labels": {
+          "en": "WhatsApp",
+          "ar": "WhatsApp"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.windows",
+        "labels": {
+          "en": "Windows",
+          "ar": "ويندوز"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.wordpress",
+        "labels": {
+          "en": "WordPress",
+          "ar": "WordPress"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.youtube",
+        "labels": {
+          "en": "YouTube",
+          "ar": "YouTube"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "platform.zid",
+        "labels": {
+          "en": "Zid",
+          "ar": "زد"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "frameworksSdks": [
+      {
+        "id": "framework.android-sdk",
+        "labels": {
+          "en": "Android SDK",
+          "ar": "Android SDK"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.angular",
+        "labels": {
+          "en": "Angular",
+          "ar": "Angular"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.aspnet-core",
+        "labels": {
+          "en": "ASP.NET Core",
+          "ar": "ASP.NET Core"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.django",
+        "labels": {
+          "en": "Django",
+          "ar": "Django"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.dotnet-maui",
+        "labels": {
+          "en": ".NET MAUI",
+          "ar": ".NET MAUI"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.expo",
+        "labels": {
+          "en": "Expo",
+          "ar": "Expo"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.fastapi",
+        "labels": {
+          "en": "FastAPI",
+          "ar": "FastAPI"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.flutter",
+        "labels": {
+          "en": "Flutter",
+          "ar": "Flutter"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.jetpack-compose",
+        "labels": {
+          "en": "Jetpack Compose",
+          "ar": "Jetpack Compose"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.laravel",
+        "labels": {
+          "en": "Laravel",
+          "ar": "Laravel"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.nestjs",
+        "labels": {
+          "en": "NestJS",
+          "ar": "NestJS"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.nextjs",
+        "labels": {
+          "en": "Next.js",
+          "ar": "Next.js"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.nodejs",
+        "labels": {
+          "en": "Node.js",
+          "ar": "Node.js"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.pandas",
+        "labels": {
+          "en": "pandas",
+          "ar": "pandas"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.pytorch",
+        "labels": {
+          "en": "PyTorch",
+          "ar": "PyTorch"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.react",
+        "labels": {
+          "en": "React",
+          "ar": "React"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.react-native",
+        "labels": {
+          "en": "React Native",
+          "ar": "React Native"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.scikit-learn",
+        "labels": {
+          "en": "scikit-learn",
+          "ar": "scikit-learn"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.spring-boot",
+        "labels": {
+          "en": "Spring Boot",
+          "ar": "Spring Boot"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.swiftui",
+        "labels": {
+          "en": "SwiftUI",
+          "ar": "SwiftUI"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.tensorflow",
+        "labels": {
+          "en": "TensorFlow",
+          "ar": "TensorFlow"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.uikit",
+        "labels": {
+          "en": "UIKit",
+          "ar": "UIKit"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "framework.vue",
+        "labels": {
+          "en": "Vue",
+          "ar": "Vue"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "programmingLanguages": [
+      {
+        "id": "programming-language.c",
+        "labels": {
+          "en": "C",
+          "ar": "C"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.cpp",
+        "labels": {
+          "en": "C++",
+          "ar": "C++"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.csharp",
+        "labels": {
+          "en": "C#",
+          "ar": "C#"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.dart",
+        "labels": {
+          "en": "Dart",
+          "ar": "Dart"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.go",
+        "labels": {
+          "en": "Go",
+          "ar": "Go"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.html-css",
+        "labels": {
+          "en": "HTML & CSS",
+          "ar": "HTML & CSS"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.java",
+        "labels": {
+          "en": "Java",
+          "ar": "Java"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.javascript",
+        "labels": {
+          "en": "JavaScript",
+          "ar": "JavaScript"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.kotlin",
+        "labels": {
+          "en": "Kotlin",
+          "ar": "Kotlin"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.matlab",
+        "labels": {
+          "en": "MATLAB",
+          "ar": "MATLAB"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.objective-c",
+        "labels": {
+          "en": "Objective-C",
+          "ar": "Objective-C"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.php",
+        "labels": {
+          "en": "PHP",
+          "ar": "PHP"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.python",
+        "labels": {
+          "en": "Python",
+          "ar": "Python"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.r",
+        "labels": {
+          "en": "R",
+          "ar": "R"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.ruby",
+        "labels": {
+          "en": "Ruby",
+          "ar": "Ruby"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.rust",
+        "labels": {
+          "en": "Rust",
+          "ar": "Rust"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.sql",
+        "labels": {
+          "en": "SQL",
+          "ar": "SQL"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.swift",
+        "labels": {
+          "en": "Swift",
+          "ar": "Swift"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "programming-language.typescript",
+        "labels": {
+          "en": "TypeScript",
+          "ar": "TypeScript"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "naturalLanguages": [
+      {
+        "id": "natural-language.arabic",
+        "labels": {
+          "en": "Arabic",
+          "ar": "العربية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.bengali",
+        "labels": {
+          "en": "Bengali",
+          "ar": "البنغالية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.chinese",
+        "labels": {
+          "en": "Chinese",
+          "ar": "الصينية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.english",
+        "labels": {
+          "en": "English",
+          "ar": "الإنجليزية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.french",
+        "labels": {
+          "en": "French",
+          "ar": "الفرنسية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.german",
+        "labels": {
+          "en": "German",
+          "ar": "الألمانية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.hindi",
+        "labels": {
+          "en": "Hindi",
+          "ar": "الهندية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.indonesian",
+        "labels": {
+          "en": "Indonesian",
+          "ar": "الإندونيسية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.italian",
+        "labels": {
+          "en": "Italian",
+          "ar": "الإيطالية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.japanese",
+        "labels": {
+          "en": "Japanese",
+          "ar": "اليابانية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.korean",
+        "labels": {
+          "en": "Korean",
+          "ar": "الكورية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.persian",
+        "labels": {
+          "en": "Persian",
+          "ar": "الفارسية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.spanish",
+        "labels": {
+          "en": "Spanish",
+          "ar": "الإسبانية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.turkish",
+        "labels": {
+          "en": "Turkish",
+          "ar": "التركية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "natural-language.urdu",
+        "labels": {
+          "en": "Urdu",
+          "ar": "الأردية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "specializations": [
+      {
+        "id": "specialization.ai-ml",
+        "labels": {
+          "en": "AI & Machine Learning",
+          "ar": "الذكاء الاصطناعي وتعلم الآلة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.backend",
+        "labels": {
+          "en": "Backend",
+          "ar": "الواجهات الخلفية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.bookkeeping",
+        "labels": {
+          "en": "Bookkeeping",
+          "ar": "مسك الدفاتر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.branding",
+        "labels": {
+          "en": "Branding",
+          "ar": "العلامة التجارية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.cloud",
+        "labels": {
+          "en": "Cloud",
+          "ar": "السحابة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.coaching",
+        "labels": {
+          "en": "Coaching",
+          "ar": "التدريب"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.color-grading",
+        "labels": {
+          "en": "Color Grading",
+          "ar": "تصحيح الألوان"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.cybersecurity",
+        "labels": {
+          "en": "Cybersecurity",
+          "ar": "الأمن السيبراني"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.data-engineering",
+        "labels": {
+          "en": "Data Engineering",
+          "ar": "هندسة البيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.devops",
+        "labels": {
+          "en": "DevOps",
+          "ar": "عمليات التطوير"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.ecommerce",
+        "labels": {
+          "en": "E-commerce",
+          "ar": "التجارة الإلكترونية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.frontend",
+        "labels": {
+          "en": "Frontend",
+          "ar": "الواجهات الأمامية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.full-stack",
+        "labels": {
+          "en": "Full-stack",
+          "ar": "تطوير متكامل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.mobile",
+        "labels": {
+          "en": "Mobile",
+          "ar": "تطبيقات الجوال"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.motion-graphics",
+        "labels": {
+          "en": "Motion Graphics",
+          "ar": "الرسوم المتحركة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.operations",
+        "labels": {
+          "en": "Operations",
+          "ar": "العمليات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.podcast-production",
+        "labels": {
+          "en": "Podcast Production",
+          "ar": "إنتاج البودكاست"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.product",
+        "labels": {
+          "en": "Product",
+          "ar": "المنتجات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.qa",
+        "labels": {
+          "en": "Quality Assurance",
+          "ar": "ضمان الجودة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.seo",
+        "labels": {
+          "en": "SEO",
+          "ar": "تحسين محركات البحث"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.strategy",
+        "labels": {
+          "en": "Strategy",
+          "ar": "الاستراتيجية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.ui-ux",
+        "labels": {
+          "en": "UI/UX",
+          "ar": "واجهات وتجربة المستخدم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.video-post-production",
+        "labels": {
+          "en": "Video Post-production",
+          "ar": "ما بعد إنتاج الفيديو"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "specialization.web",
+        "labels": {
+          "en": "Web",
+          "ar": "الويب"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "industries": [
+      {
+        "id": "industry.construction",
+        "labels": {
+          "en": "Construction",
+          "ar": "الإنشاءات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.education",
+        "labels": {
+          "en": "Education",
+          "ar": "التعليم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.energy",
+        "labels": {
+          "en": "Energy",
+          "ar": "الطاقة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.financial-services",
+        "labels": {
+          "en": "Financial Services",
+          "ar": "الخدمات المالية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.food-hospitality",
+        "labels": {
+          "en": "Food & Hospitality",
+          "ar": "الأغذية والضيافة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.government",
+        "labels": {
+          "en": "Government",
+          "ar": "الحكومة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.healthcare",
+        "labels": {
+          "en": "Healthcare",
+          "ar": "الرعاية الصحية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.logistics",
+        "labels": {
+          "en": "Logistics",
+          "ar": "الخدمات اللوجستية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.manufacturing",
+        "labels": {
+          "en": "Manufacturing",
+          "ar": "التصنيع"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.media-entertainment",
+        "labels": {
+          "en": "Media & Entertainment",
+          "ar": "الإعلام والترفيه"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.nonprofit",
+        "labels": {
+          "en": "Nonprofit",
+          "ar": "القطاع غير الربحي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.professional-services",
+        "labels": {
+          "en": "Professional Services",
+          "ar": "الخدمات المهنية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.real-estate",
+        "labels": {
+          "en": "Real Estate",
+          "ar": "العقارات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.retail-ecommerce",
+        "labels": {
+          "en": "Retail & E-commerce",
+          "ar": "التجزئة والتجارة الإلكترونية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.technology",
+        "labels": {
+          "en": "Technology",
+          "ar": "التقنية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "industry.travel-tourism",
+        "labels": {
+          "en": "Travel & Tourism",
+          "ar": "السفر والسياحة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "deliverables": [
+      {
+        "id": "deliverable.accessibility-audit",
+        "labels": {
+          "en": "Accessibility Audit",
+          "ar": "تدقيق إمكانية الوصول"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.api",
+        "labels": {
+          "en": "API",
+          "ar": "واجهة برمجة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.app-store-submission",
+        "labels": {
+          "en": "App Store Submission",
+          "ar": "رفع التطبيق إلى المتجر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.automation-workflow",
+        "labels": {
+          "en": "Automation Workflow",
+          "ar": "سير عمل مؤتمت"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.brand-guide",
+        "labels": {
+          "en": "Brand Guide",
+          "ar": "دليل العلامة التجارية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.business-plan",
+        "labels": {
+          "en": "Business Plan",
+          "ar": "خطة عمل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.caption-file",
+        "labels": {
+          "en": "Caption File",
+          "ar": "ملف ترجمة نصية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.codebase",
+        "labels": {
+          "en": "Codebase",
+          "ar": "قاعدة شفرة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.dashboard",
+        "labels": {
+          "en": "Dashboard",
+          "ar": "لوحة معلومات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.data-model",
+        "labels": {
+          "en": "Data Model",
+          "ar": "نموذج بيانات"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.design-system",
+        "labels": {
+          "en": "Design System",
+          "ar": "نظام تصميم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.edited-video",
+        "labels": {
+          "en": "Edited Video",
+          "ar": "فيديو محرر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.financial-model",
+        "labels": {
+          "en": "Financial Model",
+          "ar": "نموذج مالي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.full-application",
+        "labels": {
+          "en": "Full Application",
+          "ar": "تطبيق كامل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.illustration-set",
+        "labels": {
+          "en": "Illustration Set",
+          "ar": "مجموعة رسوم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.localization-package",
+        "labels": {
+          "en": "Localization Package",
+          "ar": "حزمة توطين"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.logo-package",
+        "labels": {
+          "en": "Logo Package",
+          "ar": "حزمة شعار"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.maintenance-plan",
+        "labels": {
+          "en": "Maintenance Plan",
+          "ar": "خطة صيانة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.market-research-report",
+        "labels": {
+          "en": "Market Research Report",
+          "ar": "تقرير أبحاث سوق"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.migration",
+        "labels": {
+          "en": "Migration",
+          "ar": "ترحيل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.mix-master",
+        "labels": {
+          "en": "Mix & Master",
+          "ar": "مزج وماستر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.mobile-mvp",
+        "labels": {
+          "en": "Mobile MVP",
+          "ar": "منتج جوال أولي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.motion-graphics-video",
+        "labels": {
+          "en": "Motion Graphics Video",
+          "ar": "فيديو رسوم متحركة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.performance-report",
+        "labels": {
+          "en": "Performance Report",
+          "ar": "تقرير أداء"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.presentation-deck",
+        "labels": {
+          "en": "Presentation Deck",
+          "ar": "عرض تقديمي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.prototype",
+        "labels": {
+          "en": "Prototype",
+          "ar": "نموذج أولي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.qa-report",
+        "labels": {
+          "en": "QA Report",
+          "ar": "تقرير ضمان جودة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.research-summary",
+        "labels": {
+          "en": "Research Summary",
+          "ar": "ملخص بحث"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.security-assessment",
+        "labels": {
+          "en": "Security Assessment",
+          "ar": "تقييم أمني"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.seo-audit",
+        "labels": {
+          "en": "SEO Audit",
+          "ar": "تدقيق تحسين محركات البحث"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.source-files",
+        "labels": {
+          "en": "Source Files",
+          "ar": "ملفات المصدر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.strategy-roadmap",
+        "labels": {
+          "en": "Strategy Roadmap",
+          "ar": "خارطة طريق استراتيجية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.technical-documentation",
+        "labels": {
+          "en": "Technical Documentation",
+          "ar": "توثيق تقني"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.translation-file",
+        "labels": {
+          "en": "Translation File",
+          "ar": "ملف ترجمة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.ux-research-report",
+        "labels": {
+          "en": "UX Research Report",
+          "ar": "تقرير أبحاث تجربة المستخدم"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.voice-over-audio",
+        "labels": {
+          "en": "Voice-over Audio",
+          "ar": "تسجيل تعليق صوتي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "deliverable.website",
+        "labels": {
+          "en": "Website",
+          "ar": "موقع ويب"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "deliveryModes": [
+      {
+        "id": "delivery-mode.digital-delivery",
+        "labels": {
+          "en": "Digital Delivery",
+          "ar": "تسليم رقمي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "delivery-mode.hybrid",
+        "labels": {
+          "en": "Hybrid",
+          "ar": "هجين"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "delivery-mode.live-session",
+        "labels": {
+          "en": "Live Session",
+          "ar": "جلسة مباشرة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "delivery-mode.on-site",
+        "labels": {
+          "en": "On-site",
+          "ar": "في الموقع"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "delivery-mode.recurring-service",
+        "labels": {
+          "en": "Recurring Service",
+          "ar": "خدمة متكررة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "delivery-mode.remote",
+        "labels": {
+          "en": "Remote",
+          "ar": "عن بعد"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "engagementModels": [
+      {
+        "id": "engagement-model.consultation",
+        "labels": {
+          "en": "Consultation",
+          "ar": "استشارة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.fixed",
+        "labels": {
+          "en": "Fixed",
+          "ar": "ثابت"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.fixed-unit",
+        "labels": {
+          "en": "Fixed Unit",
+          "ar": "وحدة ثابتة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.hourly",
+        "labels": {
+          "en": "Hourly",
+          "ar": "بالساعة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.milestone",
+        "labels": {
+          "en": "Milestone",
+          "ar": "مرحلة عمل"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.package",
+        "labels": {
+          "en": "Package",
+          "ar": "باقة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.retainer",
+        "labels": {
+          "en": "Retainer",
+          "ar": "تعاقد مستمر"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "engagement-model.subscription",
+        "labels": {
+          "en": "Subscription",
+          "ar": "اشتراك"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ],
+    "providerEvidenceTypes": [
+      {
+        "id": "evidence.business-registration",
+        "labels": {
+          "en": "Business Registration",
+          "ar": "السجل التجاري"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.certification",
+        "labels": {
+          "en": "Certification",
+          "ar": "شهادة مهنية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.education",
+        "labels": {
+          "en": "Education",
+          "ar": "المؤهل التعليمي"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.experience",
+        "labels": {
+          "en": "Experience",
+          "ar": "الخبرة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.facility-license",
+        "labels": {
+          "en": "Facility License",
+          "ar": "ترخيص المنشأة"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.identity",
+        "labels": {
+          "en": "Identity",
+          "ar": "الهوية"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.insurance",
+        "labels": {
+          "en": "Insurance",
+          "ar": "التأمين"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.portfolio",
+        "labels": {
+          "en": "Portfolio",
+          "ar": "معرض الأعمال"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      },
+      {
+        "id": "evidence.professional-license",
+        "labels": {
+          "en": "Professional License",
+          "ar": "الترخيص المهني"
+        },
+        "status": "proposal",
+        "nativeReviewRequired": true
+      }
+    ]
+  },
+  "currentCandidateMigrationManifest": {
+    "sourcePath": "data/taxonomy/services/service-taxonomy.candidate.v0.1.json",
+    "sourceArtifactSha256": "eecf26a7198511b9717e7caf6c6b47f9e31dcb5a5f6fec84fffdb05cc53d7b14",
+    "sourceRecordCount": 700,
+    "sourceRecordIdDigestSha256": "bfbd8cc893ff13a4dc095bb04c13abea9f2592376167448bcd24071f96d20605",
+    "sourceRecordIdDigestCanonicalization": "Extract $.skills[*].id, require ASCII, sort ascending by Unicode code unit, join with U+000A LF and no trailing newline, encode UTF-8, then emit lowercase SHA-256 hexadecimal.",
+    "classificationVersion": "services-vocabulary-migration-review-v1",
+    "matchingRule": "NFKC-normalized, trimmed, case-folded English-label equality; exact matches remain reviewer-approved proposals, never automatic activation.",
+    "proposedRegistryBySourceType": {
+      "framework": "frameworksSdks",
+      "language": "programmingLanguages",
+      "platform": "platforms",
+      "runtime": "frameworksSdks",
+      "tool": "toolsSoftware",
+      "topic": "semanticCurationQueue"
+    },
+    "exactLabelMappings": [
+      {
+        "sourceId": "skill_accounting",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.accounting"
+        ]
+      },
+      {
+        "sourceId": "skill_adobe-after-effects",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.adobe-after-effects"
+        ]
+      },
+      {
+        "sourceId": "skill_adobe-illustrator",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.adobe-illustrator"
+        ]
+      },
+      {
+        "sourceId": "skill_adobe-photoshop",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.adobe-photoshop"
+        ]
+      },
+      {
+        "sourceId": "skill_adobe-premiere-pro",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.adobe-premiere-pro"
+        ]
+      },
+      {
+        "sourceId": "skill_android-development",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.android-development"
+        ]
+      },
+      {
+        "sourceId": "skill_angular",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.angular"
+        ]
+      },
+      {
+        "sourceId": "skill_ansible",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.ansible"
+        ]
+      },
+      {
+        "sourceId": "skill_app-store-submission",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "deliverable.app-store-submission"
+        ]
+      },
+      {
+        "sourceId": "skill_asp-net-core",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.aspnet-core"
+        ]
+      },
+      {
+        "sourceId": "skill_blender",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.blender"
+        ]
+      },
+      {
+        "sourceId": "skill_bookkeeping",
+        "action": "DISAMBIGUATE_EXACT_LABEL",
+        "targetIds": [
+          "skill.bookkeeping",
+          "specialization.bookkeeping"
+        ]
+      },
+      {
+        "sourceId": "skill_business-plan",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "deliverable.business-plan"
+        ]
+      },
+      {
+        "sourceId": "skill_c-plus-plus",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.cpp"
+        ]
+      },
+      {
+        "sourceId": "skill_c-sharp",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.csharp"
+        ]
+      },
+      {
+        "sourceId": "skill_canva",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.canva"
+        ]
+      },
+      {
+        "sourceId": "skill_cinema-4d",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.cinema-4d"
+        ]
+      },
+      {
+        "sourceId": "skill_cloudflare",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "platform.cloudflare"
+        ]
+      },
+      {
+        "sourceId": "skill_color-grading",
+        "action": "DISAMBIGUATE_EXACT_LABEL",
+        "targetIds": [
+          "skill.color-grading",
+          "specialization.color-grading"
+        ]
+      },
+      {
+        "sourceId": "skill_content-strategy",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.content-strategy"
+        ]
+      },
+      {
+        "sourceId": "skill_copy-editing",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.copy-editing"
+        ]
+      },
+      {
+        "sourceId": "skill_dart",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.dart"
+        ]
+      },
+      {
+        "sourceId": "skill_data-analysis",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.data-analysis"
+        ]
+      },
+      {
+        "sourceId": "skill_data-visualization",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.data-visualization"
+        ]
+      },
+      {
+        "sourceId": "skill_davinci-resolve",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.davinci-resolve"
+        ]
+      },
+      {
+        "sourceId": "skill_design-system",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "deliverable.design-system"
+        ]
+      },
+      {
+        "sourceId": "skill_digital-illustration",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.digital-illustration"
+        ]
+      },
+      {
+        "sourceId": "skill_django",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.django"
+        ]
+      },
+      {
+        "sourceId": "skill_docker",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.docker"
+        ]
+      },
+      {
+        "sourceId": "skill_expo",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.expo"
+        ]
+      },
+      {
+        "sourceId": "skill_fastapi",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.fastapi"
+        ]
+      },
+      {
+        "sourceId": "skill_figma",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.figma"
+        ]
+      },
+      {
+        "sourceId": "skill_final-cut-pro",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.final-cut-pro"
+        ]
+      },
+      {
+        "sourceId": "skill_financial-model",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "deliverable.financial-model"
+        ]
+      },
+      {
+        "sourceId": "skill_flutter",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.flutter"
+        ]
+      },
+      {
+        "sourceId": "skill_go",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.go"
+        ]
+      },
+      {
+        "sourceId": "skill_google-cloud",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "platform.google-cloud"
+        ]
+      },
+      {
+        "sourceId": "skill_google-sheets",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.google-sheets"
+        ]
+      },
+      {
+        "sourceId": "skill_information-architecture",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.information-architecture"
+        ]
+      },
+      {
+        "sourceId": "skill_ios-development",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.ios-development"
+        ]
+      },
+      {
+        "sourceId": "skill_java",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.java"
+        ]
+      },
+      {
+        "sourceId": "skill_javascript",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.javascript"
+        ]
+      },
+      {
+        "sourceId": "skill_jetpack-compose",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.jetpack-compose"
+        ]
+      },
+      {
+        "sourceId": "skill_jira",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.jira"
+        ]
+      },
+      {
+        "sourceId": "skill_kotlin",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.kotlin"
+        ]
+      },
+      {
+        "sourceId": "skill_kubernetes",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.kubernetes"
+        ]
+      },
+      {
+        "sourceId": "skill_laravel",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.laravel"
+        ]
+      },
+      {
+        "sourceId": "skill_localization",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.localization"
+        ]
+      },
+      {
+        "sourceId": "skill_looker-studio",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.looker-studio"
+        ]
+      },
+      {
+        "sourceId": "skill_machine-learning",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.machine-learning"
+        ]
+      },
+      {
+        "sourceId": "skill_mailchimp",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.mailchimp"
+        ]
+      },
+      {
+        "sourceId": "skill_motion-graphics",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "specialization.motion-graphics"
+        ]
+      },
+      {
+        "sourceId": "skill_nestjs",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.nestjs"
+        ]
+      },
+      {
+        "sourceId": "skill_next-js",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.nextjs"
+        ]
+      },
+      {
+        "sourceId": "skill_node-js",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.nodejs"
+        ]
+      },
+      {
+        "sourceId": "skill_notion",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.notion"
+        ]
+      },
+      {
+        "sourceId": "skill_pandas",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.pandas"
+        ]
+      },
+      {
+        "sourceId": "skill_php",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.php"
+        ]
+      },
+      {
+        "sourceId": "skill_power-bi",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.power-bi"
+        ]
+      },
+      {
+        "sourceId": "skill_pro-tools",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.pro-tools"
+        ]
+      },
+      {
+        "sourceId": "skill_project-management",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.project-management"
+        ]
+      },
+      {
+        "sourceId": "skill_python",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.python"
+        ]
+      },
+      {
+        "sourceId": "skill_pytorch",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.pytorch"
+        ]
+      },
+      {
+        "sourceId": "skill_quickbooks",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.quickbooks"
+        ]
+      },
+      {
+        "sourceId": "skill_r",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.r"
+        ]
+      },
+      {
+        "sourceId": "skill_react",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.react"
+        ]
+      },
+      {
+        "sourceId": "skill_react-native",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.react-native"
+        ]
+      },
+      {
+        "sourceId": "skill_reaper",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.reaper"
+        ]
+      },
+      {
+        "sourceId": "skill_rust",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.rust"
+        ]
+      },
+      {
+        "sourceId": "skill_scikit-learn",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.scikit-learn"
+        ]
+      },
+      {
+        "sourceId": "skill_semrush",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.semrush"
+        ]
+      },
+      {
+        "sourceId": "skill_seo",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "specialization.seo"
+        ]
+      },
+      {
+        "sourceId": "skill_shopify",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "platform.shopify"
+        ]
+      },
+      {
+        "sourceId": "skill_sound-design",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.sound-design"
+        ]
+      },
+      {
+        "sourceId": "skill_spring-boot",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.spring-boot"
+        ]
+      },
+      {
+        "sourceId": "skill_sql",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.sql"
+        ]
+      },
+      {
+        "sourceId": "skill_swift",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.swift"
+        ]
+      },
+      {
+        "sourceId": "skill_swiftui",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.swiftui"
+        ]
+      },
+      {
+        "sourceId": "skill_tableau",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.tableau"
+        ]
+      },
+      {
+        "sourceId": "skill_technical-writing",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.technical-writing"
+        ]
+      },
+      {
+        "sourceId": "skill_tensorflow",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "framework.tensorflow"
+        ]
+      },
+      {
+        "sourceId": "skill_terraform",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.terraform"
+        ]
+      },
+      {
+        "sourceId": "skill_translation",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.translation"
+        ]
+      },
+      {
+        "sourceId": "skill_typescript",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "programming-language.typescript"
+        ]
+      },
+      {
+        "sourceId": "skill_ui-design",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.ui-design"
+        ]
+      },
+      {
+        "sourceId": "skill_user-research",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.user-research"
+        ]
+      },
+      {
+        "sourceId": "skill_ux-design",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.ux-design"
+        ]
+      },
+      {
+        "sourceId": "skill_vercel",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "platform.vercel"
+        ]
+      },
+      {
+        "sourceId": "skill_video-editing",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "skill.video-editing"
+        ]
+      },
+      {
+        "sourceId": "skill_wordpress",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "platform.wordpress"
+        ]
+      },
+      {
+        "sourceId": "skill_zendesk",
+        "action": "EXACT_LABEL_REVIEW",
+        "targetIds": [
+          "tool.zendesk"
+        ]
+      }
+    ],
+    "curationRequiredSourceIds": [
+      "skill_2d-animation",
+      "skill_3d-animation",
+      "skill_3d-logo",
+      "skill_3d-modeling",
+      "skill_3d-rendering",
+      "skill_3d-rigging",
+      "skill_3ds-max",
+      "skill_a-b-testing",
+      "skill_ableton-live",
+      "skill_academic-writing",
+      "skill_accessibility-a11y",
+      "skill_accounts-payable",
+      "skill_accounts-receivable",
+      "skill_acf",
+      "skill_ad-copy",
+      "skill_adobe-animate",
+      "skill_adobe-audition",
+      "skill_adobe-indesign",
+      "skill_adobe-lightroom",
+      "skill_adobe-xd",
+      "skill_affinity-designer",
+      "skill_agile",
+      "skill_ahrefs",
+      "skill_airflow",
+      "skill_algorithms",
+      "skill_ambience",
+      "skill_amplitude",
+      "skill_animation-principles",
+      "skill_api-documentation",
+      "skill_api-integration",
+      "skill_apns",
+      "skill_app-campaigns",
+      "skill_app-performance",
+      "skill_app-translation",
+      "skill_arabic-conversation",
+      "skill_arabic-language",
+      "skill_arabic-proofreading",
+      "skill_arabic-rtl",
+      "skill_arabic-subtitles",
+      "skill_arabic-to-english",
+      "skill_arabic-voice-over",
+      "skill_arabic-writing",
+      "skill_article-writing",
+      "skill_asana",
+      "skill_asp-net",
+      "skill_assignment-help",
+      "skill_astro",
+      "skill_ats-resume",
+      "skill_audacity",
+      "skill_audio-branding",
+      "skill_audio-cleanup",
+      "skill_audio-editing",
+      "skill_audio-mixing",
+      "skill_audio-sync",
+      "skill_auth0",
+      "skill_autodesk-maya",
+      "skill_automation-testing",
+      "skill_aws",
+      "skill_azure",
+      "skill_azure-data-factory",
+      "skill_backups",
+      "skill_banner-design",
+      "skill_bcrypt",
+      "skill_beat-making",
+      "skill_bigcommerce",
+      "skill_bigquery",
+      "skill_birthday-party-planning",
+      "skill_blog-content",
+      "skill_blog-writing",
+      "skill_body-recomposition",
+      "skill_bootstrap",
+      "skill_brand-guidelines",
+      "skill_brand-identity",
+      "skill_brand-mark",
+      "skill_brand-positioning",
+      "skill_brand-style-guide",
+      "skill_brand-templates",
+      "skill_brand-voice",
+      "skill_brochure-design",
+      "skill_budget-planning",
+      "skill_budget-travel",
+      "skill_bug-reporting",
+      "skill_business-card",
+      "skill_business-coaching",
+      "skill_business-model-canvas",
+      "skill_calculus",
+      "skill_calendar-management",
+      "skill_candidate-screening",
+      "skill_capcut",
+      "skill_capsule-wardrobe",
+      "skill_captions",
+      "skill_career-coaching",
+      "skill_career-guidance",
+      "skill_cart-and-checkout",
+      "skill_chakra-ui",
+      "skill_character-design",
+      "skill_character-rigging",
+      "skill_checkout-optimization",
+      "skill_checkout-ui",
+      "skill_chemistry-tutoring",
+      "skill_childrens-book-illustration",
+      "skill_ci-cd",
+      "skill_citation-formatting",
+      "skill_classification",
+      "skill_clip-studio-paint",
+      "skill_cloudflare-r2",
+      "skill_cloudflare-waf",
+      "skill_cloudflare-workers",
+      "skill_cmyk-print",
+      "skill_color-analysis",
+      "skill_color-palette",
+      "skill_community-management",
+      "skill_competitor-analysis",
+      "skill_competitor-research",
+      "skill_component-library",
+      "skill_computer-vision",
+      "skill_content-calendar",
+      "skill_content-creation",
+      "skill_content-repurposing",
+      "skill_conversational-practice",
+      "skill_conversion-api",
+      "skill_conversion-tracking",
+      "skill_copywriting",
+      "skill_core-web-vitals",
+      "skill_corporate-event",
+      "skill_corporate-events",
+      "skill_cover-letter",
+      "skill_crm",
+      "skill_csp",
+      "skill_css",
+      "skill_custom-visuals",
+      "skill_customer-interviews",
+      "skill_customer-persona",
+      "skill_customer-support",
+      "skill_cutout-animation",
+      "skill_cv-screening",
+      "skill_cv-writing",
+      "skill_cypress",
+      "skill_d3-js",
+      "skill_dashboard-design",
+      "skill_dashboard-storytelling",
+      "skill_dast",
+      "skill_data-cleaning",
+      "skill_data-communications",
+      "skill_data-entry",
+      "skill_data-labels",
+      "skill_data-modeling",
+      "skill_data-pipeline",
+      "skill_data-pipelines",
+      "skill_data-storytelling",
+      "skill_data-structures",
+      "skill_data-warehouse",
+      "skill_dax",
+      "skill_dbt",
+      "skill_ddos-protection",
+      "skill_deep-learning",
+      "skill_deep-linking",
+      "skill_deliverability",
+      "skill_descript",
+      "skill_design-tokens",
+      "skill_dielines",
+      "skill_disaster-recovery",
+      "skill_docker-compose",
+      "skill_e-commerce-ux",
+      "skill_e2e-testing",
+      "skill_editing",
+      "skill_elementor",
+      "skill_elk-stack",
+      "skill_elt",
+      "skill_email-automation",
+      "skill_email-copy",
+      "skill_email-management",
+      "skill_email-marketing",
+      "skill_english-conversation",
+      "skill_english-language",
+      "skill_english-proofreading",
+      "skill_english-subtitles",
+      "skill_english-to-arabic",
+      "skill_english-tutoring",
+      "skill_english-voice-over",
+      "skill_english-writing",
+      "skill_eslint",
+      "skill_etl",
+      "skill_event-planning",
+      "skill_excel",
+      "skill_excel-vba",
+      "skill_executive-dashboard",
+      "skill_explainer-animation",
+      "skill_explainer-video",
+      "skill_express-js",
+      "skill_fact-checking",
+      "skill_family-travel",
+      "skill_fcm",
+      "skill_feature-engineering",
+      "skill_financial-forecast",
+      "skill_firebase",
+      "skill_firebase-auth",
+      "skill_fitness-coaching",
+      "skill_fl-studio",
+      "skill_flask",
+      "skill_flight-booking",
+      "skill_flyer-design",
+      "skill_foley",
+      "skill_formatting",
+      "skill_formik",
+      "skill_frame-by-frame-animation",
+      "skill_framer",
+      "skill_freshdesk",
+      "skill_funnel-strategy",
+      "skill_game-audio",
+      "skill_gantt-chart",
+      "skill_gatsby",
+      "skill_ghostwriting",
+      "skill_github-actions",
+      "skill_gitlab-ci",
+      "skill_go-to-market",
+      "skill_goal-setting",
+      "skill_google-ads",
+      "skill_google-analytics-4",
+      "skill_google-display-ads",
+      "skill_google-merchant-center",
+      "skill_google-search-ads",
+      "skill_google-search-console",
+      "skill_google-shopping",
+      "skill_google-shopping-ads",
+      "skill_google-slides",
+      "skill_google-tag-manager",
+      "skill_grafana",
+      "skill_grammar",
+      "skill_grammarly",
+      "skill_graphql",
+      "skill_grpc",
+      "skill_hashtag-research",
+      "skill_headless-commerce",
+      "skill_heuristic-evaluation",
+      "skill_home-workout",
+      "skill_honeymoon-planning",
+      "skill_hotel-booking",
+      "skill_html",
+      "skill_hubspot",
+      "skill_iam",
+      "skill_icon-design",
+      "skill_ielts",
+      "skill_ielts-speaking",
+      "skill_illustration",
+      "skill_in-app-purchases",
+      "skill_incident-response",
+      "skill_influencer-marketing",
+      "skill_infographic-slides",
+      "skill_infographics",
+      "skill_inkscape",
+      "skill_instagram-posts",
+      "skill_instagram-stories",
+      "skill_integration-testing",
+      "skill_interaction-design",
+      "skill_internationalization-i18n",
+      "skill_interview-prep",
+      "skill_interview-scheduling",
+      "skill_investor-pitch",
+      "skill_invoice-template",
+      "skill_invoicing",
+      "skill_ionic",
+      "skill_iso-27001",
+      "skill_itinerary",
+      "skill_itinerary-planning",
+      "skill_ivr-recording",
+      "skill_java-tutoring",
+      "skill_javascript-tutoring",
+      "skill_jenkins",
+      "skill_jest",
+      "skill_jingle",
+      "skill_jmeter",
+      "skill_job-descriptions",
+      "skill_job-posting",
+      "skill_jupyter",
+      "skill_jupyter-notebook",
+      "skill_jwt",
+      "skill_k6",
+      "skill_kafka",
+      "skill_kanban",
+      "skill_keynote",
+      "skill_keyword-research",
+      "skill_klaviyo",
+      "skill_kotlin-multiplatform",
+      "skill_kpi-design",
+      "skill_kpi-tracking",
+      "skill_label-design",
+      "skill_landing-page-copy",
+      "skill_landing-page-optimization",
+      "skill_legal-translation",
+      "skill_lets-encrypt",
+      "skill_letterhead",
+      "skill_life-coaching",
+      "skill_lighting",
+      "skill_line-editing",
+      "skill_linear-algebra",
+      "skill_link-building",
+      "skill_linkedin-optimization",
+      "skill_linkedin-profile",
+      "skill_linkedin-recruiting",
+      "skill_linux",
+      "skill_lip-sync",
+      "skill_literature-review",
+      "skill_live-chat-support",
+      "skill_load-testing",
+      "skill_local-seo",
+      "skill_log-management",
+      "skill_logic-pro",
+      "skill_logo-concepts",
+      "skill_logo-design",
+      "skill_logo-redesign",
+      "skill_logo-usage-rules",
+      "skill_logotype",
+      "skill_lottie-animation",
+      "skill_macro-tracking",
+      "skill_magento",
+      "skill_manual-testing",
+      "skill_markdown",
+      "skill_market-research",
+      "skill_market-sizing",
+      "skill_marketing-strategy",
+      "skill_mascot-logo",
+      "skill_mastering",
+      "skill_material-ui",
+      "skill_math-tutoring",
+      "skill_matplotlib",
+      "skill_maya",
+      "skill_meal-plan",
+      "skill_medical-translation",
+      "skill_menu-design",
+      "skill_meta-ads",
+      "skill_meta-pixel",
+      "skill_microservices",
+      "skill_minimalist-logo",
+      "skill_mixpanel",
+      "skill_mobile-ui",
+      "skill_model-deployment",
+      "skill_model-evaluation",
+      "skill_model-training",
+      "skill_modest-fashion",
+      "skill_mongodb",
+      "skill_mongoose",
+      "skill_monitoring",
+      "skill_monogram-logo",
+      "skill_muscle-gain",
+      "skill_music-composition",
+      "skill_music-production",
+      "skill_mysql",
+      "skill_network-security",
+      "skill_networking",
+      "skill_newsletter",
+      "skill_nextauth",
+      "skill_nginx",
+      "skill_nginx-reverse-proxy",
+      "skill_nist",
+      "skill_nlp",
+      "skill_noise-reduction",
+      "skill_numpy",
+      "skill_nutrition-plan",
+      "skill_nuxt",
+      "skill_oauth",
+      "skill_oauth-callback",
+      "skill_oauth2",
+      "skill_observability",
+      "skill_on-page-seo",
+      "skill_onboarding",
+      "skill_openapi",
+      "skill_openid-connect",
+      "skill_order-processing",
+      "skill_outfit-planning",
+      "skill_owasp-top-10",
+      "skill_packaging-design",
+      "skill_payment-gateway",
+      "skill_payment-integration",
+      "skill_payment-webhooks",
+      "skill_payroll",
+      "skill_pci-dss",
+      "skill_penetration-testing",
+      "skill_performance-max",
+      "skill_performance-optimization",
+      "skill_personal-development",
+      "skill_personal-styling",
+      "skill_physics-tutoring",
+      "skill_pitch-deck",
+      "skill_pivot-tables",
+      "skill_pixel-setup",
+      "skill_playwright",
+      "skill_plugin-development",
+      "skill_plugin-setup",
+      "skill_podcast-editing",
+      "skill_podcast-intro",
+      "skill_podcast-outro",
+      "skill_podcast-video",
+      "skill_poster-design",
+      "skill_postgresql",
+      "skill_postman",
+      "skill_postman-testing",
+      "skill_power-pivot",
+      "skill_power-query",
+      "skill_powerpoint",
+      "skill_prepress",
+      "skill_presentation",
+      "skill_presentation-design",
+      "skill_press-release",
+      "skill_prettier",
+      "skill_pricing-research",
+      "skill_pricing-strategy",
+      "skill_print-ready-files",
+      "skill_prisma",
+      "skill_procreate",
+      "skill_product-descriptions",
+      "skill_product-feed",
+      "skill_product-page-optimization",
+      "skill_productivity",
+      "skill_project-plan",
+      "skill_prometheus",
+      "skill_pronunciation",
+      "skill_proofreading",
+      "skill_prototyping",
+      "skill_public-speaking",
+      "skill_push-notifications",
+      "skill_python-tutoring",
+      "skill_qa-testing",
+      "skill_quant-prep",
+      "skill_rabbitmq",
+      "skill_rate-limiting",
+      "skill_react-hook-form",
+      "skill_react-query",
+      "skill_recruiting",
+      "skill_redis",
+      "skill_redux",
+      "skill_reels-editing",
+      "skill_regression",
+      "skill_remix",
+      "skill_research",
+      "skill_research-writing",
+      "skill_resend",
+      "skill_responsive-design",
+      "skill_rest-api",
+      "skill_resume-writing",
+      "skill_retargeting",
+      "skill_risk-management",
+      "skill_roas-optimization",
+      "skill_roll-up-banner",
+      "skill_ruby-on-rails",
+      "skill_sales-copy",
+      "skill_sass",
+      "skill_sast",
+      "skill_sat",
+      "skill_schema-markup",
+      "skill_scriptwriting",
+      "skill_scrum",
+      "skill_secure-code-review",
+      "skill_security-audit",
+      "skill_security-hardening",
+      "skill_segmentation",
+      "skill_selenium",
+      "skill_sem",
+      "skill_sentry",
+      "skill_seo-content",
+      "skill_seo-writing",
+      "skill_server-hardening",
+      "skill_sfx",
+      "skill_shadcn-ui",
+      "skill_shipping-integration",
+      "skill_shopify-admin-api",
+      "skill_shopify-apps",
+      "skill_shopify-hydrogen",
+      "skill_shopify-liquid",
+      "skill_shopify-polaris",
+      "skill_shopify-theme",
+      "skill_shopify-webhooks",
+      "skill_short-form-video",
+      "skill_show-notes",
+      "skill_siem",
+      "skill_sketch",
+      "skill_slide-master",
+      "skill_sms-otp",
+      "skill_snap-pixel",
+      "skill_snapchat-ads",
+      "skill_snowflake",
+      "skill_soc",
+      "skill_social-media-audit",
+      "skill_social-media-design",
+      "skill_social-media-marketing",
+      "skill_social-media-strategy",
+      "skill_socket-io",
+      "skill_sop-documentation",
+      "skill_sound-effects",
+      "skill_sound-logo",
+      "skill_spark",
+      "skill_speaking-practice",
+      "skill_speed-optimization",
+      "skill_spreadsheet-management",
+      "skill_spss",
+      "skill_srt-files",
+      "skill_ssg",
+      "skill_ssl-tls",
+      "skill_ssr",
+      "skill_stakeholder-management",
+      "skill_stationery-design",
+      "skill_statistical-analysis",
+      "skill_storyboard",
+      "skill_storyboard-animation",
+      "skill_storyboarding-slides",
+      "skill_storytelling",
+      "skill_strength-training",
+      "skill_stripe",
+      "skill_stripe-api",
+      "skill_stripe-checkout",
+      "skill_stripe-elements",
+      "skill_substance-painter",
+      "skill_subtitles",
+      "skill_subtitling",
+      "skill_summarization",
+      "skill_supabase",
+      "skill_survey-design",
+      "skill_svelte",
+      "skill_sveltekit",
+      "skill_swagger",
+      "skill_swagger-ui",
+      "skill_swot-analysis",
+      "skill_tailwind-css",
+      "skill_technical-seo",
+      "skill_technical-translation",
+      "skill_test-automation",
+      "skill_test-plan",
+      "skill_texturing",
+      "skill_theme-customization",
+      "skill_theme-development",
+      "skill_thesis-help",
+      "skill_threat-modeling",
+      "skill_tiktok-ads",
+      "skill_tiktok-editing",
+      "skill_tiktok-pixel",
+      "skill_tiktok-thumbnails",
+      "skill_time-management",
+      "skill_toefl",
+      "skill_toon-boom-harmony",
+      "skill_transcription",
+      "skill_travel-planning",
+      "skill_trello",
+      "skill_trpc",
+      "skill_twilio",
+      "skill_typography",
+      "skill_typography-system",
+      "skill_ugc-strategy",
+      "skill_unit-economics",
+      "skill_unit-testing",
+      "skill_usability-testing",
+      "skill_user-flows",
+      "skill_user-manuals",
+      "skill_user-survey",
+      "skill_utm-tracking",
+      "skill_ux-audit",
+      "skill_ux-microcopy",
+      "skill_ux-writing",
+      "skill_vat",
+      "skill_vat-filing",
+      "skill_vector-art",
+      "skill_vector-tracing",
+      "skill_vendor-coordination",
+      "skill_video-transitions",
+      "skill_virtual-assistant",
+      "skill_visa-guidance",
+      "skill_vite",
+      "skill_vitest",
+      "skill_voice-over",
+      "skill_vtt-files",
+      "skill_vue-js",
+      "skill_vulnerability-assessment",
+      "skill_vulnerability-scanning",
+      "skill_waf",
+      "skill_wardrobe-audit",
+      "skill_wardrobe-consultation",
+      "skill_web-research",
+      "skill_web-security",
+      "skill_web-ui",
+      "skill_webhook",
+      "skill_webhook-integration",
+      "skill_webhook-security",
+      "skill_webhook-signature",
+      "skill_webpack",
+      "skill_website-copy",
+      "skill_website-translation",
+      "skill_websockets",
+      "skill_wedding-planning",
+      "skill_weight-loss",
+      "skill_whatsapp-api",
+      "skill_wireframing",
+      "skill_woocommerce",
+      "skill_woocommerce-rest-api",
+      "skill_woocommerce-setup",
+      "skill_wordpress-migration",
+      "skill_wp-rocket",
+      "skill_writing-practice",
+      "skill_x-twitter-marketing",
+      "skill_xamarin",
+      "skill_xero",
+      "skill_yoast-seo",
+      "skill_youtube-ads",
+      "skill_youtube-editing",
+      "skill_youtube-marketing",
+      "skill_youtube-thumbnails",
+      "skill_zapier",
+      "skill_zero-trust",
+      "skill_zod",
+      "skill_zoom-api",
+      "skill_zustand"
+    ],
+    "coverageSummary": {
+      "exactLabelReview": 91,
+      "ambiguousExactLabelReview": 2,
+      "curationRequired": 609,
+      "totalClassified": 700
+    },
+    "sourceTypeNormalization": "The current candidate's type=language records are programming-language records. vNext maps that source type to programmingLanguages; naturalLanguages is a new, separate registry and is never inferred from the legacy type.",
+    "sourcePreservationRule": "Every current candidate ID appears exactly once in exactLabelMappings or curationRequiredSourceIds. Curation preserves source labels, aliases, type, category bindings and related IDs until an explicit MAP, ALIAS, MERGE or DEPRECATE decision is reviewed.",
+    "releaseGate": "Publication is blocked until every curation-required source has an explicit target/action, all ambiguous exact-label matches are resolved, aliases are reviewed, and Arabic labels receive native review."
+  },
+  "migrationPolicy": {
+    "requiresCompleteCandidateRecordClassification": true,
+    "requiresNativeArabicReview": true,
+    "requiresAliasRegistry": true,
+    "proposalImportForbidden": true
+  }
+}

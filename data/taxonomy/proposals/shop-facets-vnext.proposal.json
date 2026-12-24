@@ -1,0 +1,2388 @@
+{
+  "schemaVersion": "jnbk.shop-facets-vnext.proposal.v1",
+  "status": "proposal",
+  "runtimeActive": false,
+  "published": false,
+  "mobileActive": false,
+  "generatedAt": "2026-08-02",
+  "proposalNotice": "Shop facet, sellable-unit and applicability research only. It does not change the current wizard, candidate taxonomy/catalog, browse, checkout, or mobile fixture.",
+  "ordering": "Facet definitions, profiles, option-source contracts and composition overrides are sorted by immutable ID; option arrays preserve deliberate display order.",
+  "optionOrdering": {
+    "contract": "ARRAY_INDEX_IS_DISPLAY_ORDER",
+    "identityRule": "Option value is stable identity; array position is deliberate presentation order, not identity.",
+    "releaseRule": "Serializers and clients must preserve declared option order. Reordering is a versioned presentation change."
+  },
+  "localizationGate": {
+    "state": "BLOCKED_FOR_PUBLICATION_AND_MOBILE",
+    "englishFallbackOptionCount": 114,
+    "nativeReviewRequired": true,
+    "releaseRule": "Every English fallback in labels.ar must be replaced or explicitly approved by native Arabic taxonomy review before any release candidate is generated."
+  },
+  "optionSourceResolution": {
+    "selectorLanguageVersion": "jnbk-option-source-selector.v1",
+    "grammar": "JSONPath property/wildcard selection over a single versioned artifact.",
+    "integrityRule": "Candidate generation must resolve each sourceId exactly once and record the source schemaVersion, Git commit and SHA-256 in an immutable source manifest.",
+    "missingSourceRule": "Every source in this file is an explicit missing release prerequisite; candidate generation fails closed until the required artifact exists and validates."
+  },
+  "optionSourceContracts": [
+    {
+      "sourceId": "approved-shop-brand-catalog",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/brand-catalog.release.json",
+      "requiredSchemaVersion": "jnbk.shop-brand-catalog.v1",
+      "selector": "$.brands[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "approved-shop-model-catalog",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/model-catalog.release.json",
+      "requiredSchemaVersion": "jnbk.shop-model-catalog.v1",
+      "selector": "$.models[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "brand-and-product-shade-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/shade-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-shade-registry.v1",
+      "selector": "$.shades[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "category-profile-product-types",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/product-type-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-product-type-registry.v1",
+      "selector": "$.profiles[*].productTypeIds[*]",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "category-profile-style-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/style-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-style-registry.v1",
+      "selector": "$.profiles[*].styleIds[*]",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "shop-color-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/color-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-color-registry.v1",
+      "selector": "$.colors[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "shop-material-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/material-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-material-registry.v1",
+      "selector": "$.materials[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "shop-pattern-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/pattern-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-pattern-registry.v1",
+      "selector": "$.patterns[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "shop-shoe-size-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/shoe-size-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-shoe-size-registry.v1",
+      "selector": "$.sizes[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    },
+    {
+      "sourceId": "shop-size-registry",
+      "requiredArtifactPath": "data/taxonomy/shop/catalogs/size-registry.release.json",
+      "requiredSchemaVersion": "jnbk.shop-size-registry.v1",
+      "selector": "$.sizes[*].id",
+      "availability": "MISSING_RELEASE_PREREQUISITE"
+    }
+  ],
+  "applicabilityPolicy": {
+    "bindingTarget": "SELECTABLE_LEAF_ONLY",
+    "profileComposition": "A leaf may use one profile unless an explicit composition override is declared; otherwise duplicate bindings are invalid.",
+    "unboundLeafMeaning": "NO_SPECIALIZED_PROFILE_PROPOSED; this is not permission to expose arbitrary facets.",
+    "baseFacetIds": [
+      "facet.brand-reference",
+      "facet.condition",
+      "facet.condition-details",
+      "facet.fulfillment-mode",
+      "facet.model-reference",
+      "facet.quantity",
+      "facet.variant-options"
+    ],
+    "profileCompositionOverrides": [
+      {
+        "categoryKey": "pet-cat-food",
+        "profileIds": [
+          "profile.food-expiry",
+          "profile.pet-supplies"
+        ],
+        "mergeRule": "UNION_BY_FACET_ID",
+        "conflictPrecedence": "profile.food-expiry"
+      },
+      {
+        "categoryKey": "pet-dog-food",
+        "profileIds": [
+          "profile.food-expiry",
+          "profile.pet-supplies"
+        ],
+        "mergeRule": "UNION_BY_FACET_ID",
+        "conflictPrecedence": "profile.food-expiry"
+      }
+    ],
+    "coverageSnapshot": {
+      "selectableLeaves": 181,
+      "specializedProfileLeaves": 64,
+      "unprofiledLeaves": 117
+    },
+    "releaseRule": "A release candidate must classify every leaf as BASE_ONLY or bind reviewed specialized profiles; group bindings and undeclared overlaps fail validation."
+  },
+  "categoryVersusFacetRules": [
+    "Category is stable browse intent; brand/model/condition/attribute/compatibility/product type/fulfillment are not category descendants.",
+    "Variant dimensions form listing-relative sellable units; inventory belongs to the SKU, not the category node.",
+    "Compatibility is a structured reference to product family/model/version with a governed exception queue; free text alone is insufficient.",
+    "Fulfillment eligibility derives from the sellable unit and package, approved OTO capability and policy; category defaults cannot prove service availability.",
+    "Verification, review eligibility, promotion and seller trust are policy projections, never facets."
+  ],
+  "sellableUnitContract": {
+    "identity": [
+      "listingId",
+      "sellableUnitId",
+      "sellerScopedSku",
+      "variantOptionValues",
+      "version"
+    ],
+    "commercial": [
+      "currency",
+      "priceMinor",
+      "inventoryPolicy",
+      "status"
+    ],
+    "inventory": [
+      "availableQuantity",
+      "heldQuantity",
+      "committedQuantity",
+      "adjustmentVersion"
+    ],
+    "fulfillment": [
+      "packageClass",
+      "dimensions",
+      "weight",
+      "hazardClass",
+      "temperatureRange",
+      "eligibleFulfillmentModes"
+    ],
+    "content": [
+      "condition",
+      "conditionDetails",
+      "mediaSet",
+      "compatibility"
+    ],
+    "invariants": [
+      "Cart add never reserves inventory.",
+      "Checkout holds are server-created bounded leases.",
+      "Every hold, commit, release and adjustment is versioned, idempotent and audited.",
+      "Payment confirmation and inventory/order commit use one recovery-safe protocol.",
+      "A browser or mobile return cannot commit inventory or mark payment/order state."
+    ]
+  },
+  "facetDefinitions": [
+    {
+      "id": "facet.age-range",
+      "labels": {
+        "en": "Age Range",
+        "ar": "الفئة العمرية"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "minimumMonths",
+        "maximumMonths",
+        "manufacturerStatement"
+      ]
+    },
+    {
+      "id": "facet.allergen",
+      "labels": {
+        "en": "Allergens",
+        "ar": "مسببات الحساسية"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "milk",
+          "labels": {
+            "en": "Milk",
+            "ar": "Milk"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "eggs",
+          "labels": {
+            "en": "Eggs",
+            "ar": "Eggs"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "fish",
+          "labels": {
+            "en": "Fish",
+            "ar": "Fish"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "shellfish",
+          "labels": {
+            "en": "Shellfish",
+            "ar": "Shellfish"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "tree-nuts",
+          "labels": {
+            "en": "Tree Nuts",
+            "ar": "Tree Nuts"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "peanuts",
+          "labels": {
+            "en": "Peanuts",
+            "ar": "Peanuts"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "wheat",
+          "labels": {
+            "en": "Wheat",
+            "ar": "Wheat"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "soy",
+          "labels": {
+            "en": "SOY",
+            "ar": "SOY"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sesame",
+          "labels": {
+            "en": "Sesame",
+            "ar": "Sesame"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other-declared",
+          "labels": {
+            "en": "Other Declared",
+            "ar": "Other Declared"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.animal-type",
+      "labels": {
+        "en": "Animal Type",
+        "ar": "نوع الحيوان"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "dog",
+          "labels": {
+            "en": "DOG",
+            "ar": "DOG"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cat",
+          "labels": {
+            "en": "CAT",
+            "ar": "CAT"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "bird",
+          "labels": {
+            "en": "Bird",
+            "ar": "Bird"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "fish",
+          "labels": {
+            "en": "Fish",
+            "ar": "Fish"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "small-pet",
+          "labels": {
+            "en": "Small PET",
+            "ar": "Small PET"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other-reviewed",
+          "labels": {
+            "en": "Other Reviewed",
+            "ar": "Other Reviewed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.apparel-size",
+      "labels": {
+        "en": "Apparel Size",
+        "ar": "مقاس الملابس"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "shop-size-registry"
+    },
+    {
+      "id": "facet.authenticity-evidence",
+      "labels": {
+        "en": "Authenticity Evidence",
+        "ar": "دليل الأصالة"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "manufacturer-certificate",
+          "labels": {
+            "en": "Manufacturer Certificate",
+            "ar": "Manufacturer Certificate"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "third-party-grading",
+          "labels": {
+            "en": "Third Party Grading",
+            "ar": "Third Party Grading"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "purchase-provenance",
+          "labels": {
+            "en": "Purchase Provenance",
+            "ar": "Purchase Provenance"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "serial-check",
+          "labels": {
+            "en": "Serial Check",
+            "ar": "Serial Check"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "none-declared",
+          "labels": {
+            "en": "None Declared",
+            "ar": "None Declared"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.automotive-engine",
+      "labels": {
+        "en": "Engine or Powertrain",
+        "ar": "المحرك أو نظام الدفع"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "engineCode",
+        "fuelType",
+        "displacement",
+        "powertrain"
+      ]
+    },
+    {
+      "id": "facet.automotive-fitment",
+      "labels": {
+        "en": "Automotive Fitment",
+        "ar": "ملاءمة المركبة"
+      },
+      "valueType": "multi-structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "make",
+        "model",
+        "yearFrom",
+        "yearTo",
+        "trim",
+        "engine",
+        "position"
+      ]
+    },
+    {
+      "id": "facet.automotive-part-number",
+      "labels": {
+        "en": "Manufacturer Part Number",
+        "ar": "رقم قطعة المصنع"
+      },
+      "valueType": "text",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "normalization": "Uppercase, whitespace-normalized, manufacturer-scoped."
+    },
+    {
+      "id": "facet.battery-included",
+      "labels": {
+        "en": "Battery Included",
+        "ar": "البطارية مرفقة"
+      },
+      "valueType": "boolean",
+      "status": "proposal",
+      "nativeReviewRequired": true
+    },
+    {
+      "id": "facet.battery-specification",
+      "labels": {
+        "en": "Battery Specification",
+        "ar": "مواصفات البطارية"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "chemistry",
+        "capacity",
+        "voltage",
+        "replaceable",
+        "shippingClass"
+      ]
+    },
+    {
+      "id": "facet.beauty-claim-class",
+      "labels": {
+        "en": "Beauty Claim Class",
+        "ar": "تصنيف ادعاء منتج الجمال"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "cosmetic-only",
+          "labels": {
+            "en": "Cosmetic Only",
+            "ar": "Cosmetic Only"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "medical-claim-review",
+          "labels": {
+            "en": "Medical Claim Review",
+            "ar": "Medical Claim Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "therapeutic-claim-prohibited-until-classified",
+          "labels": {
+            "en": "Therapeutic Claim Prohibited Until Classified",
+            "ar": "Therapeutic Claim Prohibited Until Classified"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.brand-reference",
+      "labels": {
+        "en": "Brand",
+        "ar": "العلامة التجارية"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "approved-shop-brand-catalog",
+      "otherPath": "governed-brand-proposal"
+    },
+    {
+      "id": "facet.capacity",
+      "labels": {
+        "en": "Capacity",
+        "ar": "السعة"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "value",
+        "unit"
+      ]
+    },
+    {
+      "id": "facet.collectible-grade",
+      "labels": {
+        "en": "Collectible Grade",
+        "ar": "درجة المقتنيات"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "gradingAuthority",
+        "grade",
+        "certificateReference"
+      ]
+    },
+    {
+      "id": "facet.color",
+      "labels": {
+        "en": "Color",
+        "ar": "اللون"
+      },
+      "valueType": "multi-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "shop-color-registry"
+    },
+    {
+      "id": "facet.compatibility",
+      "labels": {
+        "en": "Compatibility",
+        "ar": "التوافق"
+      },
+      "valueType": "multi-structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "productDomain",
+        "brandKey",
+        "modelKey",
+        "familyKey",
+        "versionFrom",
+        "versionTo",
+        "position",
+        "exceptionReviewId"
+      ]
+    },
+    {
+      "id": "facet.condition",
+      "labels": {
+        "en": "Condition",
+        "ar": "الحالة"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "new",
+          "labels": {
+            "en": "NEW",
+            "ar": "NEW"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "open-box",
+          "labels": {
+            "en": "Open BOX",
+            "ar": "Open BOX"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "refurbished",
+          "labels": {
+            "en": "Refurbished",
+            "ar": "Refurbished"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "used-like-new",
+          "labels": {
+            "en": "Used Like NEW",
+            "ar": "Used Like NEW"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "used-good",
+          "labels": {
+            "en": "Used Good",
+            "ar": "Used Good"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "used-fair",
+          "labels": {
+            "en": "Used Fair",
+            "ar": "Used Fair"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "for-parts",
+          "labels": {
+            "en": "FOR Parts",
+            "ar": "FOR Parts"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.condition-details",
+      "labels": {
+        "en": "Condition Details",
+        "ar": "تفاصيل الحالة"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "wearSummary",
+        "defects",
+        "repairs",
+        "missingParts",
+        "batteryHealth",
+        "inspectionReference"
+      ]
+    },
+    {
+      "id": "facet.conformity-evidence",
+      "labels": {
+        "en": "Conformity Evidence",
+        "ar": "دليل المطابقة"
+      },
+      "valueType": "multi-structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "authority",
+        "standard",
+        "certificateReference",
+        "issueDate",
+        "expiryDate"
+      ]
+    },
+    {
+      "id": "facet.country-of-origin",
+      "labels": {
+        "en": "Country of Origin",
+        "ar": "بلد المنشأ"
+      },
+      "valueType": "country-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true
+    },
+    {
+      "id": "facet.dietary-label",
+      "labels": {
+        "en": "Dietary Label",
+        "ar": "التصنيف الغذائي"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "halal-declared",
+          "labels": {
+            "en": "Halal Declared",
+            "ar": "Halal Declared"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "vegetarian",
+          "labels": {
+            "en": "Vegetarian",
+            "ar": "Vegetarian"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "vegan",
+          "labels": {
+            "en": "Vegan",
+            "ar": "Vegan"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "gluten-free",
+          "labels": {
+            "en": "Gluten Free",
+            "ar": "Gluten Free"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sugar-free",
+          "labels": {
+            "en": "Sugar Free",
+            "ar": "Sugar Free"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "organic-declared",
+          "labels": {
+            "en": "Organic Declared",
+            "ar": "Organic Declared"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other-reviewed",
+          "labels": {
+            "en": "Other Reviewed",
+            "ar": "Other Reviewed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.dimensions",
+      "labels": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "length",
+        "width",
+        "height",
+        "unit"
+      ]
+    },
+    {
+      "id": "facet.expiry-date",
+      "labels": {
+        "en": "Expiry Date",
+        "ar": "تاريخ الانتهاء"
+      },
+      "valueType": "date",
+      "status": "proposal",
+      "nativeReviewRequired": true
+    },
+    {
+      "id": "facet.fit-type",
+      "labels": {
+        "en": "Fit Type",
+        "ar": "نوع الملاءمة"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "slim",
+          "labels": {
+            "en": "Slim",
+            "ar": "Slim"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "regular",
+          "labels": {
+            "en": "Regular",
+            "ar": "Regular"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "relaxed",
+          "labels": {
+            "en": "Relaxed",
+            "ar": "Relaxed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "oversized",
+          "labels": {
+            "en": "Oversized",
+            "ar": "Oversized"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manufacturer-defined",
+          "labels": {
+            "en": "Manufacturer Defined",
+            "ar": "Manufacturer Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.food-batch",
+      "labels": {
+        "en": "Food Batch or Lot",
+        "ar": "دفعة الغذاء"
+      },
+      "valueType": "text",
+      "status": "proposal",
+      "nativeReviewRequired": true
+    },
+    {
+      "id": "facet.food-registration",
+      "labels": {
+        "en": "Food Product Registration",
+        "ar": "تسجيل المنتج الغذائي"
+      },
+      "valueType": "structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "authority",
+        "registrationReference",
+        "status",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "facet.fragrance-family",
+      "labels": {
+        "en": "Fragrance Family",
+        "ar": "عائلة العطر"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "floral",
+          "labels": {
+            "en": "Floral",
+            "ar": "Floral"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "woody",
+          "labels": {
+            "en": "Woody",
+            "ar": "Woody"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "fresh",
+          "labels": {
+            "en": "Fresh",
+            "ar": "Fresh"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "oriental",
+          "labels": {
+            "en": "Oriental",
+            "ar": "Oriental"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "citrus",
+          "labels": {
+            "en": "Citrus",
+            "ar": "Citrus"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "gourmand",
+          "labels": {
+            "en": "Gourmand",
+            "ar": "Gourmand"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other",
+          "labels": {
+            "en": "Other",
+            "ar": "Other"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.fulfillment-mode",
+      "labels": {
+        "en": "Fulfillment Mode",
+        "ar": "طريقة التنفيذ"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "oto-parcel",
+          "labels": {
+            "en": "OTO Parcel",
+            "ar": "OTO Parcel"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "oto-bulky",
+          "labels": {
+            "en": "OTO Bulky",
+            "ar": "OTO Bulky"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "approved-local-pickup",
+          "labels": {
+            "en": "Approved Local Pickup",
+            "ar": "Approved Local Pickup"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "digital-deferred",
+          "labels": {
+            "en": "Digital Deferred",
+            "ar": "Digital Deferred"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "not-eligible",
+          "labels": {
+            "en": "NOT Eligible",
+            "ar": "NOT Eligible"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.hazard-class",
+      "labels": {
+        "en": "Hazard or Controlled Class",
+        "ar": "فئة الخطر أو التحكم"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "none",
+          "labels": {
+            "en": "None",
+            "ar": "None"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "battery",
+          "labels": {
+            "en": "Battery",
+            "ar": "Battery"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "aerosol",
+          "labels": {
+            "en": "Aerosol",
+            "ar": "Aerosol"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "flammable",
+          "labels": {
+            "en": "Flammable",
+            "ar": "Flammable"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "chemical",
+          "labels": {
+            "en": "Chemical",
+            "ar": "Chemical"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sharp",
+          "labels": {
+            "en": "Sharp",
+            "ar": "Sharp"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "pressurized",
+          "labels": {
+            "en": "Pressurized",
+            "ar": "Pressurized"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "regulated-review",
+          "labels": {
+            "en": "Regulated Review",
+            "ar": "Regulated Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.ingredient-list",
+      "labels": {
+        "en": "Ingredient List",
+        "ar": "قائمة المكونات"
+      },
+      "valueType": "structured-text",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Source label and language retained; no medical inference."
+    },
+    {
+      "id": "facet.instrument-handedness",
+      "labels": {
+        "en": "Instrument Handedness",
+        "ar": "اتجاه استخدام الآلة"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "right-handed",
+          "labels": {
+            "en": "Right Handed",
+            "ar": "Right Handed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "left-handed",
+          "labels": {
+            "en": "Left Handed",
+            "ar": "Left Handed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ambidextrous",
+          "labels": {
+            "en": "Ambidextrous",
+            "ar": "Ambidextrous"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "not-applicable",
+          "labels": {
+            "en": "NOT Applicable",
+            "ar": "NOT Applicable"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.instrument-size",
+      "labels": {
+        "en": "Instrument Size",
+        "ar": "حجم الآلة"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "full-size",
+          "labels": {
+            "en": "Full Size",
+            "ar": "Full Size"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "three-quarter",
+          "labels": {
+            "en": "Three Quarter",
+            "ar": "Three Quarter"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "half-size",
+          "labels": {
+            "en": "Half Size",
+            "ar": "Half Size"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "quarter-size",
+          "labels": {
+            "en": "Quarter Size",
+            "ar": "Quarter Size"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manufacturer-defined",
+          "labels": {
+            "en": "Manufacturer Defined",
+            "ar": "Manufacturer Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.inventory-policy",
+      "labels": {
+        "en": "Inventory Policy",
+        "ar": "سياسة المخزون"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "finite-stock",
+          "labels": {
+            "en": "Finite Stock",
+            "ar": "Finite Stock"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "made-to-order-deferred",
+          "labels": {
+            "en": "Made TO Order Deferred",
+            "ar": "Made TO Order Deferred"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "preorder-deferred",
+          "labels": {
+            "en": "Preorder Deferred",
+            "ar": "Preorder Deferred"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "unique-item",
+          "labels": {
+            "en": "Unique Item",
+            "ar": "Unique Item"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.life-stage",
+      "labels": {
+        "en": "Life Stage",
+        "ar": "المرحلة العمرية"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "baby",
+          "labels": {
+            "en": "Baby",
+            "ar": "Baby"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "child",
+          "labels": {
+            "en": "Child",
+            "ar": "Child"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "adult",
+          "labels": {
+            "en": "Adult",
+            "ar": "Adult"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "senior",
+          "labels": {
+            "en": "Senior",
+            "ar": "Senior"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "all-stages",
+          "labels": {
+            "en": "ALL Stages",
+            "ar": "ALL Stages"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manufacturer-defined",
+          "labels": {
+            "en": "Manufacturer Defined",
+            "ar": "Manufacturer Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.material",
+      "labels": {
+        "en": "Material",
+        "ar": "الخامة"
+      },
+      "valueType": "multi-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "shop-material-registry"
+    },
+    {
+      "id": "facet.media-set",
+      "labels": {
+        "en": "Media Set",
+        "ar": "مجموعة الوسائط"
+      },
+      "valueType": "media-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "primary",
+        "gallery",
+        "variantMedia",
+        "altTextEn",
+        "altTextAr"
+      ]
+    },
+    {
+      "id": "facet.model-reference",
+      "labels": {
+        "en": "Model",
+        "ar": "الطراز"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "approved-shop-model-catalog",
+      "requiresBrand": true,
+      "otherPath": "governed-model-proposal"
+    },
+    {
+      "id": "facet.pack-count",
+      "labels": {
+        "en": "Pack Count",
+        "ar": "عدد العبوات"
+      },
+      "valueType": "integer",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    {
+      "id": "facet.package-class",
+      "labels": {
+        "en": "Package Class",
+        "ar": "فئة الطرد"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "parcel",
+          "labels": {
+            "en": "Parcel",
+            "ar": "Parcel"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "bulky",
+          "labels": {
+            "en": "Bulky",
+            "ar": "Bulky"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "fragile",
+          "labels": {
+            "en": "Fragile",
+            "ar": "Fragile"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "high-value",
+          "labels": {
+            "en": "High Value",
+            "ar": "High Value"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "temperature-controlled",
+          "labels": {
+            "en": "Temperature Controlled",
+            "ar": "Temperature Controlled"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "hazard-review",
+          "labels": {
+            "en": "Hazard Review",
+            "ar": "Hazard Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.pattern",
+      "labels": {
+        "en": "Pattern",
+        "ar": "النقشة"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "shop-pattern-registry"
+    },
+    {
+      "id": "facet.pet-size",
+      "labels": {
+        "en": "Pet Size",
+        "ar": "حجم الحيوان"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "extra-small",
+          "labels": {
+            "en": "Extra Small",
+            "ar": "Extra Small"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "small",
+          "labels": {
+            "en": "Small",
+            "ar": "Small"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "medium",
+          "labels": {
+            "en": "Medium",
+            "ar": "Medium"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "large",
+          "labels": {
+            "en": "Large",
+            "ar": "Large"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "extra-large",
+          "labels": {
+            "en": "Extra Large",
+            "ar": "Extra Large"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "species-specific",
+          "labels": {
+            "en": "Species Specific",
+            "ar": "Species Specific"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.price",
+      "labels": {
+        "en": "Price",
+        "ar": "السعر"
+      },
+      "valueType": "money",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "representation": "ISO 4217 currency plus positive integer minor units."
+    },
+    {
+      "id": "facet.product-type",
+      "labels": {
+        "en": "Product Type",
+        "ar": "نوع المنتج"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "category-profile-product-types"
+    },
+    {
+      "id": "facet.provenance",
+      "labels": {
+        "en": "Provenance",
+        "ar": "المصدر والتاريخ"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "origin",
+        "ownershipHistory",
+        "documents",
+        "sellerAttestation"
+      ]
+    },
+    {
+      "id": "facet.quantity",
+      "labels": {
+        "en": "Quantity",
+        "ar": "الكمية"
+      },
+      "valueType": "integer",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "minimum": 0,
+      "maximum": 1000000000
+    },
+    {
+      "id": "facet.recall-status",
+      "labels": {
+        "en": "Recall Status",
+        "ar": "حالة الاستدعاء"
+      },
+      "valueType": "structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "authority",
+        "checkedAt",
+        "status",
+        "noticeReference"
+      ]
+    },
+    {
+      "id": "facet.safety-standard",
+      "labels": {
+        "en": "Safety Standard",
+        "ar": "معيار السلامة"
+      },
+      "valueType": "multi-structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "authority",
+        "standard",
+        "certificateReference",
+        "expiryDate"
+      ]
+    },
+    {
+      "id": "facet.sellable-unit-status",
+      "labels": {
+        "en": "Sellable Unit Status",
+        "ar": "حالة وحدة البيع"
+      },
+      "valueType": "single-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "draft",
+          "labels": {
+            "en": "Draft",
+            "ar": "Draft"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "active",
+          "labels": {
+            "en": "Active",
+            "ar": "Active"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "paused",
+          "labels": {
+            "en": "Paused",
+            "ar": "Paused"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sold-out",
+          "labels": {
+            "en": "Sold OUT",
+            "ar": "Sold OUT"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "retired",
+          "labels": {
+            "en": "Retired",
+            "ar": "Retired"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.shade",
+      "labels": {
+        "en": "Shade",
+        "ar": "درجة اللون"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "brand-and-product-shade-registry"
+    },
+    {
+      "id": "facet.shoe-size",
+      "labels": {
+        "en": "Shoe Size",
+        "ar": "مقاس الحذاء"
+      },
+      "valueType": "single-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "shop-shoe-size-registry"
+    },
+    {
+      "id": "facet.skin-hair-type",
+      "labels": {
+        "en": "Skin or Hair Type",
+        "ar": "نوع البشرة أو الشعر"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "normal",
+          "labels": {
+            "en": "Normal",
+            "ar": "Normal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "dry",
+          "labels": {
+            "en": "DRY",
+            "ar": "DRY"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "oily",
+          "labels": {
+            "en": "Oily",
+            "ar": "Oily"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "combination",
+          "labels": {
+            "en": "Combination",
+            "ar": "Combination"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sensitive",
+          "labels": {
+            "en": "Sensitive",
+            "ar": "Sensitive"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "curly",
+          "labels": {
+            "en": "Curly",
+            "ar": "Curly"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "straight",
+          "labels": {
+            "en": "Straight",
+            "ar": "Straight"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "color-treated",
+          "labels": {
+            "en": "Color Treated",
+            "ar": "Color Treated"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manufacturer-defined",
+          "labels": {
+            "en": "Manufacturer Defined",
+            "ar": "Manufacturer Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.sku",
+      "labels": {
+        "en": "SKU",
+        "ar": "رمز وحدة التخزين"
+      },
+      "valueType": "text",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "normalization": "Seller-scoped immutable normalized identifier."
+    },
+    {
+      "id": "facet.storage-capacity",
+      "labels": {
+        "en": "Storage Capacity",
+        "ar": "سعة التخزين"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "value",
+        "unit"
+      ]
+    },
+    {
+      "id": "facet.storage-condition",
+      "labels": {
+        "en": "Storage Condition",
+        "ar": "شروط التخزين"
+      },
+      "valueType": "multi-enum",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "ambient",
+          "labels": {
+            "en": "Ambient",
+            "ar": "Ambient"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cool-dry",
+          "labels": {
+            "en": "Cool DRY",
+            "ar": "Cool DRY"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "refrigerated",
+          "labels": {
+            "en": "Refrigerated",
+            "ar": "Refrigerated"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "frozen",
+          "labels": {
+            "en": "Frozen",
+            "ar": "Frozen"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "protect-from-light",
+          "labels": {
+            "en": "Protect From Light",
+            "ar": "Protect From Light"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manufacturer-defined",
+          "labels": {
+            "en": "Manufacturer Defined",
+            "ar": "Manufacturer Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.style",
+      "labels": {
+        "en": "Style",
+        "ar": "النمط"
+      },
+      "valueType": "multi-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "category-profile-style-registry"
+    },
+    {
+      "id": "facet.temperature-range",
+      "labels": {
+        "en": "Temperature Range",
+        "ar": "نطاق درجة الحرارة"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "minimumCelsius",
+        "maximumCelsius",
+        "continuousControlRequired"
+      ]
+    },
+    {
+      "id": "facet.trading-card-set",
+      "labels": {
+        "en": "Trading Card Set",
+        "ar": "مجموعة بطاقات التجميع"
+      },
+      "valueType": "structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "franchise",
+        "setName",
+        "setCode",
+        "year",
+        "language"
+      ]
+    },
+    {
+      "id": "facet.variant-options",
+      "labels": {
+        "en": "Variant Options",
+        "ar": "خيارات المتغير"
+      },
+      "valueType": "multi-structured-reference",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "facetId",
+        "valueId",
+        "displayOrder"
+      ]
+    },
+    {
+      "id": "facet.voltage-plug",
+      "labels": {
+        "en": "Voltage and Plug",
+        "ar": "الجهد والقابس"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "voltage",
+        "frequencyHz",
+        "plugType"
+      ]
+    },
+    {
+      "id": "facet.warranty",
+      "labels": {
+        "en": "Warranty",
+        "ar": "الضمان"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "type",
+        "durationMonths",
+        "provider",
+        "termsReference"
+      ]
+    },
+    {
+      "id": "facet.weight",
+      "labels": {
+        "en": "Weight",
+        "ar": "الوزن"
+      },
+      "valueType": "structured",
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "value",
+        "unit"
+      ]
+    }
+  ],
+  "applicabilityProfiles": [
+    {
+      "id": "profile.automotive-fitment",
+      "categoryKeys": [
+        "auto-brake-parts",
+        "auto-engine-parts",
+        "auto-lighting",
+        "auto-tires",
+        "auto-wheels"
+      ],
+      "facetIds": [
+        "facet.automotive-engine",
+        "facet.automotive-fitment",
+        "facet.automotive-part-number",
+        "facet.brand-reference",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.conformity-evidence",
+        "facet.country-of-origin",
+        "facet.fulfillment-mode",
+        "facet.hazard-class",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.sku",
+        "facet.warranty"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.baby-safety",
+      "categoryKeys": [
+        "baby-car-seats",
+        "baby-cribs",
+        "baby-strollers"
+      ],
+      "facetIds": [
+        "facet.age-range",
+        "facet.brand-reference",
+        "facet.color",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.country-of-origin",
+        "facet.fulfillment-mode",
+        "facet.material",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.safety-standard",
+        "facet.variant-options",
+        "facet.weight"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.beauty-batch",
+      "categoryKeys": [
+        "cosmetics-makeup",
+        "facial-skincare",
+        "fragrance-perfume",
+        "hair-care-products"
+      ],
+      "facetIds": [
+        "facet.beauty-claim-class",
+        "facet.brand-reference",
+        "facet.country-of-origin",
+        "facet.expiry-date",
+        "facet.fragrance-family",
+        "facet.ingredient-list",
+        "facet.media-set",
+        "facet.pack-count",
+        "facet.product-type",
+        "facet.recall-status",
+        "facet.shade",
+        "facet.skin-hair-type",
+        "facet.storage-condition",
+        "facet.variant-options"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.collectibles-provenance",
+      "categoryKeys": [
+        "collectible-art",
+        "collectible-coins",
+        "memorabilia-sports",
+        "trading-card-games"
+      ],
+      "facetIds": [
+        "facet.authenticity-evidence",
+        "facet.collectible-grade",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.country-of-origin",
+        "facet.media-set",
+        "facet.provenance",
+        "facet.trading-card-set",
+        "facet.warranty"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.compatible-accessories",
+      "categoryKeys": [
+        "chargers-adapters",
+        "computer-accessories",
+        "controllers-accessories",
+        "phone-accessories",
+        "printer-ink-toner"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.color",
+        "facet.compatibility",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.model-reference",
+        "facet.pack-count",
+        "facet.product-type",
+        "facet.quantity",
+        "facet.sku",
+        "facet.variant-options",
+        "facet.warranty"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.digital-deferred",
+      "categoryKeys": [
+        "digital-audio",
+        "digital-design-assets",
+        "digital-ebooks",
+        "digital-software",
+        "digital-subscription-codes"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.product-type",
+        "facet.sku",
+        "facet.variant-options"
+      ],
+      "launchGate": "DEFER",
+      "status": "proposal"
+    },
+    {
+      "id": "profile.electronics-device",
+      "categoryKeys": [
+        "laptops",
+        "smartphones",
+        "tablets",
+        "televisions"
+      ],
+      "facetIds": [
+        "facet.battery-included",
+        "facet.battery-specification",
+        "facet.brand-reference",
+        "facet.color",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.fulfillment-mode",
+        "facet.media-set",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.sku",
+        "facet.storage-capacity",
+        "facet.variant-options",
+        "facet.voltage-plug",
+        "facet.warranty"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.fashion-variant",
+      "categoryKeys": [
+        "abayas-modest",
+        "mens-clothing",
+        "sneakers",
+        "womens-clothing",
+        "womens-shoes"
+      ],
+      "facetIds": [
+        "facet.apparel-size",
+        "facet.brand-reference",
+        "facet.color",
+        "facet.condition",
+        "facet.fit-type",
+        "facet.material",
+        "facet.media-set",
+        "facet.pattern",
+        "facet.price",
+        "facet.quantity",
+        "facet.shoe-size",
+        "facet.sku",
+        "facet.style",
+        "facet.variant-options"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.food-expiry",
+      "categoryKeys": [
+        "pet-cat-food",
+        "pet-dog-food",
+        "snacks-confectionery",
+        "soft-drinks-juices",
+        "specialty-coffee-tea",
+        "traditional-pantry-food"
+      ],
+      "facetIds": [
+        "facet.allergen",
+        "facet.brand-reference",
+        "facet.country-of-origin",
+        "facet.dietary-label",
+        "facet.expiry-date",
+        "facet.food-batch",
+        "facet.food-registration",
+        "facet.ingredient-list",
+        "facet.pack-count",
+        "facet.recall-status",
+        "facet.storage-condition",
+        "facet.temperature-range",
+        "facet.variant-options"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.furniture-bulky",
+      "categoryKeys": [
+        "beds-mattresses",
+        "dining-furniture",
+        "sofas-seating",
+        "wardrobes-closets"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.color",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.dimensions",
+        "facet.fulfillment-mode",
+        "facet.material",
+        "facet.media-set",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.sku",
+        "facet.style",
+        "facet.variant-options",
+        "facet.weight"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.musical-instrument",
+      "categoryKeys": [
+        "drum-kits",
+        "electric-guitars",
+        "keyboards-synthesizers",
+        "pianos",
+        "wind-instruments"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.country-of-origin",
+        "facet.dimensions",
+        "facet.instrument-handedness",
+        "facet.instrument-size",
+        "facet.media-set",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.sku",
+        "facet.variant-options",
+        "facet.warranty",
+        "facet.weight"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.office-equipment",
+      "categoryKeys": [
+        "handheld-business-scanners",
+        "label-makers",
+        "office-cash-registers",
+        "office-shredders",
+        "pos-terminals",
+        "printers"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.compatibility",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.dimensions",
+        "facet.fulfillment-mode",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.sku",
+        "facet.variant-options",
+        "facet.voltage-plug",
+        "facet.warranty",
+        "facet.weight"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.pet-supplies",
+      "categoryKeys": [
+        "pet-cat-food",
+        "pet-cat-litter",
+        "pet-dog-food",
+        "pet-grooming-tools",
+        "pet-leashes-collars"
+      ],
+      "facetIds": [
+        "facet.age-range",
+        "facet.animal-type",
+        "facet.brand-reference",
+        "facet.country-of-origin",
+        "facet.life-stage",
+        "facet.material",
+        "facet.pack-count",
+        "facet.pet-size",
+        "facet.product-type",
+        "facet.quantity",
+        "facet.variant-options"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.tools-safety",
+      "categoryKeys": [
+        "electrical-breakers",
+        "electrical-cables",
+        "hand-tools",
+        "plumbing-fixtures",
+        "power-tools"
+      ],
+      "facetIds": [
+        "facet.brand-reference",
+        "facet.condition",
+        "facet.condition-details",
+        "facet.conformity-evidence",
+        "facet.dimensions",
+        "facet.hazard-class",
+        "facet.material",
+        "facet.model-reference",
+        "facet.package-class",
+        "facet.quantity",
+        "facet.safety-standard",
+        "facet.sku",
+        "facet.variant-options",
+        "facet.voltage-plug",
+        "facet.warranty",
+        "facet.weight"
+      ],
+      "status": "proposal"
+    }
+  ],
+  "releaseBoundary": {
+    "requiresCategoryProfileReview": true,
+    "requiresCatalogGovernance": true,
+    "requiresOTOAndReturnsProof": true,
+    "requiresNativeArabicReview": true,
+    "requiresMobileFormFeasibility": true,
+    "proposalImportForbidden": true
+  }
+}

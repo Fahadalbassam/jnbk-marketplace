@@ -1,0 +1,36 @@
+{
+  "schema": "service-taxonomy-release-manifest/v1",
+  "domain": "services",
+  "currentReviewReleaseId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+  "releases": [
+    {
+      "id": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-legacy-core-candidate-2026-07-30.json",
+      "sha256": "eecf26a7198511b9717e7caf6c6b47f9e31dcb5a5f6fec84fffdb05cc53d7b14"
+    },
+    {
+      "id": "service-taxonomy-vnext-structure-candidate-2026-08-06",
+      "version": "0.2.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-structure-candidate-2026-08-06.json",
+      "sha256": "38c817d522d04d45b5c05a59b7afa75532375352c6dd5ff0323f68d0bc55ad53"
+    },
+    {
+      "id": "service-taxonomy-vnext-structure-candidate-2026-08-06-2",
+      "version": "0.2.0-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-structure-candidate-2026-08-06-2.json",
+      "sha256": "f2a16c44dc8307c79e063d789ce16f8d98b1769e41e3a581e96c8ca23baeb6b6"
+    },
+    {
+      "id": "service-taxonomy-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-published-vnext-2026-08-17.json",
+      "sha256": "f6941f4ebebcb75cf7199e16562a3238fa16b6df76b332d6f7732204be9d560b"
+    }
+  ],
+  "currentPublishedReleaseId": "service-taxonomy-published-vnext-2026-08-17"
+}

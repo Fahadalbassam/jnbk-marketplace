@@ -1,0 +1,4075 @@
+{
+  "schemaVersion": "jnbk.services-taxonomy-vnext.proposal.v1",
+  "status": "proposal",
+  "runtimeActive": false,
+  "published": false,
+  "mobileActive": false,
+  "generatedAt": "2026-08-02",
+  "proposalNotice": "Research proposal only. The current Services candidate remains unchanged; this file is not imported, publishable, or mobile-active.",
+  "sourceCandidate": {
+    "path": "data/taxonomy/services/service-taxonomy.candidate.v0.1.json",
+    "releaseId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+    "currentNodeCount": 78,
+    "currentRootCount": 10,
+    "currentLeafCount": 68
+  },
+  "ordering": "All key-identified arrays are serialized in ascending lexical key/ID order.",
+  "roots": [
+    "admin-customer-support",
+    "architecture-engineering",
+    "business",
+    "data",
+    "digital-marketing",
+    "finance-accounting",
+    "graphics-design",
+    "local-services",
+    "music-audio",
+    "photography",
+    "programming-tech",
+    "tutoring-education",
+    "video-animation",
+    "writing-translation"
+  ],
+  "nodes": [
+    {
+      "key": "admin-customer-support",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Admin & Customer Support",
+        "ar": "الإدارة ودعم العملاء"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "admin-customer-support.customer-support",
+      "parentKey": "admin-customer-support",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Customer Support",
+        "ar": "دعم العملاء"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.customer-support-services",
+      "parentKey": "admin-customer-support.customer-support",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Customer Support Services",
+        "ar": "خدمات دعم العملاء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.data-entry",
+      "parentKey": "admin-customer-support.data-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Entry",
+        "ar": "إدخال البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.data-office",
+      "parentKey": "admin-customer-support",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Data & Office Productivity",
+        "ar": "البيانات والإنتاجية المكتبية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.excel-productivity",
+      "parentKey": "admin-customer-support.data-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Excel & Spreadsheet Productivity",
+        "ar": "إكسل وإنتاجية جداول البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.project-coordination",
+      "parentKey": "admin-customer-support.virtual-assistance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Project Coordination",
+        "ar": "تنسيق المشاريع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.research-assistance",
+      "parentKey": "admin-customer-support.virtual-assistance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Research Assistance",
+        "ar": "المساعدة البحثية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.transcription",
+      "parentKey": "admin-customer-support.data-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Transcription",
+        "ar": "النسخ والتفريغ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.virtual-assistance",
+      "parentKey": "admin-customer-support",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Virtual Assistance & Operations",
+        "ar": "المساعدة الافتراضية والعمليات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.virtual-assistance-services",
+      "parentKey": "admin-customer-support.virtual-assistance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Virtual Assistance",
+        "ar": "المساعدة الافتراضية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "admin-customer-support.word-powerpoint",
+      "parentKey": "admin-customer-support.data-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Word & PowerPoint Productivity",
+        "ar": "إنتاجية وورد وباوربوينت"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Architecture & Engineering",
+        "ar": "العمارة والهندسة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "architecture-engineering.architectural-design",
+      "parentKey": "architecture-engineering.architecture-design",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Architectural Design",
+        "ar": "التصميم المعماري"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.architecture-design",
+      "parentKey": "architecture-engineering",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Architecture & Interior Design",
+        "ar": "العمارة والتصميم الداخلي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.bim-modeling",
+      "parentKey": "architecture-engineering.cad-modeling",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "BIM Modeling",
+        "ar": "نمذجة معلومات البناء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.cad-drafting",
+      "parentKey": "architecture-engineering.cad-modeling",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "CAD Drafting",
+        "ar": "الرسم باستخدام التصميم بمساعدة الحاسوب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.cad-modeling",
+      "parentKey": "architecture-engineering",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "CAD, BIM & Modeling",
+        "ar": "الرسم الهندسي ونمذجة معلومات البناء"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.engineering-consulting",
+      "parentKey": "architecture-engineering.professional-engineering",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Engineering Consulting",
+        "ar": "الاستشارات الهندسية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.interior-design",
+      "parentKey": "architecture-engineering.architecture-design",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Interior Design",
+        "ar": "التصميم الداخلي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.landscape-design",
+      "parentKey": "architecture-engineering.architecture-design",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Landscape Design",
+        "ar": "تصميم المناظر الطبيعية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.professional-engineering",
+      "parentKey": "architecture-engineering",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Professional Engineering",
+        "ar": "الهندسة المهنية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "architecture-engineering.three-d-rendering",
+      "parentKey": "architecture-engineering.cad-modeling",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "3D Rendering",
+        "ar": "التصيير ثلاثي الأبعاد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Business & Consulting",
+        "ar": "الأعمال والاستشارات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "business.business-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Business Consulting",
+        "ar": "استشارات الأعمال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.business-plans",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Business Plans",
+        "ar": "خطط عمل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "business.customer-experience",
+      "parentKey": "business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Customer Experience",
+        "ar": "تجربة العملاء"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.customer-experience-consulting",
+      "parentKey": "business.customer-experience",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Customer Experience Consulting",
+        "ar": "استشارات تجربة العملاء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.hr-consulting",
+      "parentKey": "business.people-talent",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "HR Consulting",
+        "ar": "استشارات الموارد البشرية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.legal-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Legal Consulting",
+        "ar": "الاستشارات القانونية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.market-research",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Market Research",
+        "ar": "أبحاث سوق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "business.operations-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Operations Consulting",
+        "ar": "استشارات العمليات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.people-talent",
+      "parentKey": "business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "People & Talent",
+        "ar": "الموارد البشرية والمواهب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.procurement-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Procurement Consulting",
+        "ar": "استشارات المشتريات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.product-management",
+      "parentKey": "business.projects-products",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Product Management",
+        "ar": "إدارة المنتجات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.project-management",
+      "parentKey": "business.projects-products",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Project Management",
+        "ar": "إدارة مشاريع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "business.projects-products",
+      "parentKey": "business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Projects & Products",
+        "ar": "المشاريع والمنتجات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.recruiting-talent-sourcing",
+      "parentKey": "business.people-talent",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Recruiting & Talent Sourcing",
+        "ar": "التوظيف واستقطاب المواهب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.startup-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Startup Consulting",
+        "ar": "استشارات الشركات الناشئة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.strategy-operations",
+      "parentKey": "business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Strategy & Operations",
+        "ar": "الاستراتيجية والعمليات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "business.supply-chain-consulting",
+      "parentKey": "business.strategy-operations",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Supply Chain Consulting",
+        "ar": "استشارات سلاسل الإمداد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Data & AI",
+        "ar": "البيانات والذكاء الاصطناعي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "data.ai-agents-automation",
+      "parentKey": "data.ai-ml",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "AI Agents & Automation",
+        "ar": "وكلاء الذكاء الاصطناعي والأتمتة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.ai-ml",
+      "parentKey": "data",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "AI & Machine Learning",
+        "ar": "الذكاء الاصطناعي وتعلم الآلة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.analytics-bi",
+      "parentKey": "data",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Analytics & Business Intelligence",
+        "ar": "التحليلات وذكاء الأعمال"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.business-intelligence",
+      "parentKey": "data.analytics-bi",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Business Intelligence",
+        "ar": "ذكاء الأعمال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.data-analysis",
+      "parentKey": "data.analytics-bi",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Analysis",
+        "ar": "تحليل بيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "data.data-engineering",
+      "parentKey": "data.data-platforms",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Engineering",
+        "ar": "هندسة بيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "data.data-governance",
+      "parentKey": "data.data-platforms",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Governance",
+        "ar": "حوكمة البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.data-labeling",
+      "parentKey": "data.data-platforms",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Labeling",
+        "ar": "وسم البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.data-platforms",
+      "parentKey": "data",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Data Platforms",
+        "ar": "منصات البيانات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.data-science",
+      "parentKey": "data.ai-ml",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Science",
+        "ar": "علم البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.data-visualization",
+      "parentKey": "data.analytics-bi",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Data Visualization",
+        "ar": "تصور بيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "data.generative-ai-applications",
+      "parentKey": "data.ai-ml",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Generative AI Applications",
+        "ar": "تطبيقات الذكاء الاصطناعي التوليدي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.machine-learning-ai",
+      "parentKey": "data.ai-ml",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Machine Learning & AI",
+        "ar": "تعلم الآلة والذكاء الاصطناعي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "data.model-integration",
+      "parentKey": "data.ai-ml",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "AI Model Integration",
+        "ar": "تكامل نماذج الذكاء الاصطناعي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Digital Marketing",
+        "ar": "التسويق الرقمي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.analytics-tracking",
+      "parentKey": "digital-marketing.performance-analytics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Analytics & Tracking",
+        "ar": "تحليلات وتتبع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.channels-content",
+      "parentKey": "digital-marketing",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Channels & Content",
+        "ar": "القنوات والمحتوى"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.commerce-sales",
+      "parentKey": "digital-marketing",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Commerce & Sales",
+        "ar": "التجارة والمبيعات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.content-marketing",
+      "parentKey": "digital-marketing.channels-content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Content Marketing",
+        "ar": "تسويق بالمحتوى"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.conversion-optimization",
+      "parentKey": "digital-marketing.performance-analytics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Conversion Optimization",
+        "ar": "تحسين التحويل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.email-marketing",
+      "parentKey": "digital-marketing.channels-content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Email Marketing",
+        "ar": "تسويق عبر البريد الإلكتروني"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.marketing-strategy",
+      "parentKey": "digital-marketing.commerce-sales",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Marketing Strategy",
+        "ar": "استراتيجية تسويق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.marketplace-store-management",
+      "parentKey": "digital-marketing.commerce-sales",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Marketplace & Store Management",
+        "ar": "إدارة المتاجر والمنصات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.paid-ads",
+      "parentKey": "digital-marketing.performance-analytics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Paid Ads (SEM)",
+        "ar": "إعلانات مدفوعة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.performance-analytics",
+      "parentKey": "digital-marketing",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Performance & Analytics",
+        "ar": "الأداء والتحليلات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.sales-enablement",
+      "parentKey": "digital-marketing.commerce-sales",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sales Enablement",
+        "ar": "تمكين المبيعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-marketing.seo",
+      "parentKey": "digital-marketing.performance-analytics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "SEO",
+        "ar": "تحسين محركات البحث"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-marketing.social-media-marketing",
+      "parentKey": "digital-marketing.channels-content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Social Media Marketing",
+        "ar": "تسويق عبر السوشيال ميديا"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "finance-accounting",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Finance & Accounting",
+        "ar": "المالية والمحاسبة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "finance-accounting.accounting-services",
+      "parentKey": "finance-accounting.accounting-tax",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Accounting Services",
+        "ar": "الخدمات المحاسبية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.accounting-tax",
+      "parentKey": "finance-accounting",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Accounting & Tax",
+        "ar": "المحاسبة والضرائب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.analysis-planning",
+      "parentKey": "finance-accounting",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Financial Analysis & Planning",
+        "ar": "التحليل والتخطيط المالي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.bookkeeping",
+      "parentKey": "finance-accounting.accounting-tax",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bookkeeping",
+        "ar": "مسك الدفاتر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.budgeting-forecasting",
+      "parentKey": "finance-accounting.analysis-planning",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Budgeting & Forecasting",
+        "ar": "إعداد الميزانيات والتوقعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.financial-analysis",
+      "parentKey": "finance-accounting.analysis-planning",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Financial Analysis",
+        "ar": "التحليل المالي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.financial-modeling",
+      "parentKey": "finance-accounting.analysis-planning",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Financial Modeling",
+        "ar": "النمذجة المالية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.investment-consulting",
+      "parentKey": "finance-accounting.analysis-planning",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Investment Consulting",
+        "ar": "الاستشارات الاستثمارية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "finance-accounting.tax-vat-services",
+      "parentKey": "finance-accounting.accounting-tax",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Tax, Zakat & VAT Services",
+        "ar": "خدمات الضرائب والزكاة وضريبة القيمة المضافة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Graphics & Design",
+        "ar": "التصميم والجرافيك"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.brand-identity-guidelines",
+      "parentKey": "graphics-design.brand-visual",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Brand Identity Guidelines",
+        "ar": "إرشادات الهوية البصرية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design.brand-visual",
+      "parentKey": "graphics-design",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Brand & Visual Design",
+        "ar": "العلامة التجارية والتصميم البصري"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design.illustration",
+      "parentKey": "graphics-design.illustration-print",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Illustration",
+        "ar": "رسوم توضيحية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.illustration-print",
+      "parentKey": "graphics-design",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Illustration & Print",
+        "ar": "الرسوم والطباعة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design.logo-design",
+      "parentKey": "graphics-design.brand-visual",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Logo Design",
+        "ar": "تصميم شعارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.packaging-labels",
+      "parentKey": "graphics-design.illustration-print",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Packaging & Labels",
+        "ar": "تصميم تغليف وملصقات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.presentation-design",
+      "parentKey": "graphics-design.product-digital",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Presentation Design",
+        "ar": "تصميم عروض تقديمية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.print-design",
+      "parentKey": "graphics-design.illustration-print",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Print Design",
+        "ar": "تصميم مطبوعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.product-digital",
+      "parentKey": "graphics-design",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Product & Digital Design",
+        "ar": "تصميم المنتجات والواجهات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design.social-media-design",
+      "parentKey": "graphics-design.brand-visual",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Social Media Design",
+        "ar": "تصميم للسوشيال ميديا"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "graphics-design.three-d-design",
+      "parentKey": "graphics-design.product-digital",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "3D Design",
+        "ar": "التصميم ثلاثي الأبعاد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "graphics-design.ui-ux-design",
+      "parentKey": "graphics-design.product-digital",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "UI/UX Design",
+        "ar": "تصميم واجهات وتجربة المستخدم"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "local-services",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Local, Events & Personal Services",
+        "ar": "الخدمات المحلية والفعاليات والخدمات الشخصية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "local-services.beauty-personal-care",
+      "parentKey": "local-services.beauty-wellness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Beauty & Personal Care",
+        "ar": "الجمال والعناية الشخصية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.beauty-wellness",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Beauty, Fitness & Wellness",
+        "ar": "الجمال واللياقة والعافية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.catering-food-preparation",
+      "parentKey": "local-services.food-catering",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Catering & Food Preparation",
+        "ar": "التموين وإعداد الطعام"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.childcare",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Childcare",
+        "ar": "رعاية الأطفال"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.childcare-services",
+      "parentKey": "local-services.childcare",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Childcare Services",
+        "ar": "خدمات رعاية الأطفال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.cleaning-services",
+      "parentKey": "local-services.home-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cleaning Services",
+        "ar": "خدمات التنظيف"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.event-planning",
+      "parentKey": "local-services.events-travel",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Event Planning",
+        "ar": "تخطيط الفعاليات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.events-travel",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Events, Travel & Personal",
+        "ar": "الفعاليات والسفر والخدمات الشخصية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.food-catering",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Food & Catering",
+        "ar": "الطعام والتموين"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.health-care",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Health & Care",
+        "ar": "الصحة والرعاية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.home-maintenance",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Home Maintenance",
+        "ar": "صيانة المنزل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.home-maintenance-services",
+      "parentKey": "local-services.home-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Home Maintenance Services",
+        "ar": "خدمات صيانة المنزل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.medical-health-advice",
+      "parentKey": "local-services.health-care",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Medical & Health Advice",
+        "ar": "الاستشارات الطبية والصحية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.mental-health-services",
+      "parentKey": "local-services.health-care",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mental Health Services",
+        "ar": "خدمات الصحة النفسية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.nutrition",
+      "parentKey": "local-services.beauty-wellness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Nutrition Services",
+        "ar": "خدمات التغذية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.personal-styling",
+      "parentKey": "local-services.events-travel",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Personal Styling",
+        "ar": "تنسيق المظهر الشخصي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.personal-training",
+      "parentKey": "local-services.beauty-wellness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Personal Training",
+        "ar": "التدريب الشخصي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.physical-therapy",
+      "parentKey": "local-services.health-care",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Physical Therapy",
+        "ar": "العلاج الطبيعي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.real-estate",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Real Estate Support",
+        "ar": "دعم الأعمال العقارية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.real-estate-services",
+      "parentKey": "local-services.real-estate",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Real Estate Services",
+        "ar": "الخدمات العقارية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.transport",
+      "parentKey": "local-services",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Transport & Delivery",
+        "ar": "النقل والتوصيل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.transportation-services",
+      "parentKey": "local-services.transport",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Transportation Services",
+        "ar": "خدمات النقل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "local-services.travel-planning",
+      "parentKey": "local-services.events-travel",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Travel Planning",
+        "ar": "تخطيط السفر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "music-audio",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Music & Audio",
+        "ar": "الموسيقى والصوت"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.jingles-sonic-branding",
+      "parentKey": "music-audio.production-composition",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Jingles & Sonic Branding",
+        "ar": "الشارات والهوية الصوتية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "music-audio.mixing-mastering",
+      "parentKey": "music-audio.production-composition",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mixing & Mastering",
+        "ar": "ميكس وماستر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.music-production",
+      "parentKey": "music-audio.production-composition",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Music Production",
+        "ar": "الإنتاج الموسيقي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.podcast-editing",
+      "parentKey": "music-audio.voice-podcast",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Podcast Editing",
+        "ar": "تحرير بودكاست"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.production-composition",
+      "parentKey": "music-audio",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Music Production & Composition",
+        "ar": "الإنتاج والتأليف الموسيقي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "music-audio.sound-design",
+      "parentKey": "music-audio.voice-podcast",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sound Design",
+        "ar": "تصميم صوت"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.voice-over",
+      "parentKey": "music-audio.voice-podcast",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Voice Over",
+        "ar": "تعليق صوتي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "music-audio.voice-podcast",
+      "parentKey": "music-audio",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Voice, Podcast & Sound",
+        "ar": "الصوت والبودكاست والمؤثرات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Photography",
+        "ar": "التصوير الفوتوغرافي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "photography.commercial",
+      "parentKey": "photography",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Commercial Photography",
+        "ar": "التصوير التجاري"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.event-photography",
+      "parentKey": "photography.people-events",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Event Photography",
+        "ar": "تصوير الفعاليات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.people-events",
+      "parentKey": "photography",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "People & Event Photography",
+        "ar": "تصوير الأشخاص والفعاليات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.photo-editing-retouching",
+      "parentKey": "photography.post-production",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Photo Editing & Retouching",
+        "ar": "تحرير الصور وتنقيحها"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.portrait-photography",
+      "parentKey": "photography.people-events",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Portrait Photography",
+        "ar": "تصوير البورتريه"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.post-production",
+      "parentKey": "photography",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Photo Post-production",
+        "ar": "معالجة الصور"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.product-photography",
+      "parentKey": "photography.commercial",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Product Photography",
+        "ar": "تصوير المنتجات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "photography.real-estate-photography",
+      "parentKey": "photography.commercial",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Real Estate Photography",
+        "ar": "التصوير العقاري"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Programming & Technology",
+        "ar": "البرمجة والتقنية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "programming-tech.automation-emerging",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Automation & Emerging Technology",
+        "ar": "الأتمتة والتقنيات الناشئة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.automation-integrations",
+      "parentKey": "programming-tech.automation-emerging",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Automation & Integrations",
+        "ar": "الأتمتة والتكاملات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.backend-api-development",
+      "parentKey": "programming-tech.software-development",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Backend & API Development",
+        "ar": "تطوير الواجهات الخلفية وواجهات البرمجة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.blockchain-development",
+      "parentKey": "programming-tech.automation-emerging",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Blockchain Development",
+        "ar": "تطوير البلوك تشين"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.cloud-architecture",
+      "parentKey": "programming-tech.cloud-devops",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cloud Architecture",
+        "ar": "هندسة الحلول السحابية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.cloud-devops",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cloud & DevOps",
+        "ar": "السحابة وعمليات التطوير"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.cms-development",
+      "parentKey": "programming-tech.commerce-cms",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "CMS Development",
+        "ar": "تطوير أنظمة إدارة المحتوى"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.code-review",
+      "parentKey": "programming-tech.qa-security",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Code Review",
+        "ar": "مراجعة الشفرة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.commerce-cms",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Commerce & CMS",
+        "ar": "التجارة وأنظمة إدارة المحتوى"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.cybersecurity",
+      "parentKey": "programming-tech.qa-security",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cybersecurity",
+        "ar": "الأمن السيبراني"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "programming-tech.database-development",
+      "parentKey": "programming-tech.software-development",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Database Development",
+        "ar": "تطوير قواعد البيانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.desktop-applications",
+      "parentKey": "programming-tech.software-development",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Desktop Applications",
+        "ar": "تطبيقات سطح المكتب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.devops-platform-engineering",
+      "parentKey": "programming-tech.cloud-devops",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "DevOps & Platform Engineering",
+        "ar": "ديف أوبس وهندسة المنصات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.ecommerce-development",
+      "parentKey": "programming-tech.commerce-cms",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "E-commerce Development",
+        "ar": "تطوير متاجر إلكترونية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "programming-tech.embedded-iot",
+      "parentKey": "programming-tech.automation-emerging",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Embedded Systems & IoT",
+        "ar": "الأنظمة المضمنة وإنترنت الأشياء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.frontend-development",
+      "parentKey": "programming-tech.web-apps",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Frontend Development",
+        "ar": "تطوير الواجهات الأمامية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.full-stack-development",
+      "parentKey": "programming-tech.web-apps",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Full-stack Development",
+        "ar": "تطوير متكامل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.game-development",
+      "parentKey": "programming-tech.software-development",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Game Development",
+        "ar": "تطوير الألعاب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.mobile-app-development",
+      "parentKey": "programming-tech.web-apps",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mobile App Development",
+        "ar": "تطوير تطبيقات الجوال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.qa-security",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Quality & Security",
+        "ar": "الجودة والأمن السيبراني"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.qa-testing",
+      "parentKey": "programming-tech.qa-security",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "QA & Testing",
+        "ar": "اختبار وضمان الجودة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "programming-tech.software-architecture",
+      "parentKey": "programming-tech.software-development",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Software Architecture",
+        "ar": "هندسة البرمجيات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.software-development",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Software Development",
+        "ar": "تطوير البرمجيات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.technical-support",
+      "parentKey": "programming-tech.qa-security",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Technical Support",
+        "ar": "الدعم التقني"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "programming-tech.web-apps",
+      "parentKey": "programming-tech",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Web & App Development",
+        "ar": "تطوير الويب والتطبيقات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Education & Coaching",
+        "ar": "التعليم والتدريب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tutoring-education.academic",
+      "parentKey": "tutoring-education",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Academic Learning",
+        "ar": "التعلم الأكاديمي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.academic-skills-research-methods",
+      "parentKey": "tutoring-education.academic",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Academic Skills & Research Methods",
+        "ar": "المهارات الأكاديمية ومناهج البحث"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.career-coaching",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Career Coaching",
+        "ar": "الإرشاد المهني"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.coaching-training",
+      "parentKey": "tutoring-education",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Coaching & Professional Training",
+        "ar": "التدريب والتطوير المهني"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.coding-instruction",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coding Instruction",
+        "ar": "تعليم البرمجة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.exam-prep",
+      "parentKey": "tutoring-education.academic",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Exam Prep",
+        "ar": "تحضير اختبارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tutoring-education.fitness-coaching",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Fitness Coaching",
+        "ar": "التدريب على اللياقة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.language",
+      "parentKey": "tutoring-education",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Language Learning",
+        "ar": "تعلم اللغات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.language-instruction",
+      "parentKey": "tutoring-education.language",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Language Instruction",
+        "ar": "تعليم اللغات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.leadership-coaching",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Leadership Coaching",
+        "ar": "تدريب القيادة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.personal-development-coaching",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Personal Development Coaching",
+        "ar": "تدريب التطوير الشخصي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.professional-training",
+      "parentKey": "tutoring-education.coaching-training",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Professional Training",
+        "ar": "التدريب المهني"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tutoring-education.subject-tutoring",
+      "parentKey": "tutoring-education.academic",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Subject Tutoring",
+        "ar": "الدروس الأكاديمية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "video-animation",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Video & Animation",
+        "ar": "الفيديو والرسوم المتحركة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.2d-animation",
+      "parentKey": "video-animation.animation-vfx",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "2D Animation",
+        "ar": "أنيميشن ثنائي الأبعاد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.3d-animation",
+      "parentKey": "video-animation.animation-vfx",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "3D Animation",
+        "ar": "أنيميشن ثلاثي الأبعاد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.animation-vfx",
+      "parentKey": "video-animation",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Animation & VFX",
+        "ar": "الرسوم المتحركة والمؤثرات البصرية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "video-animation.color-grading",
+      "parentKey": "video-animation.editing-post",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Color Grading",
+        "ar": "تصحيح الألوان"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "video-animation.editing-post",
+      "parentKey": "video-animation",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Editing & Post-production",
+        "ar": "المونتاج وما بعد الإنتاج"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "video-animation.explainer-videos",
+      "parentKey": "video-animation.editing-post",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Explainer Videos",
+        "ar": "فيديوهات توضيحية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.motion-graphics",
+      "parentKey": "video-animation.animation-vfx",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Motion Graphics",
+        "ar": "موشن جرافيك"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.subtitles-captions",
+      "parentKey": "video-animation.editing-post",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Subtitles & Captions",
+        "ar": "ترجمة وكتابة نصوص للفيديو"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.video-editing",
+      "parentKey": "video-animation.editing-post",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Video Editing",
+        "ar": "مونتاج فيديو"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "video-animation.visual-effects",
+      "parentKey": "video-animation.animation-vfx",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Visual Effects",
+        "ar": "المؤثرات البصرية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Writing & Translation",
+        "ar": "الكتابة والترجمة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "writing-translation.articles-blog-posts",
+      "parentKey": "writing-translation.content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Articles & Blog Posts",
+        "ar": "مقالات ومدونات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "writing-translation.career-documents",
+      "parentKey": "writing-translation.career-research",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Career Documents",
+        "ar": "الوثائق المهنية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.career-research",
+      "parentKey": "writing-translation",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Career & Research Writing",
+        "ar": "الكتابة المهنية والبحثية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.content",
+      "parentKey": "writing-translation",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Content Writing",
+        "ar": "كتابة المحتوى"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.copywriting",
+      "parentKey": "writing-translation.content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Copywriting",
+        "ar": "كتابة إعلانية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "writing-translation.language-localization",
+      "parentKey": "writing-translation",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Language & Localization",
+        "ar": "اللغات والتوطين"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.localization",
+      "parentKey": "writing-translation.language-localization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Localization",
+        "ar": "التوطين"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.proofreading-editing",
+      "parentKey": "writing-translation.language-localization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Proofreading & Editing",
+        "ar": "تدقيق ومراجعة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "writing-translation.research-editing-summaries",
+      "parentKey": "writing-translation.career-research",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Research Editing & Summaries",
+        "ar": "تحرير البحوث والملخصات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "writing-translation.technical-writing",
+      "parentKey": "writing-translation.content",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Technical Writing",
+        "ar": "كتابة تقنية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "writing-translation.translation",
+      "parentKey": "writing-translation.language-localization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Translation",
+        "ar": "ترجمة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    }
+  ],
+  "currentToVnextMappings": [
+    {
+      "fromKey": "business",
+      "action": "RENAME",
+      "toKeys": [
+        "business"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable key retained with a clearer vNext label.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "business.accounting-bookkeeping",
+      "action": "MOVE",
+      "toKeys": [
+        "finance-accounting.bookkeeping"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Normalize Accounting & Bookkeeping into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "business.business-plans",
+      "action": "MOVE",
+      "toKeys": [
+        "business.business-plans"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "business.hr-recruiting",
+      "action": "SPLIT",
+      "toKeys": [
+        "business.hr-consulting",
+        "business.recruiting-talent-sourcing"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Normalize HR & Recruiting into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "business.market-research",
+      "action": "MOVE",
+      "toKeys": [
+        "business.market-research"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "business.presentations",
+      "action": "MERGE",
+      "toKeys": [
+        "graphics-design.presentation-design"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Normalize Presentations into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "business.project-management",
+      "action": "MOVE",
+      "toKeys": [
+        "business.project-management"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "business.virtual-assistant",
+      "action": "MOVE",
+      "toKeys": [
+        "admin-customer-support.virtual-assistance-services"
+      ],
+      "sourceParentKey": "business",
+      "rationale": "Normalize Virtual Assistant into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "data",
+      "action": "RENAME",
+      "toKeys": [
+        "data"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable key retained with a clearer vNext label.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "data.dashboards",
+      "action": "MERGE",
+      "toKeys": [
+        "data.data-visualization",
+        "data.business-intelligence"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Normalize Dashboards into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "data.data-analysis",
+      "action": "MOVE",
+      "toKeys": [
+        "data.data-analysis"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "data.data-engineering",
+      "action": "MOVE",
+      "toKeys": [
+        "data.data-engineering"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "data.data-entry",
+      "action": "MOVE",
+      "toKeys": [
+        "admin-customer-support.data-entry"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Normalize Data Entry into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "data.data-visualization",
+      "action": "MOVE",
+      "toKeys": [
+        "data.data-visualization"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "data.machine-learning",
+      "action": "RENAME",
+      "toKeys": [
+        "data.machine-learning-ai"
+      ],
+      "sourceParentKey": "data",
+      "rationale": "Normalize Machine Learning into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "digital-marketing",
+      "action": "KEEP",
+      "toKeys": [
+        "digital-marketing"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "digital-marketing.analytics-tracking",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.analytics-tracking"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.content-marketing",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.content-marketing"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.email-marketing",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.email-marketing"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.marketing-strategy",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.marketing-strategy"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.paid-ads",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.paid-ads"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.seo",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.seo"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "digital-marketing.social-media-marketing",
+      "action": "MOVE",
+      "toKeys": [
+        "digital-marketing.social-media-marketing"
+      ],
+      "sourceParentKey": "digital-marketing",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design",
+      "action": "KEEP",
+      "toKeys": [
+        "graphics-design"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "graphics-design.brand-style-guides",
+      "action": "RENAME",
+      "toKeys": [
+        "graphics-design.brand-identity-guidelines"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Normalize Brand Style Guides into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "graphics-design.illustration",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.illustration"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.logo-design",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.logo-design"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.packaging-labels",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.packaging-labels"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.presentation-design",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.presentation-design"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.print-design",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.print-design"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.social-media-design",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.social-media-design"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "graphics-design.ui-ux-design",
+      "action": "MOVE",
+      "toKeys": [
+        "graphics-design.ui-ux-design"
+      ],
+      "sourceParentKey": "graphics-design",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "lifestyle",
+      "action": "SPLIT",
+      "toKeys": [
+        "local-services",
+        "tutoring-education"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Split broad lifestyle intent into coaching/education and local/personal service roots.",
+      "aliasPolicy": "Retain search aliases for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.coaching",
+      "action": "MOVE",
+      "toKeys": [
+        "tutoring-education.personal-development-coaching"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Coaching into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.events",
+      "action": "MOVE",
+      "toKeys": [
+        "local-services.event-planning"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Events into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.fashion-style",
+      "action": "MOVE",
+      "toKeys": [
+        "local-services.personal-styling"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Fashion & Style into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.fitness-nutrition",
+      "action": "SPLIT",
+      "toKeys": [
+        "local-services.personal-training",
+        "tutoring-education.fitness-coaching",
+        "local-services.nutrition"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Fitness & Nutrition into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.personal-development",
+      "action": "MERGE",
+      "toKeys": [
+        "tutoring-education.personal-development-coaching"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Personal Development into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "lifestyle.travel-planning",
+      "action": "MOVE",
+      "toKeys": [
+        "local-services.travel-planning"
+      ],
+      "sourceParentKey": "lifestyle",
+      "rationale": "Normalize Travel Planning into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "music-audio",
+      "action": "KEEP",
+      "toKeys": [
+        "music-audio"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "music-audio.jingles-intros",
+      "action": "RENAME",
+      "toKeys": [
+        "music-audio.jingles-sonic-branding"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Normalize Jingles & Intros into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "music-audio.mixing-mastering",
+      "action": "MOVE",
+      "toKeys": [
+        "music-audio.mixing-mastering"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "music-audio.music-production",
+      "action": "MOVE",
+      "toKeys": [
+        "music-audio.music-production"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "music-audio.podcast-editing",
+      "action": "MOVE",
+      "toKeys": [
+        "music-audio.podcast-editing"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "music-audio.sound-design",
+      "action": "MOVE",
+      "toKeys": [
+        "music-audio.sound-design"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "music-audio.voice-over",
+      "action": "MOVE",
+      "toKeys": [
+        "music-audio.voice-over"
+      ],
+      "sourceParentKey": "music-audio",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "programming-tech",
+      "action": "KEEP",
+      "toKeys": [
+        "programming-tech"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "programming-tech.apis-integrations",
+      "action": "MERGE",
+      "toKeys": [
+        "programming-tech.backend-api-development",
+        "programming-tech.automation-integrations"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Normalize APIs & Integrations into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "programming-tech.cloud-devops",
+      "action": "SPLIT",
+      "toKeys": [
+        "programming-tech.cloud-architecture",
+        "programming-tech.devops-platform-engineering"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Normalize Cloud & DevOps into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "programming-tech.cybersecurity",
+      "action": "MOVE",
+      "toKeys": [
+        "programming-tech.cybersecurity"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "programming-tech.ecommerce-development",
+      "action": "MOVE",
+      "toKeys": [
+        "programming-tech.ecommerce-development"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "programming-tech.mobile-apps",
+      "action": "RENAME",
+      "toKeys": [
+        "programming-tech.mobile-app-development"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Normalize Mobile Apps into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "programming-tech.qa-testing",
+      "action": "MOVE",
+      "toKeys": [
+        "programming-tech.qa-testing"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "programming-tech.website-development",
+      "action": "SPLIT",
+      "toKeys": [
+        "programming-tech.frontend-development",
+        "programming-tech.backend-api-development",
+        "programming-tech.full-stack-development",
+        "programming-tech.cms-development"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Normalize Website Development into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "programming-tech.wordpress",
+      "action": "MERGE",
+      "toKeys": [
+        "programming-tech.cms-development"
+      ],
+      "sourceParentKey": "programming-tech",
+      "rationale": "Normalize WordPress into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "tutoring-education",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable key retained with a clearer vNext label.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "tutoring-education.academic-help",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education.academic-skills-research-methods"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Normalize Thesis & Academic Help into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "tutoring-education.career-guidance",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education.career-coaching"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Normalize Career Guidance into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "tutoring-education.exam-prep",
+      "action": "MOVE",
+      "toKeys": [
+        "tutoring-education.exam-prep"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "tutoring-education.language-learning",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education.language-instruction"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Normalize Language Learning into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "tutoring-education.programming-tutoring",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education.coding-instruction"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Normalize Programming Tutoring into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "tutoring-education.tutoring",
+      "action": "RENAME",
+      "toKeys": [
+        "tutoring-education.subject-tutoring"
+      ],
+      "sourceParentKey": "tutoring-education",
+      "rationale": "Normalize Tutoring into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "video-animation",
+      "action": "KEEP",
+      "toKeys": [
+        "video-animation"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "video-animation.2d-animation",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.2d-animation"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "video-animation.3d-animation",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.3d-animation"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "video-animation.explainer-videos",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.explainer-videos"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "video-animation.motion-graphics",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.motion-graphics"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "video-animation.short-form-reels",
+      "action": "MERGE",
+      "toKeys": [
+        "video-animation.video-editing"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Normalize Short Form / Reels into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "video-animation.subtitles-captions",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.subtitles-captions"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "video-animation.video-editing",
+      "action": "MOVE",
+      "toKeys": [
+        "video-animation.video-editing"
+      ],
+      "sourceParentKey": "video-animation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "writing-translation",
+      "action": "KEEP",
+      "toKeys": [
+        "writing-translation"
+      ],
+      "sourceParentKey": null,
+      "rationale": "Stable root retained.",
+      "aliasPolicy": "Stable key; localized label aliases retained."
+    },
+    {
+      "fromKey": "writing-translation.articles-blog-posts",
+      "action": "MOVE",
+      "toKeys": [
+        "writing-translation.articles-blog-posts"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "writing-translation.copywriting",
+      "action": "MOVE",
+      "toKeys": [
+        "writing-translation.copywriting"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "writing-translation.cv-resume-cover",
+      "action": "RENAME",
+      "toKeys": [
+        "writing-translation.career-documents"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Normalize CV/Resume & Cover Letters into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "writing-translation.proofreading-editing",
+      "action": "MOVE",
+      "toKeys": [
+        "writing-translation.proofreading-editing"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "writing-translation.research-summaries",
+      "action": "RENAME",
+      "toKeys": [
+        "writing-translation.research-editing-summaries"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Normalize Research & Summaries into the vNext category/facet model without silent loss.",
+      "aliasPolicy": "Source key remains a search and migration alias for at least two published release cycles."
+    },
+    {
+      "fromKey": "writing-translation.technical-writing",
+      "action": "MOVE",
+      "toKeys": [
+        "writing-translation.technical-writing"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    },
+    {
+      "fromKey": "writing-translation.translation",
+      "action": "MOVE",
+      "toKeys": [
+        "writing-translation.translation"
+      ],
+      "sourceParentKey": "writing-translation",
+      "rationale": "Stable leaf key and labels retained under a new group layer for root-group-leaf navigation.",
+      "aliasPolicy": "Stable key; parent/breadcrumb redirect retained."
+    }
+  ],
+  "mappingSummary": {
+    "sourceNodeCount": 78,
+    "mappedNodeCount": 78,
+    "actionCounts": {
+      "KEEP": 6,
+      "MERGE": 6,
+      "MOVE": 47,
+      "RENAME": 14,
+      "SPLIT": 5
+    }
+  },
+  "regulatedClassifications": [
+    {
+      "categoryKey": "architecture-engineering.engineering-consulting",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "E1",
+        "MC1"
+      ],
+      "minimumGate": "Verify office/practitioner discipline, activity scope, registration and insurance; separate regulated sign-off from drafting.",
+      "uncertainty": "Exact boundary needs SCE/legal confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "business.legal-consulting",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "L1",
+        "MC1"
+      ],
+      "minimumGate": "Verify active practicing scope, entity and advertising/referral rules.",
+      "uncertainty": "Fee-sharing and marketplace role require counsel.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "finance-accounting.accounting-services",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "A1",
+        "MC1"
+      ],
+      "minimumGate": "Match provider to exact accounting license and business activity.",
+      "uncertainty": "Clerical bookkeeping boundary requires confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "finance-accounting.investment-consulting",
+      "classification": "DEFER",
+      "sourceIds": [
+        "F1",
+        "MC1"
+      ],
+      "minimumGate": "Require activity-specific CMA authorization; default-deny advice, signals and portfolio management.",
+      "uncertainty": "Educational/general information is fact-specific.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "finance-accounting.tax-vat-services",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "A1",
+        "MC1"
+      ],
+      "minimumGate": "Match SOCPA license scope for tax, zakat and VAT.",
+      "uncertainty": "Exact service scope and entity requirements vary.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.beauty-personal-care",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "M1",
+        "M2",
+        "P1"
+      ],
+      "minimumGate": "Municipal activity and worker health evidence; exclude invasive/medical procedures; hygiene and incident controls.",
+      "uncertainty": "Requirements vary by activity and city.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.catering-food-preparation",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "M1",
+        "M2",
+        "MC1"
+      ],
+      "minimumGate": "Commercial/municipal food license, worker health certificates, allergens and food-safety controls.",
+      "uncertainty": "Packaged food or delivery may add regulators.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.childcare-services",
+      "classification": "DEFER",
+      "sourceIds": [
+        "C1",
+        "M2",
+        "P1"
+      ],
+      "minimumGate": "Licensed center/entity/facility plus safeguarding, staff, age, emergency and insurance controls.",
+      "uncertainty": "JNBK referral-platform treatment needs confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.cleaning-services",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "M2",
+        "MC1",
+        "P1"
+      ],
+      "minimumGate": "Verify activity-specific commercial or municipal evidence where applicable, worker identity, insurance, chemical handling and on-site safety controls.",
+      "uncertainty": "Permit, worker-evidence and premises rules vary by cleaning activity and locality.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.event-planning",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "EV1",
+        "M2",
+        "MC1"
+      ],
+      "minimumGate": "Split planning advice from execution; require activity/site permits, safety and insurance where applicable.",
+      "uncertainty": "Authority varies by event and site.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.home-maintenance-services",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "M2",
+        "MC1",
+        "P1"
+      ],
+      "minimumGate": "Activity-specific business/trade evidence, identity, insurance and on-site safety; separately gate high-risk trades.",
+      "uncertainty": "Trade and location requirements vary.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.medical-health-advice",
+      "classification": "DEFER",
+      "sourceIds": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "P1"
+      ],
+      "minimumGate": "Licensed practitioner/facility/telehealth privilege, specialty, clinical governance and emergency operations.",
+      "uncertainty": "Marketplace model and current telehealth rules need confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.mental-health-services",
+      "classification": "DEFER",
+      "sourceIds": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "P1"
+      ],
+      "minimumGate": "Licensed practitioner/facility, crisis escalation, safeguarding and sensitive-data design.",
+      "uncertainty": "Remote matching and crisis responsibility need written confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.nutrition",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "H1",
+        "H2",
+        "H3",
+        "P1"
+      ],
+      "minimumGate": "Split regulated clinical dietetics from general wellness; clinical branch deferred.",
+      "uncertainty": "Clinical/general boundary requires counsel.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.personal-training",
+      "classification": "LAUNCHABLE_WITH_PROVIDER_EVIDENCE",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "MC1"
+      ],
+      "minimumGate": "Applicable sports role/facility evidence, identity, first aid, insurance and no clinical claims.",
+      "uncertainty": "Independent home/remote scope is evolving.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.physical-therapy",
+      "classification": "DEFER",
+      "sourceIds": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "P1"
+      ],
+      "minimumGate": "Active practitioner registration, practice/facility/telehealth authority, specialty and clinical governance.",
+      "uncertainty": "Exact remote and referral model requires regulator confirmation.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.real-estate-services",
+      "classification": "DEFER",
+      "sourceIds": [
+        "R1",
+        "R2",
+        "MC1"
+      ],
+      "minimumGate": "FAL/activity and electronic-platform licensing/integration plus per-service/ad verification.",
+      "uncertainty": "Provider evidence alone may not authorize JNBK.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "local-services.transportation-services",
+      "classification": "DEFER",
+      "sourceIds": [
+        "TR1",
+        "MC1",
+        "P1"
+      ],
+      "minimumGate": "TGA activity/platform authorization, driver/vehicle/insurance and incident operations.",
+      "uncertainty": "Exact mediation/platform classification is activity-specific.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "programming-tech.blockchain-development",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "F1",
+        "MC1"
+      ],
+      "minimumGate": "Separate general distributed-ledger engineering from virtual-asset, securities, custody, payment and promotional activity; require written product-policy and legal approval.",
+      "uncertainty": "The regulatory boundary depends on the product, represented asset, customer role and promoted activity.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "tutoring-education.professional-training",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "T1",
+        "MC1",
+        "P1"
+      ],
+      "minimumGate": "Classify the training form and provider, require applicable provider or program evidence, and constrain credential and advertising claims.",
+      "uncertainty": "One-to-one coaching, private training and licensed e-learning programs may follow different rules.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "tutoring-education.subject-tutoring",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "T1",
+        "MC1",
+        "P1"
+      ],
+      "minimumGate": "Decide one-to-one boundary; licensed provider for regulated programs; trainer, child-safety and integrity controls.",
+      "uncertainty": "Informal tutoring versus regulated program is unclear.",
+      "status": "proposal"
+    }
+  ],
+  "sourceRegister": [
+    {
+      "id": "A1",
+      "title": "SOCPA licensed accountants",
+      "url": "https://socpa.org.sa/Socpa/Licenses-and-Quality/Licensed-Accountants.aspx",
+      "sourceType": "official-saudi-professional-body",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Accounting, tax and related consulting scopes use distinct professional-license records.",
+      "jnbkRelevance": "Gate providers to the exact service and current professional scope.",
+      "doNotCopyNote": "Do not mirror registry data, imply endorsement or collapse distinct scopes."
+    },
+    {
+      "id": "C1",
+      "title": "HRSD childcare center license",
+      "url": "https://www.hrsd.gov.sa/en/ministry-services/services/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%B6%D9%8A%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+      "sourceType": "official-saudi-ministry",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Childcare centers require entity, person and facility licensing inputs.",
+      "jnbkRelevance": "Treat childcare as a deferred facility and safeguarding category.",
+      "doNotCopyNote": "Do not turn service prerequisites into a generic marketplace checklist."
+    },
+    {
+      "id": "E1",
+      "title": "Engineering consulting-office license",
+      "url": "https://my.gov.sa/en/services/21446",
+      "sourceType": "official-saudi-service",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Engineering consulting offices use a dedicated professional licensing service.",
+      "jnbkRelevance": "Verify office, discipline and activity before regulated engineering sign-off.",
+      "doNotCopyNote": "Do not imply general CAD work carries regulated approval authority."
+    },
+    {
+      "id": "EV1",
+      "title": "GEA license list",
+      "url": "https://www.gea.gov.sa/en/list-of-licenses/",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Events, venues, shows and support suppliers use distinct license types.",
+      "jnbkRelevance": "Split planning advice from licensed execution and site activity.",
+      "doNotCopyNote": "Do not freeze the regulator's current license list into taxonomy."
+    },
+    {
+      "id": "F1",
+      "title": "CMA Securities Business Regulations",
+      "url": "https://cma.org.sa/en/RulesRegulations/Regulations/Documents/Amended%20Securities%20Business%20Regulations.pdf",
+      "sourceType": "official-saudi-regulator-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Securities advising and related business are regulated by activity and authorization.",
+      "jnbkRelevance": "Default-defer investment advice and review blockchain work touching regulated assets.",
+      "doNotCopyNote": "Do not paraphrase exemptions as launch permission or legal advice."
+    },
+    {
+      "id": "H1",
+      "title": "Law of Practicing Healthcare Professions",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f1de206c-eef4-4a76-904a-a9a700f2899a/2",
+      "sourceType": "official-saudi-law",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Healthcare-profession practice is licensed and carries professional duties.",
+      "jnbkRelevance": "Hard-gate health, therapy, mental-health and clinical nutrition scopes.",
+      "doNotCopyNote": "Do not reproduce statutory text or infer specialty privileges."
+    },
+    {
+      "id": "H2",
+      "title": "SCFHS professional registration",
+      "url": "https://my.gov.sa/en/services/2708705",
+      "sourceType": "official-saudi-service",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Professional registration evaluates qualifications and experience.",
+      "jnbkRelevance": "Use as one evidence input, never the whole launch decision.",
+      "doNotCopyNote": "Do not imply registration proves facility authority or every privilege."
+    },
+    {
+      "id": "H3",
+      "title": "MOH health licensing",
+      "url": "https://www.moh.gov.sa/en/eservices/licences/pages/default.aspx",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Health facilities and practitioners use regulator licensing processes.",
+      "jnbkRelevance": "Require person and facility evidence where the delivery model demands both.",
+      "doNotCopyNote": "Do not copy changing prerequisites or promise regulator approval."
+    },
+    {
+      "id": "H4",
+      "title": "MOH telehealth regulations",
+      "url": "https://www.moh.gov.sa/en/Ministry/Rules/Documents/Legal-Regulations-for-Telehealth-Services.pdf",
+      "sourceType": "official-saudi-regulator-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Remote health delivery has dedicated telehealth controls.",
+      "jnbkRelevance": "Prevent ordinary consultation/video tooling from becoming ungoverned clinical care.",
+      "doNotCopyNote": "Do not reproduce regulation text or assume the document is sufficient legal advice."
+    },
+    {
+      "id": "L1",
+      "title": "Ministry of Justice legal profession system",
+      "url": "https://www.moj.gov.sa/English/Ministry/Departments/Mohammah/Pages/legalSystem.aspx",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Legal consultancy sits within regulated legal practice.",
+      "jnbkRelevance": "Verify active practice scope and obtain marketplace/referral policy review.",
+      "doNotCopyNote": "Do not reproduce legal requirements or imply Ministry endorsement."
+    },
+    {
+      "id": "M1",
+      "title": "Balady health certificate",
+      "url": "https://balady.gov.sa/en/services/issuance-health-certificate",
+      "sourceType": "official-saudi-municipal-service",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Workers in food and public-health activities may require health certificates.",
+      "jnbkRelevance": "Evidence input for food preparation and beauty/personal-care workers.",
+      "doNotCopyNote": "Do not generalize one certificate across activities or localities."
+    },
+    {
+      "id": "M2",
+      "title": "Balady commercial license",
+      "url": "https://balady.gov.sa/en/services/11010",
+      "sourceType": "official-saudi-municipal-service",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Commercial activities and locations may require municipal and linked approvals.",
+      "jnbkRelevance": "Entity/facility gate for food, beauty, cleaning, maintenance and events.",
+      "doNotCopyNote": "Do not copy procedural steps or imply a single license is sufficient."
+    },
+    {
+      "id": "MC1",
+      "title": "Ministry of Commerce CR issuance",
+      "url": "https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=38",
+      "sourceType": "official-saudi-ministry",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Commercial registration records the legal entity and authorized business activities.",
+      "jnbkRelevance": "Verify entity and activity alongside profession/facility-specific evidence.",
+      "doNotCopyNote": "Do not treat commercial registration as professional or launch authorization."
+    },
+    {
+      "id": "P1",
+      "title": "Saudi Personal Data Protection Law",
+      "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf",
+      "sourceType": "official-saudi-law-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Personal-data processing is subject to purpose, access and governance duties.",
+      "jnbkRelevance": "Require purpose-scoped handling for identity, health, child, location and evidence data.",
+      "doNotCopyNote": "Do not reproduce law text or treat these notes as privacy advice."
+    },
+    {
+      "id": "R1",
+      "title": "REGA Real Estate Brokerage Law",
+      "url": "https://rega.gov.sa/en/laws-and-decisions/regulations-and-by-laws/rules/real-estate-brokerage-law/",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Brokerage, marketing, advertising, auctions, analysis and consultancy are regulated real-estate activities.",
+      "jnbkRelevance": "Default-defer the broad real-estate leaf pending activity-specific authorization.",
+      "doNotCopyNote": "Do not infer a generic license or reproduce statutory wording."
+    },
+    {
+      "id": "R2",
+      "title": "REGA electronic real-estate platform licensing",
+      "url": "https://rega.gov.sa/en/media-center/news-announcements/rega-licenses-28-electronic-real-estate-platforms/",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Electronic real-estate platforms operate under regulator licensing oversight.",
+      "jnbkRelevance": "Evaluate JNBK's platform role in addition to provider credentials.",
+      "doNotCopyNote": "Do not infer that another platform's license model applies to JNBK."
+    },
+    {
+      "id": "S1",
+      "title": "Ministry of Sport professional licensing",
+      "url": "https://www.mos.gov.sa/en/media/news/2025/04/14/sportssector",
+      "sourceType": "official-saudi-ministry",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Professional licensing covers identified training and fitness roles.",
+      "jnbkRelevance": "Use role-specific evidence for personal-training proposals.",
+      "doNotCopyNote": "Do not freeze an evolving role list or imply automatic eligibility."
+    },
+    {
+      "id": "S2",
+      "title": "Sports halls and centers licensing",
+      "url": "https://my.gov.sa/en/services/2159458",
+      "sourceType": "official-saudi-service",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Sports halls and centers require activity and entity/facility evidence.",
+      "jnbkRelevance": "Gate on-site fitness by facility as well as trainer evidence.",
+      "doNotCopyNote": "Do not imply facility licensing covers independent or remote delivery."
+    },
+    {
+      "id": "T1",
+      "title": "National eLearning Center executive rules",
+      "url": "https://nelc.gov.sa/en/regulations-and-standards/elearning-executive-rules",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Online programs and courses have provider and licensing rules.",
+      "jnbkRelevance": "Gate tutoring and professional training by delivery form and provider type.",
+      "doNotCopyNote": "Do not infer that informal one-to-one tutoring is already decided."
+    },
+    {
+      "id": "TR1",
+      "title": "TGA transport services",
+      "url": "https://www.tga.gov.sa/en/ActivitiesServices/TGAServices/Service/4",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Transport services are licensed by activity.",
+      "jnbkRelevance": "Default-defer generic transportation until JNBK's mediation role is classified.",
+      "doNotCopyNote": "Do not generalize across passenger, goods and platform activities."
+    }
+  ],
+  "releaseBoundary": {
+    "candidateUnchanged": true,
+    "requiresOwnerApproval": true,
+    "requiresLegalComplianceApproval": true,
+    "requiresNativeArabicReview": true,
+    "requiresImmutablePublishedRelease": true,
+    "proposalImportForbidden": true
+  }
+}

@@ -1,0 +1,1796 @@
+{
+  "schema": "b2a2-wave1-candidate1-add-disposition-map/v1",
+  "id": "b2a2-wave1-candidate1-add-disposition-map-2026-08-07",
+  "generatedAt": "2026-08-07",
+  "timezone": "Asia/Riyadh",
+  "candidate1Id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07",
+  "candidate1Sha256": "4580301b9f40040570bb19b1b2e70e8f464adf3ea02d21b1090c7facb50bdd6f",
+  "candidate3Id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07-3",
+  "candidate3Sha256": "d7eeda5840412950cb0996487bb73e199dd4161ff9c514a3de3ab42c0878c311",
+  "entryCount": 148,
+  "entries": [
+    {
+      "candidate1TargetId": "tool.3ds-max",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_3ds-max"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.3ds-max"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.ableton-live",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_ableton-live"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.ableton-live"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.acf",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_acf"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.acf"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.adobe-animate",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_adobe-animate"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.adobe-animate"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.adobe-audition",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_adobe-audition"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.adobe-audition"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.adobe-indesign",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_adobe-indesign"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.adobe-indesign"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.adobe-lightroom",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_adobe-lightroom"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.adobe-lightroom"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.adobe-xd",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_adobe-xd"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.adobe-xd"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.affinity-designer",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_affinity-designer"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.affinity-designer"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.ahrefs",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_ahrefs"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.ahrefs"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.airflow",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_airflow"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.airflow"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.amplitude",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_amplitude"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.amplitude"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.asana",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_asana"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.asana"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.asp-net",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_asp-net"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.asp-net"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.astro",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_astro"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.astro"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.audacity",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_audacity"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.audacity"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.auth0",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_auth0"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.auth0"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.autodesk-maya",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_autodesk-maya"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.autodesk-maya"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.azure-data-factory",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_azure-data-factory"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.azure-data-factory"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.bcrypt",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_bcrypt"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.bcrypt"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.bigcommerce",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_bigcommerce"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.bigcommerce"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.bigquery",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_bigquery"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.bigquery"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.bootstrap",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_bootstrap"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.bootstrap"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.capcut",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_capcut"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.capcut"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.chakra-ui",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_chakra-ui"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.chakra-ui"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.clip-studio-paint",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_clip-studio-paint"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.clip-studio-paint"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.cloudflare-r2",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_cloudflare-r2"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.cloudflare-r2"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.cloudflare-waf",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_cloudflare-waf"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.cloudflare-waf"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.cloudflare-workers",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_cloudflare-workers"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.cloudflare-workers"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.cypress",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_cypress"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.cypress"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.d3-js",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_d3-js"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.d3-js"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.dbt",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_dbt"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.dbt"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.descript",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_descript"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.descript"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.docker-compose",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_docker-compose"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.docker-compose"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.elementor",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_elementor"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.elementor"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.elk-stack",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_elk-stack"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.elk-stack"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.eslint",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_eslint"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.eslint"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "programming-language.excel-vba",
+      "candidate1Registry": "programmingLanguages",
+      "candidate1SourceDecisionIds": [
+        "skill_excel-vba"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "programming-language.excel-vba"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.express-js",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_express-js"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.express-js"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.firebase",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_firebase"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.firebase"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.firebase-auth",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_firebase-auth"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.firebase-auth"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.fl-studio",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_fl-studio"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.fl-studio"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.flask",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_flask"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.flask"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.formik",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_formik"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.formik"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.framer",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_framer"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.framer"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.freshdesk",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_freshdesk"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.freshdesk"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.gatsby",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_gatsby"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.gatsby"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.github-actions",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_github-actions"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.github-actions"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.gitlab-ci",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_gitlab-ci"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.gitlab-ci"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.google-ads",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_google-ads"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.google-ads"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.google-analytics-4",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_google-analytics-4"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.google-analytics-4"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.google-merchant-center",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_google-merchant-center"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.google-merchant-center"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.google-search-console",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_google-search-console"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.google-search-console"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.google-shopping",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_google-shopping"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.google-shopping"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.google-slides",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_google-slides"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.google-slides"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.google-tag-manager",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_google-tag-manager"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.google-tag-manager"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.grafana",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_grafana"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.grafana"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.grammarly",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_grammarly"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.grammarly"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.hubspot",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_hubspot"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.hubspot"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.inkscape",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_inkscape"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.inkscape"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.ionic",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_ionic"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.ionic"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.jenkins",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_jenkins"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.jenkins"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.jest",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_jest"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.jest"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.jmeter",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_jmeter"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.jmeter"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.jupyter",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_jupyter"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.jupyter"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.k6",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_k6"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.k6"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.kafka",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_kafka"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.kafka"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.keynote",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_keynote"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.keynote"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.klaviyo",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_klaviyo"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.klaviyo"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.kotlin-multiplatform",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_kotlin-multiplatform"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.kotlin-multiplatform"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.lets-encrypt",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_lets-encrypt"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.lets-encrypt"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.logic-pro",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_logic-pro"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.logic-pro"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.magento",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_magento"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.magento"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.markdown",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_markdown"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "programming-language.markdown"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.material-ui",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_material-ui"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.material-ui"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.matplotlib",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_matplotlib"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.matplotlib"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.meta-ads",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_meta-ads"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.meta-ads"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.mixpanel",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_mixpanel"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.mixpanel"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.mongodb",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_mongodb"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "tool.mongodb"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.mongoose",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_mongoose"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.mongoose"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.mysql",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_mysql"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "tool.mysql"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.nextauth",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_nextauth"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.nextauth"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.nginx",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_nginx"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.nginx"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.numpy",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_numpy"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.numpy"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "framework.nuxt",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_nuxt"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.nuxt"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.playwright",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_playwright"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.playwright"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.postgresql",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_postgresql"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "tool.postgresql"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.postman",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_postman"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.postman"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.power-pivot",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_power-pivot"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.power-pivot"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.power-query",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_power-query"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.power-query"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.prettier",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_prettier"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.prettier"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.prisma",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_prisma"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.prisma"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.procreate",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_procreate"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.procreate"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.prometheus",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_prometheus"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.prometheus"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.rabbitmq",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_rabbitmq"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.rabbitmq"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.react-hook-form",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_react-hook-form"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.react-hook-form"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.react-query",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_react-query"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.react-query"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.redis",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_redis"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "tool.redis"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.redux",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_redux"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.redux"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "framework.remix",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_remix"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.remix"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.resend",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_resend"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.resend"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.ruby-on-rails",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_ruby-on-rails"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.ruby-on-rails"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.sass",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_sass"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "programming-language.sass"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.selenium",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_selenium"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.selenium"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.sentry",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_sentry"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.sentry"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.shadcn-ui",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_shadcn-ui"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.shadcn-ui"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.shopify-admin-api",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_shopify-admin-api"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.shopify-admin-api"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.shopify-hydrogen",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_shopify-hydrogen"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.shopify-hydrogen"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "programming-language.shopify-liquid",
+      "candidate1Registry": "programmingLanguages",
+      "candidate1SourceDecisionIds": [
+        "skill_shopify-liquid"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "programming-language.shopify-liquid"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.shopify-polaris",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_shopify-polaris"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.shopify-polaris"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.sketch",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_sketch"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.sketch"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.snapchat-ads",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_snapchat-ads"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.snapchat-ads"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.snowflake",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_snowflake"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.snowflake"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.socket-io",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_socket-io"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.socket-io"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "tool.spark",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_spark"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.spark"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.spss",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_spss"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.spss"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.stripe",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_stripe"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.stripe"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.stripe-api",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_stripe-api"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.stripe-api"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.stripe-checkout",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_stripe-checkout"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.stripe-checkout"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.stripe-elements",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_stripe-elements"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.stripe-elements"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.substance-painter",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_substance-painter"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.substance-painter"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.supabase",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_supabase"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.supabase"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.svelte",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_svelte"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.svelte"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.sveltekit",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_sveltekit"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.sveltekit"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.swagger",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_swagger"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.swagger"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.swagger-ui",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_swagger-ui"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.swagger-ui"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.tailwind-css",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_tailwind-css"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.tailwind-css"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.tiktok-ads",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_tiktok-ads"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.tiktok-ads"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.toon-boom-harmony",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_toon-boom-harmony"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.toon-boom-harmony"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.trello",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_trello"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.trello"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.trpc",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_trpc"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.trpc"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.twilio",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_twilio"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.twilio"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.vite",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_vite"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.vite"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.vitest",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_vitest"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.vitest"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.webpack",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_webpack"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.webpack"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.whatsapp-api",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_whatsapp-api"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.whatsapp-api"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.woocommerce",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_woocommerce"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.woocommerce"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.wp-rocket",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_wp-rocket"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.wp-rocket"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.x-twitter-marketing",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_x-twitter-marketing"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.x-twitter-marketing"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "framework.xamarin",
+      "candidate1Registry": "frameworksSdks",
+      "candidate1SourceDecisionIds": [
+        "skill_xamarin"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "framework.xamarin"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.xero",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_xero"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.xero"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.yoast-seo",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_yoast-seo"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.yoast-seo"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.youtube-ads",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_youtube-ads"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.youtube-ads"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.youtube-marketing",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_youtube-marketing"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.youtube-marketing"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "platform.zapier",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_zapier"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.zapier"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.zod",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_zod"
+      ],
+      "disposition": "CORRECTED_TO_TARGET",
+      "replacementTargetIds": [
+        "framework.zod"
+      ],
+      "reason": "Candidate.1 ADD target replaced by candidate.3 authority target(s) from associated source decisions."
+    },
+    {
+      "candidate1TargetId": "platform.zoom-api",
+      "candidate1Registry": "platforms",
+      "candidate1SourceDecisionIds": [
+        "skill_zoom-api"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "platform.zoom-api"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    },
+    {
+      "candidate1TargetId": "tool.zustand",
+      "candidate1Registry": "toolsSoftware",
+      "candidate1SourceDecisionIds": [
+        "skill_zustand"
+      ],
+      "disposition": "CONFIRMED_SAME_TARGET",
+      "replacementTargetIds": [
+        "tool.zustand"
+      ],
+      "reason": "Candidate.1 ADD target retained unchanged in candidate.3."
+    }
+  ],
+  "summary": {
+    "confirmedSameTarget": 125,
+    "correctedToTarget": 23,
+    "removedNoReplacement": 0,
+    "deferredWithSource": 0,
+    "entryCount": 148
+  }
+}

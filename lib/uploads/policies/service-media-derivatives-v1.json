@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "policyId": "service-media-derivatives-v1",
+  "policyVersion": "v1",
+  "engineCode": "service-media-sharp-derivatives-v1",
+  "engineContractVersion": "service-media-image-engine-contract-v1",
+  "sharpVersion": "0.35.4",
+  "libvipsVersion": "8.18.6",
+  "libwebpVersion": "1.6.0",
+  "simd": false,
+  "orientation": "explicit-exif-auto-orient-before-resize",
+  "inputColourProfile": "honor-for-srgb-conversion-only",
+  "colourSpace": "srgb",
+  "preserveAlpha": true,
+  "normalizeFullyTransparentRgb": true,
+  "metadata": "strip-all",
+  "resize": {
+    "fit": "inside",
+    "withoutEnlargement": true,
+    "kernel": "lanczos3",
+    "fastShrinkOnLoad": false
+  },
+  "output": {
+    "format": "webp",
+    "quality": 82,
+    "alphaQuality": 100,
+    "lossless": false,
+    "nearLossless": false,
+    "smartSubsample": true,
+    "smartDeblock": false,
+    "effort": 4,
+    "preset": "default",
+    "exact": false,
+    "force": true
+  },
+  "targets": [480, 960, 1600]
+}

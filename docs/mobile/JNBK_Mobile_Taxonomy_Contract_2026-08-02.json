@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "jnbk.mobile-taxonomy.contract.v1",
+  "contractVersion": "1.0.1",
+  "status": "candidate",
+  "candidateOnly": true,
+  "canonicalSourceCommit": "3a757f6a920a0425f0f017e09e7cbd8f177223dc",
+  "generatedAt": "2026-08-01T22:27:22.000Z",
+  "exporter": {
+    "path": "scripts/taxonomy/export-mobile-taxonomy.mjs",
+    "version": "1.0.0",
+    "schemaVersion": "jnbk.mobile-taxonomy.fixture.v1"
+  },
+  "canonicalSources": [
+    {
+      "path": "data/taxonomy/shop/shop-taxonomy.candidate.v0.1.json",
+      "sha256": "20a0b1179f1a0f179e8f882b75aa85f99a334aa074cda21b0ff5f5c40aaa2637",
+      "releaseId": "shop-taxonomy-legacy-core-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-taxonomy.candidate.v0.1.json",
+      "sha256": "eecf26a7198511b9717e7caf6c6b47f9e31dcb5a5f6fec84fffdb05cc53d7b14",
+      "releaseId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-gig-schema.candidate.v0.1.json",
+      "sha256": "505ce04feb90bf7713f77ef70054a4773c41a941bbab23068489f76f0532872e",
+      "releaseId": "service-gig-schema-legacy-candidate-2026-08-01",
+      "releaseVersion": "0.1.0-candidate.2",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-brief-schema.candidate.v0.1.json",
+      "sha256": "1f379d775a8b3e1f8ba0075235ab2de73a69196cf316740e333e216a76f5360f",
+      "releaseId": "service-brief-schema-legacy-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate-translation-review-required"
+    }
+  ],
+  "artifacts": {
+    "categoriesOnly": {
+      "path": "data/taxonomy/mobile/JNBK_Mobile_Taxonomy_Fixture_2026-08-02.json",
+      "sha256": "1381995ef6827a0bdb0b3f977a32e911fef55fb2c49ccdda651bb2f33c71df22",
+      "includesServiceSkills": false
+    },
+    "withSeparatedSkills": {
+      "path": "data/taxonomy/mobile/JNBK_Mobile_Taxonomy_With_Skills_2026-08-02.json",
+      "sha256": "464030adb1094fbeb3ce76fb4680309c1e071e9f69c812c350bebdfad6b57558",
+      "includesServiceSkills": true,
+      "skillField": "analysis.serviceSkills"
+    }
+  },
+  "shop": {
+    "nodeCount": 134,
+    "rootCount": 5,
+    "groupCount": 28,
+    "selectableLeafCount": 101,
+    "maximumDepth": 2,
+    "rootKeys": [
+      "electronics",
+      "home-living",
+      "fashion",
+      "books-stationery",
+      "sports-outdoors"
+    ],
+    "navigationRule": "Navigate root -> group -> selectable leaf. Selecting a leaf identifies the category; Shop facets and results remain outside the taxonomy tree."
+  },
+  "services": {
+    "nodeCount": 78,
+    "rootCount": 10,
+    "groupCount": 0,
+    "selectableLeafCount": 68,
+    "maximumDepth": 1,
+    "rootKeys": [
+      "graphics-design",
+      "digital-marketing",
+      "writing-translation",
+      "video-animation",
+      "music-audio",
+      "programming-tech",
+      "data",
+      "business",
+      "lifestyle",
+      "tutoring-education"
+    ],
+    "navigationRule": "Navigate root -> selectable leaf. Service skills and gig/brief metadata remain outside category nodes."
+  },
+  "categoryNodeDto": {
+    "identity": "key is the stable category identity. Labels are never identifiers.",
+    "requiredFields": {
+      "key": "string",
+      "domain": "shop | services",
+      "parentKey": "string | null",
+      "depth": "integer",
+      "nodeType": "root | group | leaf",
+      "selectable": "boolean",
+      "isLeaf": "boolean",
+      "order": "integer",
+      "labels": {
+        "en": "non-empty string",
+        "ar": "non-empty string"
+      },
+      "childCount": "integer",
+      "childKeys": "string[]",
+      "breadcrumbKeys": "string[] from root to this node"
+    },
+    "selectionRule": "Only a node with selectable=true and isLeaf=true is a final category selection.",
+    "categoryVersusFacetRule": "Taxonomy defines category navigation and selection only. Shop facets, results, media, and editorial presentation are separate providers keyed by category key.",
+    "serviceSkillsRule": "The default fixture contains no skills. When requested, skills are isolated at analysis.serviceSkills and never mixed into category nodes.",
+    "schemaExclusions": [
+      "Shop attribute/profile/brand/model data",
+      "Service gig schema internals",
+      "Service brief schema internals"
+    ]
+  },
+  "localization": {
+    "rule": "Use labels.en for English and labels.ar for Arabic. Stable keys, codes, URLs, and hashes remain direction-neutral.",
+    "rtlLtrRule": "Layout direction is controlled by the mobile locale/UI layer: Arabic is RTL and English is LTR. Direction is not embedded as mutable category state."
+  },
+  "mobileProviderSeam": {
+    "rule": "JNBKmobile consumes this artifact through a taxonomy provider/repository adapter exposing roots, node lookup, children, breadcrumbs, and final selection. It must not hardcode a duplicate taxonomy.",
+    "futureBackendReplacementBoundary": "The provider adapter may replace the static candidate fixture with a versioned backend DTO without changing category identity or consumer navigation semantics."
+  },
+  "productionActivationBoundary": "This contract and every source remain candidate-only. They are not published or production activation evidence; activation requires an approved immutable release and a separately approved backend/mobile rollout.",
+  "supersession": {
+    "supersededArtifacts": [
+      "JNBK_Mobile_Taxonomy_Contract_2026-08-01.json",
+      "JNBK_Mobile_Taxonomy_Integration_Guide_2026-08-01.md",
+      "JNBK_Mobile_Taxonomy_Exporter_2026-08-01.mjs",
+      "JNBK_Mobile_Taxonomy_Pack_2026-08-01.zip"
+    ],
+    "correction": "The superseded external contract incorrectly listed beauty-care. The canonical Shop source and this reissued candidate contract require sports-outdoors instead."
+  }
+}

@@ -1,0 +1,4087 @@
+{
+  "schemaVersion": "jnbk.services-facets-vnext.proposal.v1",
+  "status": "proposal",
+  "runtimeActive": false,
+  "published": false,
+  "mobileActive": false,
+  "generatedAt": "2026-08-02",
+  "proposalNotice": "Deep facet and applicability research only. It is not referenced by current Gig schemas, browse, APIs, or mobile.",
+  "ordering": "Facet definitions, applicability profiles and option-source contracts are sorted by immutable ID; option arrays preserve deliberate display order.",
+  "optionOrdering": {
+    "contract": "ARRAY_INDEX_IS_DISPLAY_ORDER",
+    "identityRule": "Option value is stable identity; array position is deliberate presentation order, not identity.",
+    "releaseRule": "Serializers and clients must preserve declared option order. Reordering is a versioned presentation change."
+  },
+  "localizationGate": {
+    "state": "BLOCKED_FOR_PUBLICATION_AND_MOBILE",
+    "englishFallbackOptionCount": 279,
+    "nativeReviewRequired": true,
+    "releaseRule": "Every English fallback in labels.ar must be replaced or explicitly approved by native Arabic taxonomy review before any release candidate is generated."
+  },
+  "optionSourceResolution": {
+    "selectorLanguageVersion": "jnbk-option-source-selector.v1",
+    "grammar": "JSONPath property/wildcard selection plus equality filters, startsWith filters and UNION(expression,expression).",
+    "integrityRule": "Candidate generation must resolve each sourceId exactly once and record the source schemaVersion, Git commit and SHA-256 in an immutable source manifest.",
+    "missingSourceRule": "Missing, ambiguous or non-proposal-safe sources fail closed; free-text fallback is forbidden."
+  },
+  "optionSourceContracts": [
+    {
+      "sourceId": "services-skills-vnext:deliverables",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.deliverables[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:deliveryModes",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.deliveryModes[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:engagementModels",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.engagementModels[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:frameworksSdks",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.frameworksSdks[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:industries",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.industries[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:naturalLanguages",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.naturalLanguages[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:platforms",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.platforms[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:platforms-or-tools",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "UNION($.registries.platforms[*].id,$.registries.toolsSoftware[*].id)",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:programmingLanguages",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.programmingLanguages[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:providerEvidenceTypes",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.providerEvidenceTypes[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-skills-vnext:toolsSoftware",
+      "artifactPath": "data/taxonomy/proposals/services-skills-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-skills-vnext.proposal.v1",
+      "selector": "$.registries.toolsSoftware[*].id",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-taxonomy-vnext:leaf",
+      "artifactPath": "data/taxonomy/proposals/services-taxonomy-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-taxonomy-vnext.proposal.v1",
+      "selector": "$.nodes[?(@.nodeType=='leaf')].key",
+      "availability": "PROPOSAL_ONLY"
+    },
+    {
+      "sourceId": "services-taxonomy-vnext:local-services-leaves",
+      "artifactPath": "data/taxonomy/proposals/services-taxonomy-vnext.proposal.json",
+      "schemaVersion": "jnbk.services-taxonomy-vnext.proposal.v1",
+      "selector": "$.nodes[?(@.nodeType=='leaf' && @.key startsWith 'local-services.')].key",
+      "availability": "PROPOSAL_ONLY"
+    }
+  ],
+  "applicabilityPolicy": {
+    "bindingTarget": "SELECTABLE_LEAF_ONLY",
+    "profileComposition": "A leaf may use one profile unless an explicit composition override is declared; otherwise duplicate bindings are invalid.",
+    "unboundLeafMeaning": "NO_SPECIALIZED_PROFILE_PROPOSED; this is not permission to expose arbitrary facets.",
+    "baseFacetIds": [
+      "facet.deliverable",
+      "facet.delivery-mode",
+      "facet.engagement-model",
+      "facet.provider-evidence"
+    ],
+    "coverageSnapshot": {
+      "selectableLeaves": 136,
+      "specializedProfileLeaves": 44,
+      "unprofiledLeaves": 92
+    },
+    "releaseRule": "A release candidate must classify every leaf as BASE_ONLY or bind reviewed specialized profiles; group bindings and undeclared overlaps fail validation."
+  },
+  "facetDefinitions": [
+    {
+      "id": "facet.accessibility-scope",
+      "labels": {
+        "en": "Accessibility Scope",
+        "ar": "نطاق إمكانية الوصول"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "audit",
+          "labels": {
+            "en": "Audit",
+            "ar": "Audit"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "implementation",
+          "labels": {
+            "en": "Implementation",
+            "ar": "Implementation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "remediation",
+          "labels": {
+            "en": "Remediation",
+            "ar": "Remediation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "testing",
+          "labels": {
+            "en": "Testing",
+            "ar": "Testing"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "documentation",
+          "labels": {
+            "en": "Documentation",
+            "ar": "Documentation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.ai-disclosure",
+      "labels": {
+        "en": "AI Use Disclosure",
+        "ar": "الإفصاح عن استخدام الذكاء الاصطناعي"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "not-used",
+          "labels": {
+            "en": "NOT Used",
+            "ar": "NOT Used"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "assistive-use",
+          "labels": {
+            "en": "Assistive USE",
+            "ar": "Assistive USE"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "substantive-use",
+          "labels": {
+            "en": "Substantive USE",
+            "ar": "Substantive USE"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "client-policy-required",
+          "labels": {
+            "en": "Client Policy Required",
+            "ar": "Client Policy Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.ai-evaluation",
+      "labels": {
+        "en": "AI Evaluation",
+        "ar": "تقييم الذكاء الاصطناعي"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "accuracy",
+          "labels": {
+            "en": "Accuracy",
+            "ar": "Accuracy"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "hallucination",
+          "labels": {
+            "en": "Hallucination",
+            "ar": "Hallucination"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "safety",
+          "labels": {
+            "en": "Safety",
+            "ar": "Safety"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "bias",
+          "labels": {
+            "en": "Bias",
+            "ar": "Bias"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "latency",
+          "labels": {
+            "en": "Latency",
+            "ar": "Latency"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cost",
+          "labels": {
+            "en": "Cost",
+            "ar": "Cost"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "human-review",
+          "labels": {
+            "en": "Human Review",
+            "ar": "Human Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.ai-human-review",
+      "labels": {
+        "en": "Human Review Level",
+        "ar": "مستوى المراجعة البشرية"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "none-proposed",
+          "labels": {
+            "en": "None Proposed",
+            "ar": "None Proposed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sample-review",
+          "labels": {
+            "en": "Sample Review",
+            "ar": "Sample Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "full-review",
+          "labels": {
+            "en": "Full Review",
+            "ar": "Full Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "regulated-expert-review",
+          "labels": {
+            "en": "Regulated Expert Review",
+            "ar": "Regulated Expert Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.ai-model-provider",
+      "labels": {
+        "en": "Model or Provider",
+        "ar": "النموذج أو المزود"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:platforms-or-tools"
+    },
+    {
+      "id": "facet.ai-task",
+      "labels": {
+        "en": "AI Task",
+        "ar": "مهمة الذكاء الاصطناعي"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "classification",
+          "labels": {
+            "en": "Classification",
+            "ar": "Classification"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "extraction",
+          "labels": {
+            "en": "Extraction",
+            "ar": "Extraction"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "forecasting",
+          "labels": {
+            "en": "Forecasting",
+            "ar": "Forecasting"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "recommendation",
+          "labels": {
+            "en": "Recommendation",
+            "ar": "Recommendation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "generation",
+          "labels": {
+            "en": "Generation",
+            "ar": "Generation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "rag",
+          "labels": {
+            "en": "RAG",
+            "ar": "RAG"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "agent-automation",
+          "labels": {
+            "en": "Agent Automation",
+            "ar": "Agent Automation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "computer-vision",
+          "labels": {
+            "en": "Computer Vision",
+            "ar": "Computer Vision"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "speech",
+          "labels": {
+            "en": "Speech",
+            "ar": "Speech"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.analytics-scope",
+      "labels": {
+        "en": "Analytics Scope",
+        "ar": "نطاق التحليلات"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "instrumentation",
+          "labels": {
+            "en": "Instrumentation",
+            "ar": "Instrumentation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "dashboard",
+          "labels": {
+            "en": "Dashboard",
+            "ar": "Dashboard"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "attribution",
+          "labels": {
+            "en": "Attribution",
+            "ar": "Attribution"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "experimentation",
+          "labels": {
+            "en": "Experimentation",
+            "ar": "Experimentation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "reporting",
+          "labels": {
+            "en": "Reporting",
+            "ar": "Reporting"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "audit",
+          "labels": {
+            "en": "Audit",
+            "ar": "Audit"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.app-feature",
+      "labels": {
+        "en": "App Feature",
+        "ar": "ميزة التطبيق"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "authentication",
+          "labels": {
+            "en": "Authentication",
+            "ar": "Authentication"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "notifications",
+          "labels": {
+            "en": "Notifications",
+            "ar": "Notifications"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "payments",
+          "labels": {
+            "en": "Payments",
+            "ar": "Payments"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "maps",
+          "labels": {
+            "en": "Maps",
+            "ar": "Maps"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "chat",
+          "labels": {
+            "en": "Chat",
+            "ar": "Chat"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "offline-mode",
+          "labels": {
+            "en": "Offline Mode",
+            "ar": "Offline Mode"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "analytics",
+          "labels": {
+            "en": "Analytics",
+            "ar": "Analytics"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "subscriptions",
+          "labels": {
+            "en": "Subscriptions",
+            "ar": "Subscriptions"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "accessibility",
+          "labels": {
+            "en": "Accessibility",
+            "ar": "Accessibility"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "localization",
+          "labels": {
+            "en": "Localization",
+            "ar": "Localization"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.app-maturity",
+      "labels": {
+        "en": "App Maturity",
+        "ar": "مرحلة نضج التطبيق"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "prototype",
+          "labels": {
+            "en": "Prototype",
+            "ar": "Prototype"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "mvp",
+          "labels": {
+            "en": "MVP",
+            "ar": "MVP"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "existing-app",
+          "labels": {
+            "en": "Existing APP",
+            "ar": "Existing APP"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "production-scale",
+          "labels": {
+            "en": "Production Scale",
+            "ar": "Production Scale"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "migration",
+          "labels": {
+            "en": "Migration",
+            "ar": "Migration"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.app-platform",
+      "labels": {
+        "en": "App Platform",
+        "ar": "منصة التطبيق"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:platforms"
+    },
+    {
+      "id": "facet.app-store-scope",
+      "labels": {
+        "en": "App Store Submission Scope",
+        "ar": "نطاق النشر في المتجر"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "not-required",
+          "labels": {
+            "en": "NOT Required",
+            "ar": "NOT Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "advisory",
+          "labels": {
+            "en": "Advisory",
+            "ar": "Advisory"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "assets-metadata",
+          "labels": {
+            "en": "Assets Metadata",
+            "ar": "Assets Metadata"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "submission-support",
+          "labels": {
+            "en": "Submission Support",
+            "ar": "Submission Support"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "end-to-end-submission",
+          "labels": {
+            "en": "END TO END Submission",
+            "ar": "END TO END Submission"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.aspect-ratio",
+      "labels": {
+        "en": "Aspect Ratio",
+        "ar": "نسبة العرض إلى الارتفاع"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "horizontal-16-9",
+          "labels": {
+            "en": "Horizontal 16 9",
+            "ar": "Horizontal 16 9"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "vertical-9-16",
+          "labels": {
+            "en": "Vertical 9 16",
+            "ar": "Vertical 9 16"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "square-1-1",
+          "labels": {
+            "en": "Square 1 1",
+            "ar": "Square 1 1"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cinematic",
+          "labels": {
+            "en": "Cinematic",
+            "ar": "Cinematic"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "custom",
+          "labels": {
+            "en": "Custom",
+            "ar": "Custom"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.asset-needs",
+      "labels": {
+        "en": "Asset Needs",
+        "ar": "احتياجات الأصول"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "client-provided",
+          "labels": {
+            "en": "Client Provided",
+            "ar": "Client Provided"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "provider-created",
+          "labels": {
+            "en": "Provider Created",
+            "ar": "Provider Created"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "stock-licensed",
+          "labels": {
+            "en": "Stock Licensed",
+            "ar": "Stock Licensed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ugc",
+          "labels": {
+            "en": "UGC",
+            "ar": "UGC"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "mixed",
+          "labels": {
+            "en": "Mixed",
+            "ar": "Mixed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.brand-maturity",
+      "labels": {
+        "en": "Brand Maturity",
+        "ar": "نضج العلامة التجارية"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "new-brand",
+          "labels": {
+            "en": "NEW Brand",
+            "ar": "NEW Brand"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "existing-guidelines",
+          "labels": {
+            "en": "Existing Guidelines",
+            "ar": "Existing Guidelines"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "refresh",
+          "labels": {
+            "en": "Refresh",
+            "ar": "Refresh"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "rebrand",
+          "labels": {
+            "en": "Rebrand",
+            "ar": "Rebrand"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.caption-language",
+      "labels": {
+        "en": "Caption Language",
+        "ar": "لغة الترجمة النصية"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:naturalLanguages"
+    },
+    {
+      "id": "facet.certification-notarization",
+      "labels": {
+        "en": "Certification or Notarization",
+        "ar": "التصديق أو التوثيق"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "not-required",
+          "labels": {
+            "en": "NOT Required",
+            "ar": "NOT Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "certified-provider",
+          "labels": {
+            "en": "Certified Provider",
+            "ar": "Certified Provider"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "notarization-required",
+          "labels": {
+            "en": "Notarization Required",
+            "ar": "Notarization Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "legal-review-required",
+          "labels": {
+            "en": "Legal Review Required",
+            "ar": "Legal Review Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.channel",
+      "labels": {
+        "en": "Channel",
+        "ar": "القناة"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "search",
+          "labels": {
+            "en": "Search",
+            "ar": "Search"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "social",
+          "labels": {
+            "en": "Social",
+            "ar": "Social"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "email",
+          "labels": {
+            "en": "Email",
+            "ar": "Email"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "content",
+          "labels": {
+            "en": "Content",
+            "ar": "Content"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "marketplace",
+          "labels": {
+            "en": "Marketplace",
+            "ar": "Marketplace"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "display",
+          "labels": {
+            "en": "Display",
+            "ar": "Display"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "affiliate",
+          "labels": {
+            "en": "Affiliate",
+            "ar": "Affiliate"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "offline",
+          "labels": {
+            "en": "Offline",
+            "ar": "Offline"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.client-media-budget",
+      "labels": {
+        "en": "Client-reported Media Budget",
+        "ar": "ميزانية الوسائط المعلنة من العميل"
+      },
+      "valueType": "money-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "truthBoundary": "Client-reported external spend; not payable to JNBK."
+    },
+    {
+      "id": "facet.coaching-group-size",
+      "labels": {
+        "en": "Group Size",
+        "ar": "حجم المجموعة"
+      },
+      "valueType": "integer-range",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "minimum": 1,
+      "maximum": 100
+    },
+    {
+      "id": "facet.coaching-level-age",
+      "labels": {
+        "en": "Learner Level and Age",
+        "ar": "مستوى وعمر المتعلم"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "level",
+        "minimumAge",
+        "maximumAge",
+        "adultGuardianRequired"
+      ]
+    },
+    {
+      "id": "facet.color-audio-vfx",
+      "labels": {
+        "en": "Color, Audio and VFX Scope",
+        "ar": "نطاق الألوان والصوت والمؤثرات"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "basic-color",
+          "labels": {
+            "en": "Basic Color",
+            "ar": "Basic Color"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "color-grading",
+          "labels": {
+            "en": "Color Grading",
+            "ar": "Color Grading"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "audio-cleanup",
+          "labels": {
+            "en": "Audio Cleanup",
+            "ar": "Audio Cleanup"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sound-design",
+          "labels": {
+            "en": "Sound Design",
+            "ar": "Sound Design"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "motion-graphics",
+          "labels": {
+            "en": "Motion Graphics",
+            "ar": "Motion Graphics"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "visual-effects",
+          "labels": {
+            "en": "Visual Effects",
+            "ar": "Visual Effects"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.consulting-decision-scope",
+      "labels": {
+        "en": "Decision Scope",
+        "ar": "نطاق القرار"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "diagnostic",
+          "labels": {
+            "en": "Diagnostic",
+            "ar": "Diagnostic"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "recommendation",
+          "labels": {
+            "en": "Recommendation",
+            "ar": "Recommendation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "roadmap",
+          "labels": {
+            "en": "Roadmap",
+            "ar": "Roadmap"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "implementation-support",
+          "labels": {
+            "en": "Implementation Support",
+            "ar": "Implementation Support"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "review",
+          "labels": {
+            "en": "Review",
+            "ar": "Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "regulated-sign-off",
+          "labels": {
+            "en": "Regulated Sign OFF",
+            "ar": "Regulated Sign OFF"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.consulting-discipline",
+      "labels": {
+        "en": "Consulting Discipline",
+        "ar": "مجال الاستشارة"
+      },
+      "valueType": "single-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-taxonomy-vnext:leaf"
+    },
+    {
+      "id": "facet.consulting-seniority",
+      "labels": {
+        "en": "Consultant Seniority",
+        "ar": "خبرة المستشار"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "associate",
+          "labels": {
+            "en": "Associate",
+            "ar": "Associate"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "specialist",
+          "labels": {
+            "en": "Specialist",
+            "ar": "Specialist"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "senior",
+          "labels": {
+            "en": "Senior",
+            "ar": "Senior"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "lead",
+          "labels": {
+            "en": "Lead",
+            "ar": "Lead"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "executive",
+          "labels": {
+            "en": "Executive",
+            "ar": "Executive"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.content-domain",
+      "labels": {
+        "en": "Content Domain",
+        "ar": "مجال المحتوى"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:industries"
+    },
+    {
+      "id": "facet.content-tone",
+      "labels": {
+        "en": "Content Tone",
+        "ar": "نبرة المحتوى"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "formal",
+          "labels": {
+            "en": "Formal",
+            "ar": "Formal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "conversational",
+          "labels": {
+            "en": "Conversational",
+            "ar": "Conversational"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "technical",
+          "labels": {
+            "en": "Technical",
+            "ar": "Technical"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "persuasive",
+          "labels": {
+            "en": "Persuasive",
+            "ar": "Persuasive"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "academic",
+          "labels": {
+            "en": "Academic",
+            "ar": "Academic"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "brand-defined",
+          "labels": {
+            "en": "Brand Defined",
+            "ar": "Brand Defined"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.content-type",
+      "labels": {
+        "en": "Content Type",
+        "ar": "نوع المحتوى"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "article",
+          "labels": {
+            "en": "Article",
+            "ar": "Article"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "landing-page",
+          "labels": {
+            "en": "Landing Page",
+            "ar": "Landing Page"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "product-copy",
+          "labels": {
+            "en": "Product Copy",
+            "ar": "Product Copy"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "technical-document",
+          "labels": {
+            "en": "Technical Document",
+            "ar": "Technical Document"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "career-document",
+          "labels": {
+            "en": "Career Document",
+            "ar": "Career Document"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "research-summary",
+          "labels": {
+            "en": "Research Summary",
+            "ar": "Research Summary"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "script",
+          "labels": {
+            "en": "Script",
+            "ar": "Script"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "caption",
+          "labels": {
+            "en": "Caption",
+            "ar": "Caption"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.curriculum-exam",
+      "labels": {
+        "en": "Curriculum or Exam",
+        "ar": "المنهج أو الاختبار"
+      },
+      "valueType": "structured-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "authority",
+        "name",
+        "level",
+        "version"
+      ]
+    },
+    {
+      "id": "facet.data-confidentiality",
+      "labels": {
+        "en": "Data Confidentiality",
+        "ar": "سرية البيانات"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "public",
+          "labels": {
+            "en": "Public",
+            "ar": "Public"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "internal",
+          "labels": {
+            "en": "Internal",
+            "ar": "Internal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "confidential",
+          "labels": {
+            "en": "Confidential",
+            "ar": "Confidential"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "personal-data",
+          "labels": {
+            "en": "Personal Data",
+            "ar": "Personal Data"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sensitive-personal-data",
+          "labels": {
+            "en": "Sensitive Personal Data",
+            "ar": "Sensitive Personal Data"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.data-deployment",
+      "labels": {
+        "en": "Data or Model Deployment",
+        "ar": "نشر البيانات أو النموذج"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "analysis-only",
+          "labels": {
+            "en": "Analysis Only",
+            "ar": "Analysis Only"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "notebook",
+          "labels": {
+            "en": "Notebook",
+            "ar": "Notebook"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "api",
+          "labels": {
+            "en": "API",
+            "ar": "API"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "batch",
+          "labels": {
+            "en": "Batch",
+            "ar": "Batch"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "edge",
+          "labels": {
+            "en": "Edge",
+            "ar": "Edge"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cloud-managed",
+          "labels": {
+            "en": "Cloud Managed",
+            "ar": "Cloud Managed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "on-premises",
+          "labels": {
+            "en": "ON Premises",
+            "ar": "ON Premises"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.data-framework",
+      "labels": {
+        "en": "Data or AI Framework",
+        "ar": "إطار البيانات أو الذكاء الاصطناعي"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:frameworksSdks"
+    },
+    {
+      "id": "facet.data-scale",
+      "labels": {
+        "en": "Data Scale",
+        "ar": "حجم البيانات"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "small",
+          "labels": {
+            "en": "Small",
+            "ar": "Small"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "medium",
+          "labels": {
+            "en": "Medium",
+            "ar": "Medium"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "large",
+          "labels": {
+            "en": "Large",
+            "ar": "Large"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "streaming",
+          "labels": {
+            "en": "Streaming",
+            "ar": "Streaming"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "unknown-assessment-required",
+          "labels": {
+            "en": "Unknown Assessment Required",
+            "ar": "Unknown Assessment Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.data-sensitivity",
+      "labels": {
+        "en": "Data Type and Sensitivity",
+        "ar": "نوع البيانات وحساسيتها"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "public",
+          "labels": {
+            "en": "Public",
+            "ar": "Public"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "business-confidential",
+          "labels": {
+            "en": "Business Confidential",
+            "ar": "Business Confidential"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "personal",
+          "labels": {
+            "en": "Personal",
+            "ar": "Personal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sensitive-personal",
+          "labels": {
+            "en": "Sensitive Personal",
+            "ar": "Sensitive Personal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "health",
+          "labels": {
+            "en": "Health",
+            "ar": "Health"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "financial",
+          "labels": {
+            "en": "Financial",
+            "ar": "Financial"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "children",
+          "labels": {
+            "en": "Children",
+            "ar": "Children"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "synthetic",
+          "labels": {
+            "en": "Synthetic",
+            "ar": "Synthetic"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.data-source",
+      "labels": {
+        "en": "Data Source",
+        "ar": "مصدر البيانات"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "files",
+          "labels": {
+            "en": "Files",
+            "ar": "Files"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "spreadsheet",
+          "labels": {
+            "en": "Spreadsheet",
+            "ar": "Spreadsheet"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "database",
+          "labels": {
+            "en": "Database",
+            "ar": "Database"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "api",
+          "labels": {
+            "en": "API",
+            "ar": "API"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "warehouse",
+          "labels": {
+            "en": "Warehouse",
+            "ar": "Warehouse"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "analytics-platform",
+          "labels": {
+            "en": "Analytics Platform",
+            "ar": "Analytics Platform"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "manual-entry",
+          "labels": {
+            "en": "Manual Entry",
+            "ar": "Manual Entry"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.deliverable",
+      "labels": {
+        "en": "Deliverable",
+        "ar": "المخرج"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:deliverables"
+    },
+    {
+      "id": "facet.delivery-mode",
+      "labels": {
+        "en": "Delivery Mode",
+        "ar": "طريقة تقديم الخدمة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:deliveryModes"
+    },
+    {
+      "id": "facet.design-format",
+      "labels": {
+        "en": "Design Format",
+        "ar": "صيغة التصميم"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "pdf",
+          "labels": {
+            "en": "PDF",
+            "ar": "PDF"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "svg",
+          "labels": {
+            "en": "SVG",
+            "ar": "SVG"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "png",
+          "labels": {
+            "en": "PNG",
+            "ar": "PNG"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "jpg",
+          "labels": {
+            "en": "JPG",
+            "ar": "JPG"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "figma",
+          "labels": {
+            "en": "Figma",
+            "ar": "Figma"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ai",
+          "labels": {
+            "en": "AI",
+            "ar": "AI"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "psd",
+          "labels": {
+            "en": "PSD",
+            "ar": "PSD"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "indd",
+          "labels": {
+            "en": "Indd",
+            "ar": "Indd"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "print-ready",
+          "labels": {
+            "en": "Print Ready",
+            "ar": "Print Ready"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.design-medium",
+      "labels": {
+        "en": "Design Medium",
+        "ar": "وسيط التصميم"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "digital",
+          "labels": {
+            "en": "Digital",
+            "ar": "Digital"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "print",
+          "labels": {
+            "en": "Print",
+            "ar": "Print"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "packaging",
+          "labels": {
+            "en": "Packaging",
+            "ar": "Packaging"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "presentation",
+          "labels": {
+            "en": "Presentation",
+            "ar": "Presentation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "social",
+          "labels": {
+            "en": "Social",
+            "ar": "Social"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "product-interface",
+          "labels": {
+            "en": "Product Interface",
+            "ar": "Product Interface"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.design-style",
+      "labels": {
+        "en": "Design Style",
+        "ar": "أسلوب التصميم"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Curated vocabulary; no protected-attribute targeting."
+    },
+    {
+      "id": "facet.design-type",
+      "labels": {
+        "en": "Design Type",
+        "ar": "نوع التصميم"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "logo",
+          "labels": {
+            "en": "Logo",
+            "ar": "Logo"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "brand-system",
+          "labels": {
+            "en": "Brand System",
+            "ar": "Brand System"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ui-ux",
+          "labels": {
+            "en": "UI UX",
+            "ar": "UI UX"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "presentation",
+          "labels": {
+            "en": "Presentation",
+            "ar": "Presentation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "illustration",
+          "labels": {
+            "en": "Illustration",
+            "ar": "Illustration"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "packaging",
+          "labels": {
+            "en": "Packaging",
+            "ar": "Packaging"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "print",
+          "labels": {
+            "en": "Print",
+            "ar": "Print"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "three-d",
+          "labels": {
+            "en": "Three D",
+            "ar": "Three D"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.dietary-allergen",
+      "labels": {
+        "en": "Dietary and Allergen Information",
+        "ar": "المعلومات الغذائية ومسببات الحساسية"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "complianceControlled": true,
+      "governance": "Structured policy vocabulary and provider attestation required."
+    },
+    {
+      "id": "facet.dimensions",
+      "labels": {
+        "en": "Dimensions",
+        "ar": "الأبعاد"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "width",
+        "height",
+        "unit",
+        "orientation"
+      ]
+    },
+    {
+      "id": "facet.duration",
+      "labels": {
+        "en": "Duration",
+        "ar": "المدة"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "value",
+        "unit"
+      ]
+    },
+    {
+      "id": "facet.education-accessibility",
+      "labels": {
+        "en": "Learning Accessibility",
+        "ar": "إمكانية الوصول للتعلم"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "captions",
+          "labels": {
+            "en": "Captions",
+            "ar": "Captions"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "transcript",
+          "labels": {
+            "en": "Transcript",
+            "ar": "Transcript"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "screen-reader-material",
+          "labels": {
+            "en": "Screen Reader Material",
+            "ar": "Screen Reader Material"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "large-print",
+          "labels": {
+            "en": "Large Print",
+            "ar": "Large Print"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "flexible-pace",
+          "labels": {
+            "en": "Flexible Pace",
+            "ar": "Flexible Pace"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other-reviewed",
+          "labels": {
+            "en": "Other Reviewed",
+            "ar": "Other Reviewed"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.engagement-model",
+      "labels": {
+        "en": "Engagement Model",
+        "ar": "نموذج التعاقد"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:engagementModels"
+    },
+    {
+      "id": "facet.equipment-needs",
+      "labels": {
+        "en": "Equipment Needs",
+        "ar": "احتياجات المعدات"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Provider/client responsibility and safety ownership must be explicit."
+    },
+    {
+      "id": "facet.event-date-headcount",
+      "labels": {
+        "en": "Event Date and Headcount",
+        "ar": "تاريخ الفعالية وعدد الحضور"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "start",
+        "end",
+        "estimatedHeadcount"
+      ]
+    },
+    {
+      "id": "facet.feature-scope",
+      "labels": {
+        "en": "Feature Scope",
+        "ar": "نطاق الميزات"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Curated category-specific values only."
+    },
+    {
+      "id": "facet.footage-volume",
+      "labels": {
+        "en": "Raw Footage Volume",
+        "ar": "حجم اللقطات الخام"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "durationMinutes",
+        "fileCount",
+        "estimatedGigabytes"
+      ]
+    },
+    {
+      "id": "facet.framework-sdk",
+      "labels": {
+        "en": "Framework or SDK",
+        "ar": "إطار العمل أو حزمة التطوير"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:frameworksSdks"
+    },
+    {
+      "id": "facet.geography-language",
+      "labels": {
+        "en": "Geography and Campaign Language",
+        "ar": "الجغرافيا ولغة الحملة"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "countries",
+        "regions",
+        "naturalLanguageIds",
+        "localeIds"
+      ]
+    },
+    {
+      "id": "facet.industry",
+      "labels": {
+        "en": "Industry",
+        "ar": "الصناعة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:industries"
+    },
+    {
+      "id": "facet.insurance-evidence",
+      "labels": {
+        "en": "Insurance Evidence",
+        "ar": "دليل التأمين"
+      },
+      "valueType": "single-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:providerEvidenceTypes",
+      "complianceControlled": true
+    },
+    {
+      "id": "facet.integrations",
+      "labels": {
+        "en": "Integration",
+        "ar": "التكامل"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Curated platforms/APIs; secrets never entered in taxonomy data."
+    },
+    {
+      "id": "facet.local-accessibility",
+      "labels": {
+        "en": "Venue or On-site Accessibility",
+        "ar": "إمكانية الوصول للموقع"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "step-free",
+          "labels": {
+            "en": "Step Free",
+            "ar": "Step Free"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "accessible-restroom",
+          "labels": {
+            "en": "Accessible Restroom",
+            "ar": "Accessible Restroom"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "hearing-support",
+          "labels": {
+            "en": "Hearing Support",
+            "ar": "Hearing Support"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "accessible-parking",
+          "labels": {
+            "en": "Accessible Parking",
+            "ar": "Accessible Parking"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "client-confirmation-required",
+          "labels": {
+            "en": "Client Confirmation Required",
+            "ar": "Client Confirmation Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.local-activity",
+      "labels": {
+        "en": "Local Activity",
+        "ar": "النشاط المحلي"
+      },
+      "valueType": "single-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-taxonomy-vnext:local-services-leaves"
+    },
+    {
+      "id": "facet.local-cancellation-weather",
+      "labels": {
+        "en": "Cancellation and Weather Plan",
+        "ar": "خطة الإلغاء والطقس"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "policyReference",
+        "weatherDependency",
+        "rescheduleRule"
+      ]
+    },
+    {
+      "id": "facet.local-safety",
+      "labels": {
+        "en": "On-site Safety Controls",
+        "ar": "ضوابط السلامة في الموقع"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "risk-assessment",
+          "labels": {
+            "en": "Risk Assessment",
+            "ar": "Risk Assessment"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ppe",
+          "labels": {
+            "en": "PPE",
+            "ar": "PPE"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "first-aid",
+          "labels": {
+            "en": "First AID",
+            "ar": "First AID"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "emergency-plan",
+          "labels": {
+            "en": "Emergency Plan",
+            "ar": "Emergency Plan"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "guardian-required",
+          "labels": {
+            "en": "Guardian Required",
+            "ar": "Guardian Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "high-risk-trade-review",
+          "labels": {
+            "en": "High Risk Trade Review",
+            "ar": "High Risk Trade Review"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.location-radius",
+      "labels": {
+        "en": "Location and Service Radius",
+        "ar": "الموقع ونطاق الخدمة"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "city",
+        "region",
+        "radiusKm",
+        "preciseAddressCollectionStage"
+      ]
+    },
+    {
+      "id": "facet.marketing-objective",
+      "labels": {
+        "en": "Marketing Objective",
+        "ar": "هدف التسويق"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "awareness",
+          "labels": {
+            "en": "Awareness",
+            "ar": "Awareness"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "traffic",
+          "labels": {
+            "en": "Traffic",
+            "ar": "Traffic"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "leads",
+          "labels": {
+            "en": "Leads",
+            "ar": "Leads"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "sales",
+          "labels": {
+            "en": "Sales",
+            "ar": "Sales"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "retention",
+          "labels": {
+            "en": "Retention",
+            "ar": "Retention"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "app-installs",
+          "labels": {
+            "en": "APP Installs",
+            "ar": "APP Installs"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "store-growth",
+          "labels": {
+            "en": "Store Growth",
+            "ar": "Store Growth"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.marketing-stage",
+      "labels": {
+        "en": "Marketing Service Stage",
+        "ar": "مرحلة خدمة التسويق"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "strategy",
+          "labels": {
+            "en": "Strategy",
+            "ar": "Strategy"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "setup",
+          "labels": {
+            "en": "Setup",
+            "ar": "Setup"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "creative",
+          "labels": {
+            "en": "Creative",
+            "ar": "Creative"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "execution",
+          "labels": {
+            "en": "Execution",
+            "ar": "Execution"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "optimization",
+          "labels": {
+            "en": "Optimization",
+            "ar": "Optimization"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "reporting",
+          "labels": {
+            "en": "Reporting",
+            "ar": "Reporting"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.natural-language-source",
+      "labels": {
+        "en": "Source Natural Language",
+        "ar": "لغة المصدر"
+      },
+      "valueType": "single-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:naturalLanguages"
+    },
+    {
+      "id": "facet.natural-language-target",
+      "labels": {
+        "en": "Target Natural Language",
+        "ar": "اللغة المستهدفة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:naturalLanguages"
+    },
+    {
+      "id": "facet.output-rights",
+      "labels": {
+        "en": "Output and Usage Rights",
+        "ar": "حقوق استخدام المخرجات"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "client-owned-after-handoff",
+          "labels": {
+            "en": "Client Owned After Handoff",
+            "ar": "Client Owned After Handoff"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "limited-license",
+          "labels": {
+            "en": "Limited License",
+            "ar": "Limited License"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "provider-retains-license",
+          "labels": {
+            "en": "Provider Retains License",
+            "ar": "Provider Retains License"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "third-party-assets",
+          "labels": {
+            "en": "Third Party Assets",
+            "ar": "Third Party Assets"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "review-required",
+          "labels": {
+            "en": "Review Required",
+            "ar": "Review Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.permit-license",
+      "labels": {
+        "en": "Permit or License Evidence",
+        "ar": "دليل التصريح أو الترخيص"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:providerEvidenceTypes",
+      "complianceControlled": true
+    },
+    {
+      "id": "facet.platform",
+      "labels": {
+        "en": "Platform",
+        "ar": "المنصة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:platforms"
+    },
+    {
+      "id": "facet.portfolio-evidence",
+      "labels": {
+        "en": "Portfolio or Evidence",
+        "ar": "معرض الأعمال أو الدليل"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:providerEvidenceTypes"
+    },
+    {
+      "id": "facet.product-site-type",
+      "labels": {
+        "en": "Product or Site Type",
+        "ar": "نوع المنتج أو الموقع"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "marketing-site",
+          "labels": {
+            "en": "Marketing Site",
+            "ar": "Marketing Site"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "web-app",
+          "labels": {
+            "en": "WEB APP",
+            "ar": "WEB APP"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "ecommerce",
+          "labels": {
+            "en": "Ecommerce",
+            "ar": "Ecommerce"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cms",
+          "labels": {
+            "en": "CMS",
+            "ar": "CMS"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "portal",
+          "labels": {
+            "en": "Portal",
+            "ar": "Portal"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "api",
+          "labels": {
+            "en": "API",
+            "ar": "API"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "migration",
+          "labels": {
+            "en": "Migration",
+            "ar": "Migration"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "maintenance",
+          "labels": {
+            "en": "Maintenance",
+            "ar": "Maintenance"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.productivity-outcome",
+      "labels": {
+        "en": "Productivity Outcome",
+        "ar": "نتيجة الإنتاجية"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "analysis",
+          "labels": {
+            "en": "Analysis",
+            "ar": "Analysis"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "model",
+          "labels": {
+            "en": "Model",
+            "ar": "Model"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "dashboard",
+          "labels": {
+            "en": "Dashboard",
+            "ar": "Dashboard"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "automation",
+          "labels": {
+            "en": "Automation",
+            "ar": "Automation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "template",
+          "labels": {
+            "en": "Template",
+            "ar": "Template"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "cleanup",
+          "labels": {
+            "en": "Cleanup",
+            "ar": "Cleanup"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "migration",
+          "labels": {
+            "en": "Migration",
+            "ar": "Migration"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "training",
+          "labels": {
+            "en": "Training",
+            "ar": "Training"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.productivity-platform",
+      "labels": {
+        "en": "Productivity Platform",
+        "ar": "منصة الإنتاجية"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:toolsSoftware"
+    },
+    {
+      "id": "facet.productivity-technology",
+      "labels": {
+        "en": "Productivity Technology",
+        "ar": "تقنية الإنتاجية"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "formulas",
+          "labels": {
+            "en": "Formulas",
+            "ar": "Formulas"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "power-query",
+          "labels": {
+            "en": "Power Query",
+            "ar": "Power Query"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "dax",
+          "labels": {
+            "en": "DAX",
+            "ar": "DAX"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "vba",
+          "labels": {
+            "en": "VBA",
+            "ar": "VBA"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "office-scripts",
+          "labels": {
+            "en": "Office Scripts",
+            "ar": "Office Scripts"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "apps-script",
+          "labels": {
+            "en": "Apps Script",
+            "ar": "Apps Script"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "macros",
+          "labels": {
+            "en": "Macros",
+            "ar": "Macros"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "custom-visuals",
+          "labels": {
+            "en": "Custom Visuals",
+            "ar": "Custom Visuals"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.programming-language",
+      "labels": {
+        "en": "Programming Language",
+        "ar": "لغة البرمجة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:programmingLanguages"
+    },
+    {
+      "id": "facet.provider-evidence",
+      "labels": {
+        "en": "Provider Evidence",
+        "ar": "دليل مقدم الخدمة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:providerEvidenceTypes",
+      "complianceControlled": true
+    },
+    {
+      "id": "facet.regulated-ad-vertical",
+      "labels": {
+        "en": "Regulated Advertising Vertical",
+        "ar": "مجال الإعلان المنظم"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "none",
+          "labels": {
+            "en": "None",
+            "ar": "None"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "health",
+          "labels": {
+            "en": "Health",
+            "ar": "Health"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "finance",
+          "labels": {
+            "en": "Finance",
+            "ar": "Finance"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "real-estate",
+          "labels": {
+            "en": "Real Estate",
+            "ar": "Real Estate"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "food",
+          "labels": {
+            "en": "Food",
+            "ar": "Food"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "education",
+          "labels": {
+            "en": "Education",
+            "ar": "Education"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "other-review-required",
+          "labels": {
+            "en": "Other Review Required",
+            "ar": "Other Review Required"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ],
+      "complianceControlled": true
+    },
+    {
+      "id": "facet.resolution",
+      "labels": {
+        "en": "Resolution",
+        "ar": "الدقة"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "hd",
+          "labels": {
+            "en": "HD",
+            "ar": "HD"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "full-hd",
+          "labels": {
+            "en": "Full HD",
+            "ar": "Full HD"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "4k",
+          "labels": {
+            "en": "4K",
+            "ar": "4K"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "8k",
+          "labels": {
+            "en": "8K",
+            "ar": "8K"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "custom",
+          "labels": {
+            "en": "Custom",
+            "ar": "Custom"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.seo-scope",
+      "labels": {
+        "en": "SEO Scope",
+        "ar": "نطاق تحسين محركات البحث"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "keyword-research",
+          "labels": {
+            "en": "Keyword Research",
+            "ar": "Keyword Research"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "on-page",
+          "labels": {
+            "en": "ON Page",
+            "ar": "ON Page"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "technical",
+          "labels": {
+            "en": "Technical",
+            "ar": "Technical"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "content-brief",
+          "labels": {
+            "en": "Content Brief",
+            "ar": "Content Brief"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "local-seo",
+          "labels": {
+            "en": "Local SEO",
+            "ar": "Local SEO"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "reporting",
+          "labels": {
+            "en": "Reporting",
+            "ar": "Reporting"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.service-language-locale",
+      "labels": {
+        "en": "Service Language and Locale",
+        "ar": "لغة الخدمة والمنطقة"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "naturalLanguageIds",
+        "localeIds"
+      ]
+    },
+    {
+      "id": "facet.source-file-delivery",
+      "labels": {
+        "en": "Source-file Delivery",
+        "ar": "تسليم ملفات المصدر"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "not-included",
+          "labels": {
+            "en": "NOT Included",
+            "ar": "NOT Included"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "included",
+          "labels": {
+            "en": "Included",
+            "ar": "Included"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "optional-extra",
+          "labels": {
+            "en": "Optional Extra",
+            "ar": "Optional Extra"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "format-dependent",
+          "labels": {
+            "en": "Format Dependent",
+            "ar": "Format Dependent"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.stack-layer",
+      "labels": {
+        "en": "Stack Layer",
+        "ar": "طبقة التقنية"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "frontend",
+          "labels": {
+            "en": "Frontend",
+            "ar": "Frontend"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "backend",
+          "labels": {
+            "en": "Backend",
+            "ar": "Backend"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "full-stack",
+          "labels": {
+            "en": "Full Stack",
+            "ar": "Full Stack"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "database",
+          "labels": {
+            "en": "Database",
+            "ar": "Database"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "infrastructure",
+          "labels": {
+            "en": "Infrastructure",
+            "ar": "Infrastructure"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "qa-security",
+          "labels": {
+            "en": "QA Security",
+            "ar": "QA Security"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.subject",
+      "labels": {
+        "en": "Subject",
+        "ar": "المادة"
+      },
+      "valueType": "multi-tag",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "governance": "Curated curriculum-aware vocabulary; academic integrity applies."
+    },
+    {
+      "id": "facet.tool-software",
+      "labels": {
+        "en": "Tool or Software",
+        "ar": "الأداة أو البرنامج"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:toolsSoftware"
+    },
+    {
+      "id": "facet.translation-locale",
+      "labels": {
+        "en": "Translation Locale",
+        "ar": "منطقة الترجمة"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "sourceLocale",
+        "targetLocales"
+      ]
+    },
+    {
+      "id": "facet.venue",
+      "labels": {
+        "en": "Venue",
+        "ar": "الموقع"
+      },
+      "valueType": "structured",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "fields": [
+        "type",
+        "city",
+        "accessNotes",
+        "approvalReference"
+      ]
+    },
+    {
+      "id": "facet.video-format",
+      "labels": {
+        "en": "Video Format",
+        "ar": "صيغة الفيديو"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "short-form",
+          "labels": {
+            "en": "Short Form",
+            "ar": "Short Form"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "long-form",
+          "labels": {
+            "en": "Long Form",
+            "ar": "Long Form"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "explainer",
+          "labels": {
+            "en": "Explainer",
+            "ar": "Explainer"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "interview",
+          "labels": {
+            "en": "Interview",
+            "ar": "Interview"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "advertisement",
+          "labels": {
+            "en": "Advertisement",
+            "ar": "Advertisement"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "podcast-video",
+          "labels": {
+            "en": "Podcast Video",
+            "ar": "Podcast Video"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "animation",
+          "labels": {
+            "en": "Animation",
+            "ar": "Animation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.web-accessibility",
+      "labels": {
+        "en": "Web Accessibility",
+        "ar": "إمكانية وصول الويب"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "semantic-baseline",
+          "labels": {
+            "en": "Semantic Baseline",
+            "ar": "Semantic Baseline"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "wcag-a",
+          "labels": {
+            "en": "Wcag A",
+            "ar": "Wcag A"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "wcag-aa",
+          "labels": {
+            "en": "Wcag AA",
+            "ar": "Wcag AA"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "audit-remediation",
+          "labels": {
+            "en": "Audit Remediation",
+            "ar": "Audit Remediation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "assistive-tech-testing",
+          "labels": {
+            "en": "Assistive Tech Testing",
+            "ar": "Assistive Tech Testing"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.web-cloud",
+      "labels": {
+        "en": "Cloud or Hosting",
+        "ar": "السحابة أو الاستضافة"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:platforms"
+    },
+    {
+      "id": "facet.web-localization",
+      "labels": {
+        "en": "Web Localization",
+        "ar": "توطين الويب"
+      },
+      "valueType": "multi-reference",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "optionSource": "services-skills-vnext:naturalLanguages"
+    },
+    {
+      "id": "facet.web-performance",
+      "labels": {
+        "en": "Web Performance",
+        "ar": "أداء الويب"
+      },
+      "valueType": "multi-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "baseline",
+          "labels": {
+            "en": "Baseline",
+            "ar": "Baseline"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "core-web-vitals",
+          "labels": {
+            "en": "Core WEB Vitals",
+            "ar": "Core WEB Vitals"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "load-testing",
+          "labels": {
+            "en": "Load Testing",
+            "ar": "Load Testing"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "profiling",
+          "labels": {
+            "en": "Profiling",
+            "ar": "Profiling"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "optimization",
+          "labels": {
+            "en": "Optimization",
+            "ar": "Optimization"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    },
+    {
+      "id": "facet.word-count",
+      "labels": {
+        "en": "Word Count",
+        "ar": "عدد الكلمات"
+      },
+      "valueType": "integer-range",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    {
+      "id": "facet.writing-service",
+      "labels": {
+        "en": "Writing or Language Service",
+        "ar": "خدمة الكتابة أو اللغة"
+      },
+      "valueType": "single-enum",
+      "requiredByDefault": false,
+      "status": "proposal",
+      "nativeReviewRequired": true,
+      "options": [
+        {
+          "value": "writing",
+          "labels": {
+            "en": "Writing",
+            "ar": "Writing"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "copywriting",
+          "labels": {
+            "en": "Copywriting",
+            "ar": "Copywriting"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "editing",
+          "labels": {
+            "en": "Editing",
+            "ar": "Editing"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "proofreading",
+          "labels": {
+            "en": "Proofreading",
+            "ar": "Proofreading"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "translation",
+          "labels": {
+            "en": "Translation",
+            "ar": "Translation"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "localization",
+          "labels": {
+            "en": "Localization",
+            "ar": "Localization"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "transcription",
+          "labels": {
+            "en": "Transcription",
+            "ar": "Transcription"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        },
+        {
+          "value": "career-document",
+          "labels": {
+            "en": "Career Document",
+            "ar": "Career Document"
+          },
+          "status": "proposal",
+          "nativeReviewRequired": true
+        }
+      ]
+    }
+  ],
+  "applicabilityProfiles": [
+    {
+      "id": "profile.ai-data",
+      "categoryKeys": [
+        "data.data-analysis",
+        "data.data-engineering",
+        "data.data-science",
+        "data.generative-ai-applications",
+        "data.machine-learning-ai"
+      ],
+      "facetIds": [
+        "facet.ai-evaluation",
+        "facet.ai-human-review",
+        "facet.ai-model-provider",
+        "facet.ai-task",
+        "facet.data-deployment",
+        "facet.data-framework",
+        "facet.data-sensitivity",
+        "facet.data-source",
+        "facet.deliverable",
+        "facet.delivery-mode",
+        "facet.provider-evidence"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.consulting",
+      "categoryKeys": [
+        "business.business-consulting",
+        "business.business-plans",
+        "business.legal-consulting",
+        "business.market-research",
+        "business.operations-consulting",
+        "business.procurement-consulting",
+        "business.startup-consulting",
+        "business.supply-chain-consulting"
+      ],
+      "facetIds": [
+        "facet.consulting-decision-scope",
+        "facet.consulting-discipline",
+        "facet.consulting-seniority",
+        "facet.deliverable",
+        "facet.engagement-model",
+        "facet.industry",
+        "facet.provider-evidence",
+        "facet.regulated-ad-vertical"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.education-coaching",
+      "categoryKeys": [
+        "tutoring-education.career-coaching",
+        "tutoring-education.coding-instruction",
+        "tutoring-education.professional-training",
+        "tutoring-education.subject-tutoring"
+      ],
+      "facetIds": [
+        "facet.coaching-group-size",
+        "facet.coaching-level-age",
+        "facet.curriculum-exam",
+        "facet.delivery-mode",
+        "facet.education-accessibility",
+        "facet.engagement-model",
+        "facet.provider-evidence",
+        "facet.service-language-locale",
+        "facet.subject"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.event-food-local",
+      "categoryKeys": [
+        "local-services.beauty-personal-care",
+        "local-services.catering-food-preparation",
+        "local-services.cleaning-services",
+        "local-services.event-planning",
+        "local-services.home-maintenance-services",
+        "local-services.personal-training"
+      ],
+      "facetIds": [
+        "facet.dietary-allergen",
+        "facet.equipment-needs",
+        "facet.event-date-headcount",
+        "facet.insurance-evidence",
+        "facet.local-accessibility",
+        "facet.local-activity",
+        "facet.local-cancellation-weather",
+        "facet.local-safety",
+        "facet.location-radius",
+        "facet.permit-license",
+        "facet.provider-evidence",
+        "facet.venue"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.excel-productivity",
+      "categoryKeys": [
+        "admin-customer-support.excel-productivity",
+        "admin-customer-support.word-powerpoint"
+      ],
+      "facetIds": [
+        "facet.data-confidentiality",
+        "facet.data-scale",
+        "facet.data-source",
+        "facet.deliverable",
+        "facet.productivity-outcome",
+        "facet.productivity-platform",
+        "facet.productivity-technology",
+        "facet.provider-evidence"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.graphic-design",
+      "categoryKeys": [
+        "graphics-design.logo-design",
+        "graphics-design.presentation-design",
+        "graphics-design.three-d-design",
+        "graphics-design.ui-ux-design"
+      ],
+      "facetIds": [
+        "facet.accessibility-scope",
+        "facet.brand-maturity",
+        "facet.deliverable",
+        "facet.design-format",
+        "facet.design-medium",
+        "facet.design-style",
+        "facet.design-type",
+        "facet.dimensions",
+        "facet.output-rights",
+        "facet.source-file-delivery"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.marketing",
+      "categoryKeys": [
+        "digital-marketing.content-marketing",
+        "digital-marketing.conversion-optimization",
+        "digital-marketing.paid-ads",
+        "digital-marketing.social-media-marketing"
+      ],
+      "facetIds": [
+        "facet.analytics-scope",
+        "facet.asset-needs",
+        "facet.channel",
+        "facet.client-media-budget",
+        "facet.geography-language",
+        "facet.marketing-objective",
+        "facet.marketing-stage",
+        "facet.platform",
+        "facet.regulated-ad-vertical"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.mobile-app-development",
+      "categoryKeys": [
+        "programming-tech.mobile-app-development"
+      ],
+      "facetIds": [
+        "facet.app-feature",
+        "facet.app-maturity",
+        "facet.app-platform",
+        "facet.app-store-scope",
+        "facet.deliverable",
+        "facet.delivery-mode",
+        "facet.framework-sdk",
+        "facet.programming-language",
+        "facet.tool-software"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.video-editing",
+      "categoryKeys": [
+        "video-animation.color-grading",
+        "video-animation.video-editing",
+        "video-animation.visual-effects"
+      ],
+      "facetIds": [
+        "facet.aspect-ratio",
+        "facet.caption-language",
+        "facet.color-audio-vfx",
+        "facet.duration",
+        "facet.footage-volume",
+        "facet.resolution",
+        "facet.source-file-delivery",
+        "facet.video-format"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.web-development",
+      "categoryKeys": [
+        "programming-tech.backend-api-development",
+        "programming-tech.frontend-development",
+        "programming-tech.full-stack-development"
+      ],
+      "facetIds": [
+        "facet.accessibility-scope",
+        "facet.deliverable",
+        "facet.framework-sdk",
+        "facet.integrations",
+        "facet.product-site-type",
+        "facet.programming-language",
+        "facet.stack-layer",
+        "facet.web-accessibility",
+        "facet.web-cloud",
+        "facet.web-localization",
+        "facet.web-performance"
+      ],
+      "status": "proposal"
+    },
+    {
+      "id": "profile.writing-translation",
+      "categoryKeys": [
+        "writing-translation.copywriting",
+        "writing-translation.localization",
+        "writing-translation.technical-writing",
+        "writing-translation.translation"
+      ],
+      "facetIds": [
+        "facet.ai-disclosure",
+        "facet.certification-notarization",
+        "facet.content-domain",
+        "facet.content-tone",
+        "facet.content-type",
+        "facet.natural-language-source",
+        "facet.natural-language-target",
+        "facet.seo-scope",
+        "facet.translation-locale",
+        "facet.word-count",
+        "facet.writing-service"
+      ],
+      "status": "proposal"
+    }
+  ],
+  "invariants": [
+    "Facet values never become category identity.",
+    "Option sources reference inert proposal registries until an approved immutable release is created.",
+    "Price, hours, completion, credentials and media budget remain attributed references unless a future product contract establishes authoritative truth.",
+    "Compliance-controlled facets cannot override category launch gates.",
+    "Unknown facet IDs or values fail candidate validation and never broaden eligibility."
+  ],
+  "releaseBoundary": {
+    "requiresSchemaReview": true,
+    "requiresNativeArabicReview": true,
+    "requiresCategoryApplicabilityReview": true,
+    "requiresMobileFormFeasibility": true,
+    "proposalImportForbidden": true
+  }
+}

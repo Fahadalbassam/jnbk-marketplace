@@ -1,0 +1,728 @@
+{
+  "baseline": "63cf63dc479635198d9b1d4171d6a369b6bf8482",
+  "publication": {
+    "schemaVersion": 2,
+    "canonicalizationVersion": "jnbk-json-c14n-v1",
+    "hashAlgorithm": "sha256",
+    "resolvedSchemaSnapshotHash": "sha256:722b5debb27caab96fd17557e3d219dd77524b52d365c0aba54638150e47c31f",
+    "publicationSnapshotHash": "sha256:a43f834a5f311021fd096c66ee4fb0ec16ff7cbec003b39f3c17e53ec1b6b666",
+    "snapshot": {
+      "serviceId": "11111111-1111-4111-8111-111111111111",
+      "publicationId": "22222222-2222-4222-8222-222222222222",
+      "ownerUserId": "44444444-4444-4444-8444-444444444444",
+      "providerProfileId": "33333333-3333-4333-8333-333333333333",
+      "revision": 1,
+      "sourceDraftVersion": 1,
+      "releaseAuthority": {
+        "bundle": {
+          "id": "service-release-bundle-test-v1",
+          "version": "1.0.0",
+          "status": "published",
+          "artifactSha256": "1111111111111111111111111111111111111111111111111111111111111111"
+        },
+        "taxonomy": {
+          "id": "service-taxonomy-test-v1",
+          "version": "1.0.0",
+          "status": "published",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "gigSchema": {
+          "id": "service-gig-schema-test-v1",
+          "version": "1.0.0",
+          "status": "published",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "briefSchema": {
+          "id": "service-brief-schema-test-v1",
+          "version": "1.0.0",
+          "status": "published",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "availability": {
+          "id": "service-availability-test-v1",
+          "version": "1.0.0",
+          "status": "published",
+          "artifactSha256": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      },
+      "resolvedSchemaSnapshot": {
+        "category": {
+          "key": "programming-tech.website-development",
+          "domain": "services",
+          "nodeType": "leaf",
+          "selectable": true,
+          "active": true
+        },
+        "allowedSkills": ["api-integration", "web-development"],
+        "selectedSkills": ["api-integration", "web-development"],
+        "metadataDefinitions": [
+          {
+            "key": "summary",
+            "type": "text",
+            "required": true,
+            "clientWritable": true,
+            "options": [],
+            "constraints": {
+              "maxLength": 100,
+              "minLength": 3
+            }
+          },
+          {
+            "key": "experience-years",
+            "type": "number",
+            "required": true,
+            "clientWritable": true,
+            "options": [],
+            "constraints": {
+              "min": 1,
+              "max": 50,
+              "integerOnly": true
+            }
+          },
+          {
+            "key": "industry",
+            "type": "single-select",
+            "required": true,
+            "clientWritable": true,
+            "options": ["technology", "finance", "other"],
+            "constraints": {
+              "otherTextMaxLen": 40,
+              "allowOtherText": true
+            }
+          },
+          {
+            "key": "tools",
+            "type": "multi-select",
+            "required": false,
+            "clientWritable": true,
+            "options": ["react", "nextjs", "nodejs"],
+            "constraints": {
+              "maxSelections": 3
+            }
+          },
+          {
+            "key": "internal-risk",
+            "type": "boolean",
+            "required": false,
+            "clientWritable": false,
+            "options": [],
+            "constraints": {}
+          }
+        ],
+        "serviceType": {
+          "required": true,
+          "groupKey": "dev-scope",
+          "allowedValues": ["bug-fix", "full-build"]
+        },
+        "packageFeatures": [
+          {
+            "key": "source-files",
+            "type": "boolean",
+            "required": true,
+            "options": []
+          },
+          {
+            "key": "pages",
+            "type": "number",
+            "required": true,
+            "options": [],
+            "min": 1,
+            "max": 100,
+            "integerOnly": true
+          }
+        ],
+        "allowedExtras": [
+          {
+            "key": "p5e-content-setup",
+            "allowZeroEffect": false
+          },
+          {
+            "key": "p5e-source-guide",
+            "allowZeroEffect": false
+          }
+        ],
+        "buyerRequirements": [
+          {
+            "key": "project-goals",
+            "required": true
+          },
+          {
+            "key": "brand-assets",
+            "required": false
+          }
+        ],
+        "pricingPolicyVersion": "service-pricing-2026-08-20-v1",
+        "presentation": {
+          "categoryBreadcrumb": [
+            {
+              "key": "programming-tech",
+              "labels": {
+                "en": "Label for programming-tech",
+                "ar": "Label programming-tech"
+              }
+            },
+            {
+              "key": "programming-tech.website-development",
+              "labels": {
+                "en": "Label for programming-tech.website-development",
+                "ar": "Label programming-tech.website-development"
+              }
+            }
+          ],
+          "skills": [
+            {
+              "key": "api-integration",
+              "labels": {
+                "en": "Label for api-integration",
+                "ar": "Label api-integration"
+              }
+            },
+            {
+              "key": "web-development",
+              "labels": {
+                "en": "Label for web-development",
+                "ar": "Label web-development"
+              }
+            }
+          ],
+          "metadataFields": [
+            {
+              "key": "summary",
+              "labels": {
+                "en": "Label for summary",
+                "ar": "Label summary"
+              }
+            },
+            {
+              "key": "experience-years",
+              "labels": {
+                "en": "Label for experience-years",
+                "ar": "Label experience-years"
+              }
+            },
+            {
+              "key": "industry",
+              "labels": {
+                "en": "Label for industry",
+                "ar": "Label industry"
+              }
+            },
+            {
+              "key": "tools",
+              "labels": {
+                "en": "Label for tools",
+                "ar": "Label tools"
+              }
+            },
+            {
+              "key": "internal-risk",
+              "labels": {
+                "en": "Label for internal-risk",
+                "ar": "Label internal-risk"
+              }
+            }
+          ],
+          "metadataOptions": [
+            {
+              "fieldKey": "industry",
+              "options": [
+                {
+                  "key": "technology",
+                  "labels": {
+                    "en": "Label for technology",
+                    "ar": "Label technology"
+                  }
+                },
+                {
+                  "key": "finance",
+                  "labels": {
+                    "en": "Label for finance",
+                    "ar": "Label finance"
+                  }
+                },
+                {
+                  "key": "other",
+                  "labels": {
+                    "en": "Label for other",
+                    "ar": "Label other"
+                  }
+                }
+              ]
+            },
+            {
+              "fieldKey": "tools",
+              "options": [
+                {
+                  "key": "react",
+                  "labels": {
+                    "en": "Label for react",
+                    "ar": "Label react"
+                  }
+                },
+                {
+                  "key": "nextjs",
+                  "labels": {
+                    "en": "Label for nextjs",
+                    "ar": "Label nextjs"
+                  }
+                },
+                {
+                  "key": "nodejs",
+                  "labels": {
+                    "en": "Label for nodejs",
+                    "ar": "Label nodejs"
+                  }
+                }
+              ]
+            }
+          ],
+          "serviceTypeGroup": {
+            "key": "dev-scope",
+            "labels": {
+              "en": "Label for dev-scope",
+              "ar": "Label dev-scope"
+            }
+          },
+          "serviceTypeValues": [
+            {
+              "key": "bug-fix",
+              "labels": {
+                "en": "Label for bug-fix",
+                "ar": "Label bug-fix"
+              }
+            },
+            {
+              "key": "full-build",
+              "labels": {
+                "en": "Label for full-build",
+                "ar": "Label full-build"
+              }
+            }
+          ],
+          "packageFeatures": [
+            {
+              "key": "source-files",
+              "labels": {
+                "en": "Source files",
+                "ar": "ملفات المصدر"
+              }
+            },
+            {
+              "key": "pages",
+              "labels": {
+                "en": "Pages",
+                "ar": "الصفحات"
+              }
+            }
+          ],
+          "extras": [
+            {
+              "key": "p5e-content-setup",
+              "labels": {
+                "en": "Content setup",
+                "ar": "إعداد المحتوى"
+              }
+            },
+            {
+              "key": "p5e-source-guide",
+              "labels": {
+                "en": "Source guide",
+                "ar": "دليل المصدر"
+              }
+            }
+          ],
+          "buyerRequirements": [
+            {
+              "key": "project-goals",
+              "labels": {
+                "en": "Project goals",
+                "ar": "أهداف المشروع"
+              }
+            },
+            {
+              "key": "brand-assets",
+              "labels": {
+                "en": "Brand assets",
+                "ar": "مواد الهوية"
+              }
+            }
+          ]
+        }
+      },
+      "content": {
+        "contentLocale": "en",
+        "title": "Professional website development",
+        "description": "I will design and build a production-ready website with a clear information architecture, responsive layouts, accessible interactions, and maintainable source code for your team.",
+        "categoryKey": "programming-tech.website-development",
+        "selectedSkillIds": ["api-integration", "web-development"],
+        "serviceType": {
+          "groupKey": "dev-scope",
+          "valueKey": "full-build"
+        },
+        "metadataValues": {
+          "experience-years": {
+            "kind": "integer",
+            "value": "8"
+          },
+          "industry": {
+            "kind": "single",
+            "optionKey": "technology"
+          },
+          "summary": {
+            "kind": "text",
+            "value": "Modern accessible web delivery"
+          },
+          "tools": {
+            "kind": "multi",
+            "optionKeys": ["nextjs", "react"]
+          }
+        },
+        "packageMode": "fixed",
+        "packages": [
+          {
+            "packageId": "p5e-package-1",
+            "tierKey": "fixed",
+            "title": "Starter website",
+            "description": "One responsive page with source files.",
+            "price": {
+              "amount": "1000.5",
+              "currency": "SAR"
+            },
+            "deliveryDays": 5,
+            "revisions": {
+              "kind": "not_included"
+            },
+            "featureValues": {
+              "pages": {
+                "kind": "integer",
+                "value": "1"
+              },
+              "source-files": {
+                "kind": "boolean",
+                "value": true
+              }
+            }
+          }
+        ],
+        "extras": [
+          {
+            "extraKey": "p5e-content-setup",
+            "priceEffect": {
+              "amount": "100.25",
+              "currency": "SAR"
+            },
+            "additionalDeliveryDays": 2,
+            "displayOrder": 0
+          },
+          {
+            "extraKey": "p5e-source-guide",
+            "priceEffect": {
+              "amount": "200.5",
+              "currency": "SAR"
+            },
+            "additionalDeliveryDays": 3,
+            "displayOrder": 1
+          }
+        ],
+        "buyerRequirementTemplate": {
+          "definitionKeys": ["brand-assets", "project-goals"],
+          "selectedKeys": ["brand-assets", "project-goals"]
+        },
+        "mediaUploadIds": []
+      },
+      "normalizedMoney": [
+        {
+          "currencyCode": "SAR",
+          "amountMinor": "100050",
+          "minorUnitExponent": 2,
+          "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+        },
+        {
+          "currencyCode": "SAR",
+          "amountMinor": "10025",
+          "minorUnitExponent": 2,
+          "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+        },
+        {
+          "currencyCode": "SAR",
+          "amountMinor": "20050",
+          "minorUnitExponent": 2,
+          "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+        }
+      ],
+      "startingPrice": {
+        "currencyCode": "SAR",
+        "amountMinor": "100050",
+        "minorUnitExponent": 2,
+        "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+      },
+      "policyAuthority": {
+        "pricingPolicyVersion": "service-pricing-2026-08-20-v1",
+        "contactPolicyVersion": "contact-test-v1",
+        "publicationPolicyVersion": "service-publication-automatic-v1",
+        "retentionPolicyVersion": "service-publication-retention-test-v1"
+      },
+      "providerPublicSnapshot": {
+        "providerProfileId": "33333333-3333-4333-8333-333333333333",
+        "publicHandle": "studio-one",
+        "displayLabel": "Studio One",
+        "approvedAvatarDerivativeId": null,
+        "approvedAvatarSha256": null
+      },
+      "providerCapabilitySnapshot": {
+        "providerProfileId": "33333333-3333-4333-8333-333333333333",
+        "providerProfileVersion": 3,
+        "capabilityCodes": ["services.provider", "service.publish"],
+        "capabilityDecision": "allowed",
+        "capabilityPolicyVersion": "provider-capability-v2",
+        "decidedAt": "2026-08-03T08:00:00.000Z"
+      },
+      "phoneAuthority": {
+        "evidenceId": "51000000-0000-4000-8000-000000000001",
+        "evidenceVersion": 1,
+        "verifiedAt": "2026-08-03T07:57:00.000Z",
+        "decidedAt": "2026-08-03T07:59:00.000Z"
+      },
+      "agreementAuthority": {
+        "acceptanceId": "52000000-0000-4000-8000-000000000001",
+        "acceptanceSchemaVersion": 1,
+        "agreementKey": "PROVIDER_AGREEMENT",
+        "agreementVersion": "provider-agreement-test-v1",
+        "agreementContentHash": "3333333333333333333333333333333333333333333333333333333333333333",
+        "acceptedAt": "2026-08-03T07:58:00.000Z",
+        "decidedAt": "2026-08-03T07:59:00.000Z"
+      },
+      "beneficiaryPublicationAuthority": {
+        "beneficiaryId": "00000000-0000-4000-8000-000000000101",
+        "beneficiaryVersion": 1,
+        "evaluatorVersion": "settlement-beneficiary-publication-readiness-v1",
+        "decidedAt": "2026-08-03T07:59:00.000Z"
+      },
+      "providerTierAuthority": {
+        "tier": "standard",
+        "policyVersion": "provider-limits-v1",
+        "decidedAt": "2026-08-03T07:59:00.000Z"
+      },
+      "validationAuthority": {
+        "evaluatorVersion": "service-publication-validation-test-v1",
+        "authorityDigest": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+        "validatedAt": "2026-08-03T07:59:00.000Z"
+      },
+      "orderedMedia": [],
+      "createdAt": "2026-08-03T08:00:00.000Z"
+    }
+  },
+  "checkout": {
+    "schemaVersion": 2,
+    "canonicalizationVersion": "jnbk-json-c14n-v1",
+    "sourceKind": "publication",
+    "binding": {
+      "clientUserId": "55555555-5555-4555-8555-555555555555",
+      "providerUserId": "44444444-4444-4444-8444-444444444444",
+      "providerProfileId": "33333333-3333-4333-8333-333333333333",
+      "serviceId": "11111111-1111-4111-8111-111111111111",
+      "publicationId": "22222222-2222-4222-8222-222222222222",
+      "publicationRevision": 1,
+      "publicationHash": "sha256:a43f834a5f311021fd096c66ee4fb0ec16ff7cbec003b39f3c17e53ec1b6b666",
+      "sourceToken": "sha256:f0be0df8e520f817e019e82dcbb7e7c7bb254ff364f943dfadf60dfdac3b824b",
+      "sourceTitle": "Professional website development",
+      "providerDisplayName": "Studio One"
+    },
+    "terms": {
+      "kind": "fixed",
+      "package": {
+        "packageId": "p5e-package-1",
+        "tierKey": "fixed",
+        "title": "Starter website",
+        "description": "One responsive page with source files.",
+        "price": {
+          "currencyCode": "SAR",
+          "amountMinor": "100050",
+          "minorUnitExponent": 2,
+          "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+        },
+        "deliveryDays": 5,
+        "revisions": {
+          "kind": "not_included"
+        },
+        "features": [
+          {
+            "key": "pages",
+            "labels": {
+              "en": "Pages",
+              "ar": "الصفحات"
+            },
+            "value": {
+              "kind": "integer",
+              "value": "1"
+            }
+          },
+          {
+            "key": "source-files",
+            "labels": {
+              "en": "Source files",
+              "ar": "ملفات المصدر"
+            },
+            "value": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      },
+      "extras": [
+        {
+          "extraKey": "p5e-content-setup",
+          "labels": {
+            "en": "Content setup",
+            "ar": "إعداد المحتوى"
+          },
+          "priceEffect": {
+            "currencyCode": "SAR",
+            "amountMinor": "10025",
+            "minorUnitExponent": 2,
+            "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+          },
+          "additionalDeliveryDays": 2,
+          "displayOrder": 0
+        },
+        {
+          "extraKey": "p5e-source-guide",
+          "labels": {
+            "en": "Source guide",
+            "ar": "دليل المصدر"
+          },
+          "priceEffect": {
+            "currencyCode": "SAR",
+            "amountMinor": "20050",
+            "minorUnitExponent": 2,
+            "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+          },
+          "additionalDeliveryDays": 3,
+          "displayOrder": 1
+        }
+      ],
+      "subtotal": {
+        "currencyCode": "SAR",
+        "amountMinor": "130125",
+        "minorUnitExponent": 2,
+        "pricingPolicyVersion": "service-pricing-2026-08-20-v1"
+      },
+      "fulfillmentMode": "DIGITAL",
+      "delivery": {
+        "rule": "base_plus_selected_extra_days",
+        "estimatedWorkDays": 10,
+        "estimateMeaning": "ESTIMATED_WORK_DURATION_NOT_START_DATE"
+      },
+      "requirements": [
+        {
+          "key": "project-goals",
+          "required": true,
+          "labels": {
+            "en": "Project goals",
+            "ar": "أهداف المشروع"
+          }
+        },
+        {
+          "key": "brand-assets",
+          "required": false,
+          "labels": {
+            "en": "Brand assets",
+            "ar": "مواد الهوية"
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "sourceSchemaVersion": 2,
+      "resolvedSchemaHash": "sha256:722b5debb27caab96fd17557e3d219dd77524b52d365c0aba54638150e47c31f",
+      "releaseSet": {
+        "bundle": {
+          "id": "service-release-bundle-test-v1",
+          "version": "1.0.0",
+          "artifactSha256": "1111111111111111111111111111111111111111111111111111111111111111"
+        },
+        "taxonomy": {
+          "id": "service-taxonomy-test-v1",
+          "version": "1.0.0",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "gigSchema": {
+          "id": "service-gig-schema-test-v1",
+          "version": "1.0.0",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "briefSchema": {
+          "id": "service-brief-schema-test-v1",
+          "version": "1.0.0",
+          "artifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "availability": {
+          "id": "service-availability-test-v1",
+          "version": "1.0.0",
+          "artifactSha256": "2222222222222222222222222222222222222222222222222222222222222222"
+        }
+      },
+      "sourcePolicyVersions": {
+        "pricingPolicyVersion": "service-pricing-2026-08-20-v1",
+        "contactPolicyVersion": "contact-test-v1",
+        "publicationPolicyVersion": "service-publication-automatic-v1",
+        "retentionPolicyVersion": "service-publication-retention-test-v1"
+      },
+      "gigSchemaId": "service-gig-schema-test-v1",
+      "gigSchemaVersion": "1.0.0",
+      "gigSchemaArtifactSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bundleId": "service-release-bundle-test-v1",
+      "bundleVersion": "1.0.0",
+      "bundleArtifactSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "sourcePricingPolicyVersion": "service-pricing-2026-08-20-v1",
+      "checkoutPolicyVersion": "synthetic-test-publication-checkout-v1",
+      "retentionPolicyVersion": "synthetic-test-checkout-retention-v1"
+    },
+    "frozenAt": "2026-09-13T00:00:00.000Z"
+  },
+  "checkoutHash": "sha256:31062f47643e9205ec071116ceb25f20f8c18593547918fd45ba02d869bdfac8",
+  "offer": {
+    "schemaVersion": 1,
+    "canonicalizationVersion": "jnbk-json-c14n-v1",
+    "offerId": "66666666-6666-4666-8666-666666666666",
+    "seriesId": "77777777-7777-4777-8777-777777777777",
+    "revision": 1,
+    "binding": {
+      "clientUserId": "55555555-5555-4555-8555-555555555555",
+      "providerUserId": "44444444-4444-4444-8444-444444444444",
+      "providerProfileId": "33333333-3333-4333-8333-333333333333",
+      "serviceId": "11111111-1111-4111-8111-111111111111",
+      "publicationId": "22222222-2222-4222-8222-222222222222",
+      "publicationRevision": 1,
+      "publicationHash": "sha256:a43f834a5f311021fd096c66ee4fb0ec16ff7cbec003b39f3c17e53ec1b6b666",
+      "sourceTitle": "Professional website development",
+      "providerDisplayName": "Studio One",
+      "conversationId": "88888888-8888-4888-8888-888888888888"
+    },
+    "terms": {
+      "title": "Website design and implementation",
+      "scope": "Design and build the agreed website pages.",
+      "deliverables": ["Responsive website", "Source files"],
+      "exclusions": ["Hosting costs"],
+      "includedRevisions": 2,
+      "estimatedWorkDays": 7,
+      "estimateMeaning": "ESTIMATED_WORK_DURATION_NOT_START_DATE",
+      "fulfillmentMode": "DIGITAL",
+      "extras": [],
+      "requirements": ["Please provide the approved brand guidelines."],
+      "expiresAt": "2026-09-20T00:00:00.000Z",
+      "subtotal": {
+        "currencyCode": "SAR",
+        "amountMinor": "125050",
+        "minorUnitExponent": 2,
+        "pricingPolicyVersion": "synthetic-test-managed-pricing-v1"
+      }
+    },
+    "policyVersion": "synthetic-test-managed-offer-v1",
+    "retentionPolicyVersion": "synthetic-test-managed-retention-v1",
+    "sourceSchemaVersion": 2,
+    "frozenAt": "2026-09-13T00:00:00.000Z"
+  },
+  "offerHash": "sha256:569da72ff0ffd446ad887dd355b912215b74c00c9cc12bfb8d0431de79c5f0fd"
+}

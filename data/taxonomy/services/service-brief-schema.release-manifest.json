@@ -1,0 +1,36 @@
+{
+  "schema": "service-brief-schema-release-manifest/v1",
+  "domain": "services",
+  "currentReviewReleaseId": "service-brief-schema-arabic-editorial-candidate-2026-08-05",
+  "releases": [
+    {
+      "id": "service-brief-schema-legacy-candidate-2026-07-30",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate-translation-review-required",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-legacy-candidate-2026-07-30.json",
+      "sha256": "1f379d775a8b3e1f8ba0075235ab2de73a69196cf316740e333e216a76f5360f"
+    },
+    {
+      "id": "service-brief-schema-arabic-review-candidate-2026-08-05",
+      "version": "0.1.0-candidate.2",
+      "status": "candidate-translation-review-required",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-arabic-review-candidate-2026-08-05.json",
+      "sha256": "fda594a8c48b70f5d5335dde8bfe1ce31785371c1850fabb78662ce1a5b45434"
+    },
+    {
+      "id": "service-brief-schema-arabic-editorial-candidate-2026-08-05",
+      "version": "0.1.0-candidate.3",
+      "status": "candidate-translation-review-required",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-arabic-editorial-candidate-2026-08-05.json",
+      "sha256": "e024b9d48dc3804b5fa14d3175b49fed7ecd2feee25704000b416589b450330d"
+    },
+    {
+      "id": "service-brief-schema-published-vnext-2026-08-17",
+      "version": "1.0.0",
+      "status": "published",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-published-vnext-2026-08-17.json",
+      "sha256": "36e39f9b23d8f4f270ec6c97350b898e632eb571ea200655ec8a775c9e6a4b4f"
+    }
+  ],
+  "currentPublishedReleaseId": "service-brief-schema-published-vnext-2026-08-17"
+}

@@ -1,0 +1,5468 @@
+{
+  "schemaVersion": "jnbk.shop-taxonomy-vnext.proposal.v1",
+  "status": "proposal",
+  "runtimeActive": false,
+  "published": false,
+  "mobileActive": false,
+  "generatedAt": "2026-08-02",
+  "currency": "SAR",
+  "proposalNotice": "Research proposal only. The current 134-node Shop candidate and mobile fixture remain unchanged; this file is not imported, publishable, or mobile-active.",
+  "sourceCandidate": {
+    "path": "data/taxonomy/shop/shop-taxonomy.candidate.v0.1.json",
+    "releaseId": "shop-taxonomy-legacy-core-candidate-2026-07-30",
+    "currentNodeCount": 134,
+    "currentRootCount": 5,
+    "currentGroupCount": 28,
+    "currentLeafCount": 101
+  },
+  "ordering": "Nodes and mappings are serialized in ascending lexical key order.",
+  "roots": [
+    "automotive",
+    "baby-kids",
+    "beauty-personal-care",
+    "books-stationery",
+    "collectibles",
+    "digital-products",
+    "electronics",
+    "fashion",
+    "food-grocery",
+    "home-living",
+    "musical-instruments",
+    "office-business",
+    "pet-supplies",
+    "sports-outdoors",
+    "tools-home-improvement",
+    "toys-hobbies"
+  ],
+  "nodes": [
+    {
+      "key": "abayas-modest",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Abayas & Modest Wear",
+        "ar": "عبايات وملابس محتشمة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "accessories-components",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Accessories & Components",
+        "ar": "الاكسسوارات والمكونات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "action-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Action Cameras",
+        "ar": "كاميرات أكشن"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "air-conditioners",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Air Conditioners",
+        "ar": "مكيفات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "air-fresheners",
+      "parentKey": "auto-interior-exterior",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Car Air Fresheners",
+        "ar": "معطرات السيارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "air-fryers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Air Fryers",
+        "ar": "قلايات هوائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "art-antiques",
+      "parentKey": "collectibles",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Art & Antiques",
+        "ar": "الفنون والتحف"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "art-supplies",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Art Supplies",
+        "ar": "أدوات رسم"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "audio",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Audio",
+        "ar": "الصوتيات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "auto-batteries",
+      "parentKey": "auto-parts-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Vehicle Batteries",
+        "ar": "بطاريات المركبات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-brake-parts",
+      "parentKey": "auto-parts-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Brake Parts",
+        "ar": "قطع الفرامل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-car-electronics",
+      "parentKey": "automotive",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Car Electronics",
+        "ar": "إلكترونيات السيارات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-dash-cameras",
+      "parentKey": "auto-car-electronics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dash Cameras",
+        "ar": "كاميرات السيارة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-engine-parts",
+      "parentKey": "auto-parts-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Engine Parts",
+        "ar": "قطع المحرك"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-interior-accessories",
+      "parentKey": "auto-interior-exterior",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Interior Accessories",
+        "ar": "الإكسسوارات الداخلية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-interior-exterior",
+      "parentKey": "automotive",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Interior & Exterior Accessories",
+        "ar": "الإكسسوارات الداخلية والخارجية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-lighting",
+      "parentKey": "auto-car-electronics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Vehicle Lighting",
+        "ar": "إضاءة المركبات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-oils-fluids",
+      "parentKey": "auto-parts-maintenance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Oils & Fluids",
+        "ar": "الزيوت والسوائل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-parts-maintenance",
+      "parentKey": "automotive",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Parts & Maintenance",
+        "ar": "القطع والصيانة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-stereo",
+      "parentKey": "auto-car-electronics",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Car Audio",
+        "ar": "صوتيات السيارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-tires",
+      "parentKey": "auto-tires-wheels",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Tires",
+        "ar": "الإطارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-tires-wheels",
+      "parentKey": "automotive",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Tires & Wheels",
+        "ar": "الإطارات والعجلات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "auto-wheels",
+      "parentKey": "auto-tires-wheels",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wheels",
+        "ar": "العجلات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "automotive",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Automotive Parts & Accessories",
+        "ar": "قطع وإكسسوارات السيارات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-bath-care",
+      "parentKey": "baby-hygiene",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Baby Bath & Care",
+        "ar": "استحمام وعناية الطفل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-bottles",
+      "parentKey": "baby-feeding",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bottles & Feeding",
+        "ar": "الرضاعات والتغذية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-car-seats",
+      "parentKey": "baby-gear",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Car Seats",
+        "ar": "مقاعد السيارة للأطفال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-cribs",
+      "parentKey": "baby-nursery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cribs",
+        "ar": "أسرة الأطفال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-diapers",
+      "parentKey": "baby-hygiene",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Diapers",
+        "ar": "الحفاضات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-feeding",
+      "parentKey": "baby-kids",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Feeding",
+        "ar": "التغذية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-gear",
+      "parentKey": "baby-kids",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Baby Gear",
+        "ar": "معدات الأطفال"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-high-chairs",
+      "parentKey": "baby-feeding",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "High Chairs",
+        "ar": "كراسي الطعام"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-hygiene",
+      "parentKey": "baby-kids",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Diapers & Hygiene",
+        "ar": "الحفاضات والعناية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-kids",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Baby & Children",
+        "ar": "الأطفال والرضع"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-monitors",
+      "parentKey": "baby-nursery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Baby Monitors",
+        "ar": "أجهزة مراقبة الطفل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-nursery",
+      "parentKey": "baby-kids",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Nursery",
+        "ar": "غرفة الطفل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "baby-strollers",
+      "parentKey": "baby-gear",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Strollers",
+        "ar": "عربات الأطفال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "backpacks",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Backpacks",
+        "ar": "حقائب ظهر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "bags-accessories",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Bags & Accessories",
+        "ar": "شنط وإكسسوارات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "bath-body",
+      "parentKey": "beauty-skincare",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bath & Body",
+        "ar": "العناية بالجسم"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-fragrance",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Fragrance",
+        "ar": "العطور والروائح"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-hair-care",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Hair Care",
+        "ar": "العناية بالشعر"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-makeup",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Makeup",
+        "ar": "المكياج"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-personal-appliances",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Personal Care Appliances",
+        "ar": "أجهزة العناية الشخصية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-personal-care",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Beauty & Personal Care",
+        "ar": "الجمال والعناية الشخصية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-salon-supplies",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Salon Supplies",
+        "ar": "مستلزمات الصالونات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-skincare",
+      "parentKey": "beauty-personal-care",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Skincare",
+        "ar": "العناية بالبشرة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "beauty-tools",
+      "parentKey": "beauty-salon-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Beauty Tools",
+        "ar": "أدوات التجميل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "bedding-linen",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Bedding & Linen",
+        "ar": "المفارش والبياضات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "bedding-sets",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bedding Sets",
+        "ar": "أطقم سرير"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "beds-mattresses",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Beds & Mattresses",
+        "ar": "أسرة ومراتب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "bicycles",
+      "parentKey": "cycling",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bicycles",
+        "ar": "دراجات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "binders-folders",
+      "parentKey": "office-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Binders & Folders",
+        "ar": "ملفات ومجلدات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "blenders-mixers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Blenders & Mixers",
+        "ar": "خلاطات ومضارب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "books",
+      "parentKey": "books-stationery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Books",
+        "ar": "كتب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "books-stationery",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Books & Stationery",
+        "ar": "الكتب والقرطاسية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "business-machines",
+      "parentKey": "office-business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Business Machines",
+        "ar": "آلات الأعمال"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "cables",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cables",
+        "ar": "كوابل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "calculators",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Calculators",
+        "ar": "آلات حاسبة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cameras-drones",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cameras & Drones",
+        "ar": "الكاميرات والدرون"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "chargers-adapters",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Chargers & Adapters",
+        "ar": "شواحن ومحولات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cleaning-laundry",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cleaning & Laundry",
+        "ar": "التنظيف والغسيل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cleaning-supplies",
+      "parentKey": "cleaning-laundry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cleaning Supplies",
+        "ar": "مواد تنظيف"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "closet-organizers",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Closet Organizers",
+        "ar": "منظمات دولاب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "coffee-makers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coffee Makers",
+        "ar": "ماكينات قهوة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "coffee-side-tables",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coffee & Side Tables",
+        "ar": "طاولات جانبية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "coins-currency",
+      "parentKey": "collectibles",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Coins & Currency",
+        "ar": "العملات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "collectible-art",
+      "parentKey": "art-antiques",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Collectible Art",
+        "ar": "الفنون القابلة للاقتناء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "collectible-coins",
+      "parentKey": "coins-currency",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Collectible Coins",
+        "ar": "عملات قابلة للاقتناء"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "collectible-stamps",
+      "parentKey": "memorabilia",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Stamps",
+        "ar": "الطوابع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "collectibles",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Collectibles",
+        "ar": "المقتنيات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "computer-accessories",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Computer Accessories",
+        "ar": "ملحقات الكمبيوتر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "computers",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Computers",
+        "ar": "الكمبيوتر"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "console-games",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Console Games",
+        "ar": "ألعاب أجهزة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "consoles",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Consoles",
+        "ar": "أجهزة ألعاب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "controllers-accessories",
+      "parentKey": "gaming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Controllers & Accessories",
+        "ar": "يد التحكم والملحقات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cookware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cookware",
+        "ar": "أواني طبخ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cosmetics-makeup",
+      "parentKey": "beauty-makeup",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cosmetics & Makeup",
+        "ar": "مستحضرات التجميل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "curtains-blinds",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Curtains & Blinds",
+        "ar": "ستائر وستائر رول"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "cycling",
+      "parentKey": "sports-outdoors",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cycling",
+        "ar": "رياضة ركوب الدراجات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "desktops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Desktops",
+        "ar": "أجهزة مكتبية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "digital-audio",
+      "parentKey": "digital-media",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Digital Audio",
+        "ar": "الصوت الرقمي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-design-assets",
+      "parentKey": "digital-media",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Digital Design Assets",
+        "ar": "أصول التصميم الرقمية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-ebooks",
+      "parentKey": "digital-media",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "E-books",
+        "ar": "الكتب الإلكترونية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-media",
+      "parentKey": "digital-products",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Digital Media",
+        "ar": "الوسائط الرقمية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-products",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Digital Products",
+        "ar": "المنتجات الرقمية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-software",
+      "parentKey": "digital-software-licenses",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Software",
+        "ar": "البرامج"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-software-licenses",
+      "parentKey": "digital-products",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Software & Licenses",
+        "ar": "البرامج والتراخيص"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "digital-subscription-codes",
+      "parentKey": "digital-software-licenses",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Subscription Codes",
+        "ar": "رموز الاشتراك"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "DEFER",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "dining-furniture",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dining Furniture",
+        "ar": "أثاث طعام"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "dinnerware-serveware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dinnerware & Serveware",
+        "ar": "أطقم وتقديم"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "dishwashers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dishwashers",
+        "ar": "غسالات صحون"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "drinkware",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Drinkware",
+        "ar": "أكواب ومشروبات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "drones",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Drones",
+        "ar": "درون"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "drum-kits",
+      "parentKey": "instruments-drums-percussion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Drum Kits",
+        "ar": "أطقم الطبول"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "dslr-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "DSLR Cameras",
+        "ar": "كاميرات DSLR"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "dumbbells-weights",
+      "parentKey": "fitness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dumbbells & Weights",
+        "ar": "أثقال ودمبل"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "electric-guitars",
+      "parentKey": "instruments-guitars-strings",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Electric Guitars",
+        "ar": "جيتار كهربائي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "electrical-breakers",
+      "parentKey": "tools-electrical",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Breakers & Protection",
+        "ar": "القواطع والحماية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "electrical-cables",
+      "parentKey": "tools-electrical",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Electrical Cables",
+        "ar": "الكابلات الكهربائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "electronics",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Electronics",
+        "ar": "إلكترونيات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "facial-skincare",
+      "parentKey": "beauty-skincare",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Facial Skincare",
+        "ar": "العناية بالوجه"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "fashion",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Fashion",
+        "ar": "الأزياء"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "fiction",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Fiction",
+        "ar": "روايات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "fitness",
+      "parentKey": "sports-outdoors",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Fitness",
+        "ar": "لياقة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "food-beverages",
+      "parentKey": "food-grocery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Beverages",
+        "ar": "المشروبات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-chilled-frozen",
+      "parentKey": "food-grocery",
+      "depth": 1,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Chilled & Frozen",
+        "ar": "الأغذية المبردة والمجمدة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-grocery",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Food & Grocery",
+        "ar": "الأغذية والبقالة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-pantry",
+      "parentKey": "food-grocery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Pantry",
+        "ar": "المؤن"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-snacks-sweets",
+      "parentKey": "food-grocery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Snacks & Sweets",
+        "ar": "منتجات الوجبات الخفيفة والحلويات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-specialty",
+      "parentKey": "food-grocery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Specialty Food",
+        "ar": "الأغذية المتخصصة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "food-storage-containers",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Food Storage Containers",
+        "ar": "علب حفظ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "fragrance-perfume",
+      "parentKey": "beauty-fragrance",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Perfume & Fragrance",
+        "ar": "العطور"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "furniture",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Furniture",
+        "ar": "الأثاث"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "gaming",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Gaming",
+        "ar": "الألعاب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "gaming-laptops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Gaming Laptops",
+        "ar": "لابتوبات ألعاب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "hair-care-products",
+      "parentKey": "beauty-hair-care",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Hair Care Products",
+        "ar": "منتجات العناية بالشعر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "hair-styling-tools",
+      "parentKey": "beauty-personal-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Hair Styling Tools",
+        "ar": "أدوات تصفيف الشعر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "hand-tools",
+      "parentKey": "tools-diy",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Hand Tools",
+        "ar": "أدوات يدوية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "handbags",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Handbags",
+        "ar": "شنط يد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "handheld-business-scanners",
+      "parentKey": "business-machines",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Business Scanners",
+        "ar": "ماسحات الأعمال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "hardware-fasteners",
+      "parentKey": "tools-hardware-fasteners",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Fasteners",
+        "ar": "مواد التثبيت"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "headphones",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Headphones",
+        "ar": "سماعات رأس"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "hobby-crafts",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Hobby & Crafts",
+        "ar": "الهوايات والحرف"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "home-decor",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Home Decor",
+        "ar": "ديكور المنزل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "home-garden-tools",
+      "parentKey": "tools-garden",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Garden Tools",
+        "ar": "أدوات الحدائق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "home-living",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Home & Living",
+        "ar": "المنزل والمعيشة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "instrument-cases",
+      "parentKey": "instruments-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Instrument Cases",
+        "ar": "حقائب الآلات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instrument-stands",
+      "parentKey": "instruments-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Instrument Stands",
+        "ar": "حوامل الآلات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-accessories",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Instrument Accessories",
+        "ar": "إكسسوارات الآلات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-drums-percussion",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Drums & Percussion",
+        "ar": "الطبول والإيقاع"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-guitars-strings",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Guitars & Strings",
+        "ar": "الجيتار والوتريات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-keyboards-pianos",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Keyboards & Pianos",
+        "ar": "لوحات المفاتيح والبيانو"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-studio-live",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Studio & Live Sound",
+        "ar": "الاستوديو والصوت المباشر"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "instruments-wind",
+      "parentKey": "musical-instruments",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Wind & Brass Instruments",
+        "ar": "آلات النفخ والنحاسيات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "jewelry",
+      "parentKey": "watches-jewelry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Jewelry",
+        "ar": "مجوهرات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "kettles",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Kettles",
+        "ar": "غلايات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "keyboards-synthesizers",
+      "parentKey": "instruments-keyboards-pianos",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Keyboards & Synthesizers",
+        "ar": "لوحات المفاتيح والسنثسايزر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "kitchen-dining",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Kitchen & Dining",
+        "ar": "المطبخ والطعام"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "kitchen-tools-utensils",
+      "parentKey": "kitchen-dining",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Kitchen Tools & Utensils",
+        "ar": "أدوات مطبخ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "label-makers",
+      "parentKey": "business-machines",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Label Makers",
+        "ar": "أجهزة صنع الملصقات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "laptops",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Laptops",
+        "ar": "لابتوبات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "large-appliances",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Large Appliances",
+        "ar": "أجهزة منزلية كبيرة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "memorabilia",
+      "parentKey": "collectibles",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Memorabilia",
+        "ar": "التذكارات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "memorabilia-sports",
+      "parentKey": "memorabilia",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sports Memorabilia",
+        "ar": "تذكارات رياضية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "mens-activewear",
+      "parentKey": "mens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Activewear",
+        "ar": "ملابس رياضية رجالية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mens-clothing",
+      "parentKey": "mens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Clothing",
+        "ar": "ملابس رجالية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mens-fashion",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Men's Fashion",
+        "ar": "أزياء رجالية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mens-shoes",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Men's Shoes",
+        "ar": "أحذية رجالية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mesh-systems",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mesh Systems",
+        "ar": "شبكات Mesh"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "microchip-readers",
+      "parentKey": "pet-health-grooming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pet Microchip Readers",
+        "ar": "قارئات شرائح الحيوانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "microphones",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Microphones",
+        "ar": "مايكروفونات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "microwaves",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Microwaves",
+        "ar": "ميكروويف"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mirrorless-cameras",
+      "parentKey": "cameras-drones",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mirrorless Cameras",
+        "ar": "كاميرات ميرورليس"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mobiles-tablets",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Mobiles & Tablets",
+        "ar": "الجوالات والأجهزة اللوحية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "monitors",
+      "parentKey": "computers",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Monitors",
+        "ar": "شاشات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "mops-brooms",
+      "parentKey": "cleaning-laundry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Mops & Brooms",
+        "ar": "مماسح ومكانس"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "musical-instruments",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Musical Instruments",
+        "ar": "الآلات الموسيقية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "networking-smart-home",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Networking & Smart Home",
+        "ar": "الشبكات والبيت الذكي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "non-fiction",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Non-fiction",
+        "ar": "كتب غير روائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "notebooks-planners",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Notebooks & Planners",
+        "ar": "دفاتر ومخططات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "office-business",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Office & Business Equipment",
+        "ar": "المكتب ومعدات الأعمال"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "office-cash-registers",
+      "parentKey": "office-retail-pos",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cash Registers",
+        "ar": "آلات تسجيل النقد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "office-retail-pos",
+      "parentKey": "office-business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Retail & POS Equipment",
+        "ar": "معدات نقاط البيع"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "office-shipping-packaging",
+      "parentKey": "office-business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Shipping & Packaging Supplies",
+        "ar": "مستلزمات الشحن والتغليف"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "office-shredders",
+      "parentKey": "business-machines",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Paper Shredders",
+        "ar": "آلات إتلاف الورق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "office-supplies",
+      "parentKey": "office-business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Office Supplies",
+        "ar": "مستلزمات مكتبية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "ovens-stoves",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Ovens & Stoves",
+        "ar": "أفران وأسطح"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "packaging-boxes",
+      "parentKey": "office-shipping-packaging",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shipping Boxes",
+        "ar": "صناديق الشحن"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "packaging-labels",
+      "parentKey": "office-shipping-packaging",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shipping Labels",
+        "ar": "ملصقات الشحن"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "paper",
+      "parentKey": "office-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Paper",
+        "ar": "ورق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "pc-parts",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "PC Parts",
+        "ar": "قطع كمبيوتر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "pens-pencils",
+      "parentKey": "stationery",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pens & Pencils",
+        "ar": "أقلام"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "pet-aquarium",
+      "parentKey": "pet-supplies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Aquarium Supplies",
+        "ar": "مستلزمات الأحواض"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-aquarium-filters",
+      "parentKey": "pet-aquarium",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Aquarium Filters",
+        "ar": "مرشحات الأحواض"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-bird-cages",
+      "parentKey": "pet-bird-small",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Bird Cages",
+        "ar": "أقفاص الطيور"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-bird-small",
+      "parentKey": "pet-supplies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Bird & Small Pet Supplies",
+        "ar": "مستلزمات الطيور والحيوانات الصغيرة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-cat",
+      "parentKey": "pet-supplies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Cat Supplies",
+        "ar": "مستلزمات القطط"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-cat-food",
+      "parentKey": "pet-cat",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cat Food",
+        "ar": "طعام القطط"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-cat-litter",
+      "parentKey": "pet-cat",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Cat Litter",
+        "ar": "رمل القطط"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-dog",
+      "parentKey": "pet-supplies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Dog Supplies",
+        "ar": "مستلزمات الكلاب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-dog-food",
+      "parentKey": "pet-dog",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dog Food",
+        "ar": "طعام الكلاب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-grooming-tools",
+      "parentKey": "pet-health-grooming",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pet Grooming Tools",
+        "ar": "أدوات عناية الحيوانات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-health-grooming",
+      "parentKey": "pet-supplies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Pet Health & Grooming",
+        "ar": "صحة وعناية الحيوانات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-leashes-collars",
+      "parentKey": "pet-dog",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Leashes & Collars",
+        "ar": "المقاود والأطواق"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pet-supplies",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Pet Supplies",
+        "ar": "مستلزمات الحيوانات الأليفة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "phone-accessories",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Phone Accessories",
+        "ar": "ملحقات الجوال"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "pianos",
+      "parentKey": "instruments-keyboards-pianos",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pianos",
+        "ar": "البيانو"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pillows-duvets",
+      "parentKey": "bedding-linen",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pillows & Duvets",
+        "ar": "مخدات ولحافات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "plumbing-fixtures",
+      "parentKey": "tools-plumbing",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Plumbing Fixtures",
+        "ar": "تركيبات السباكة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "plumbing-pipes-fittings",
+      "parentKey": "tools-plumbing",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pipes & Fittings",
+        "ar": "الأنابيب والوصلات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "pos-terminals",
+      "parentKey": "office-retail-pos",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "POS Terminals",
+        "ar": "أجهزة نقاط البيع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "power-banks",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Power Banks",
+        "ar": "باور بانك"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "power-tools",
+      "parentKey": "tools-diy",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Power Tools",
+        "ar": "أدوات كهربائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "printer-ink-toner",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Printer Ink & Toner",
+        "ar": "حبر وتونر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "printers",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Printers",
+        "ar": "طابعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "printers-office",
+      "parentKey": "office-business",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Printers & Office",
+        "ar": "الطابعات والمكتب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "projectors",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Projectors",
+        "ar": "بروجكترات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "refrigerators-freezers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Refrigerators & Freezers",
+        "ar": "ثلاجات وفريزرات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "rice-cookers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Rice Cookers",
+        "ar": "طباخات رز"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "routers",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Routers",
+        "ar": "راوترات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "rugs-carpets",
+      "parentKey": "home-decor",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Rugs & Carpets",
+        "ar": "سجاد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "salon-equipment",
+      "parentKey": "beauty-salon-supplies",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Salon Equipment",
+        "ar": "معدات الصالونات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "sandals-slides",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sandals & Slides",
+        "ar": "صنادل وشباشب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "scanners",
+      "parentKey": "printers-office",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Scanners",
+        "ar": "ماسحات ضوئية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "sheet-music",
+      "parentKey": "instruments-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sheet Music",
+        "ar": "النوتات الموسيقية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "shelves-bookcases",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shelves & Bookcases",
+        "ar": "رفوف ومكتبات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "shoe-racks",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Shoe Racks",
+        "ar": "رفوف أحذية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "shoes",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Shoes",
+        "ar": "أحذية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "small-appliances",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Small Appliances",
+        "ar": "أجهزة منزلية صغيرة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "smart-lights",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smart Lights",
+        "ar": "إضاءة ذكية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "smart-security-cameras",
+      "parentKey": "networking-smart-home",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smart Security Cameras",
+        "ar": "كاميرات مراقبة ذكية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "smartphones",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smartphones",
+        "ar": "هواتف ذكية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "smartwatches",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Smartwatches",
+        "ar": "ساعات ذكية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "snacks-confectionery",
+      "parentKey": "food-snacks-sweets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Snacks & Confectionery",
+        "ar": "الوجبات الخفيفة والحلويات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "sneakers",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sneakers",
+        "ar": "سنيكرز"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "sofas-seating",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sofas & Seating",
+        "ar": "كنب وجلسات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "soft-drinks-juices",
+      "parentKey": "food-beverages",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Soft Drinks & Juices",
+        "ar": "المشروبات والعصائر"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "soundbars",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Soundbars",
+        "ar": "ساوند بار"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "speakers",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Speakers",
+        "ar": "سماعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "specialty-coffee-tea",
+      "parentKey": "food-specialty",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Coffee & Tea",
+        "ar": "القهوة والشاي"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "sports-outdoors",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Sports & Outdoors",
+        "ar": "الرياضة والهواء الطلق"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "staplers-binding-machines",
+      "parentKey": "business-machines",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Staplers & Binding Machines",
+        "ar": "الدباسات وآلات التجليد"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "stationery",
+      "parentKey": "books-stationery",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Stationery",
+        "ar": "قرطاسية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "storage-boxes-bins",
+      "parentKey": "storage-organization",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Storage Boxes & Bins",
+        "ar": "صناديق تخزين"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "storage-memory",
+      "parentKey": "accessories-components",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Storage & Memory",
+        "ar": "تخزين وذاكرة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "storage-organization",
+      "parentKey": "home-living",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Storage & Organization",
+        "ar": "التخزين والتنظيم"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "streaming-devices",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Streaming Devices",
+        "ar": "أجهزة بث"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "studio-audio-interfaces",
+      "parentKey": "instruments-studio-live",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Audio Interfaces",
+        "ar": "واجهات الصوت"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "studio-mixers",
+      "parentKey": "instruments-studio-live",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Audio Mixers",
+        "ar": "مازجات الصوت"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "study-guides",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Study Guides",
+        "ar": "ملخصات ودلائل مذاكرة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "sunglasses",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Sunglasses",
+        "ar": "نظارات شمسية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tabletop-games",
+      "parentKey": "toys-board-games",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Board Games",
+        "ar": "ألعاب الطاولة"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tablets",
+      "parentKey": "mobiles-tablets",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Tablets",
+        "ar": "أجهزة لوحية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "televisions",
+      "parentKey": "tv-home-entertainment",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Televisions",
+        "ar": "تلفزيونات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "textbooks",
+      "parentKey": "books",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Textbooks",
+        "ar": "كتب جامعية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "toasters-sandwich-makers",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Toasters & Sandwich Makers",
+        "ar": "توست وسندويتش"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tools-diy",
+      "parentKey": "tools-home-improvement",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Tools & DIY",
+        "ar": "الأدوات والأعمال اليدوية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tools-electrical",
+      "parentKey": "tools-home-improvement",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Electrical Supplies",
+        "ar": "المستلزمات الكهربائية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tools-garden",
+      "parentKey": "tools-home-improvement",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Garden & Outdoor Tools",
+        "ar": "أدوات الحدائق والخارج"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tools-hardware-fasteners",
+      "parentKey": "tools-home-improvement",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Hardware & Fasteners",
+        "ar": "العدد ومواد التثبيت"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tools-home-improvement",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Tools & Home Improvement",
+        "ar": "الأدوات وتحسين المنزل"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "tools-plumbing",
+      "parentKey": "tools-home-improvement",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Plumbing Supplies",
+        "ar": "مستلزمات السباكة"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toy-building-sets",
+      "parentKey": "toys-building",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Building Sets",
+        "ar": "مجموعات التركيب"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toy-dolls-figures",
+      "parentKey": "toys-pretend-figures",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Dolls & Figures",
+        "ar": "الدمى والمجسمات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toy-educational-kits",
+      "parentKey": "toys-educational",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Educational Kits",
+        "ar": "مجموعات تعليمية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toy-outdoor-play",
+      "parentKey": "toys-outdoor",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Outdoor Play",
+        "ar": "ألعاب خارجية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-board-games",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Board Games & Puzzles",
+        "ar": "ألعاب الطاولة والألغاز"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-building",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Building Toys",
+        "ar": "ألعاب التركيب"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-educational",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Educational Toys",
+        "ar": "الألعاب التعليمية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-hobbies",
+      "parentKey": null,
+      "depth": 0,
+      "nodeType": "root",
+      "labels": {
+        "en": "Toys & Hobbies",
+        "ar": "الألعاب والهوايات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-outdoor",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Outdoor Toys",
+        "ar": "فئة الألعاب الخارجية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "toys-pretend-figures",
+      "parentKey": "toys-hobbies",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Pretend Play & Figures",
+        "ar": "ألعاب التمثيل والمجسمات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "trading-card-games",
+      "parentKey": "trading-cards",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Trading Card Games",
+        "ar": "ألعاب بطاقات التجميع"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_POLICY_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "trading-cards",
+      "parentKey": "collectibles",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Trading Cards",
+        "ar": "بطاقات التجميع"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "RESEARCH_ONLY",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "traditional-pantry-food",
+      "parentKey": "food-pantry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Pantry Food",
+        "ar": "أغذية المؤن"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "true-wireless-earbuds",
+      "parentKey": "audio",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "True Wireless Earbuds",
+        "ar": "سماعات لاسلكية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tv-home-entertainment",
+      "parentKey": "electronics",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "TVs & Home Entertainment",
+        "ar": "التلفزيونات والترفيه المنزلي"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "tv-stands",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "TV Stands",
+        "ar": "طاولات تلفزيون"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "vacuum-cleaners",
+      "parentKey": "small-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Vacuum Cleaners",
+        "ar": "مكانس كهربائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "wall-art-frames",
+      "parentKey": "home-decor",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wall Art & Frames",
+        "ar": "لوحات وإطارات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "wallets",
+      "parentKey": "bags-accessories",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wallets",
+        "ar": "محافظ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "wardrobes-closets",
+      "parentKey": "furniture",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wardrobes & Closets",
+        "ar": "دواليب وخزائن"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "washing-machines-dryers",
+      "parentKey": "large-appliances",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Washing Machines & Dryers",
+        "ar": "غسالات ونشافات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "watches",
+      "parentKey": "watches-jewelry",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Watches",
+        "ar": "ساعات"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "watches-jewelry",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Watches & Jewelry",
+        "ar": "ساعات ومجوهرات"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "wind-instruments",
+      "parentKey": "instruments-wind",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Wind Instruments",
+        "ar": "آلات النفخ"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": true
+    },
+    {
+      "key": "womens-activewear",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Activewear",
+        "ar": "ملابس رياضية نسائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "womens-clothing",
+      "parentKey": "womens-fashion",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Clothing",
+        "ar": "ملابس نسائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "womens-fashion",
+      "parentKey": "fashion",
+      "depth": 1,
+      "nodeType": "group",
+      "labels": {
+        "en": "Women's Fashion",
+        "ar": "أزياء نسائية"
+      },
+      "selectable": false,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "womens-shoes",
+      "parentKey": "shoes",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Women's Shoes",
+        "ar": "أحذية نسائية"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    },
+    {
+      "key": "yoga-mats",
+      "parentKey": "fitness",
+      "depth": 2,
+      "nodeType": "leaf",
+      "labels": {
+        "en": "Yoga Mats",
+        "ar": "حصائر يوغا"
+      },
+      "selectable": true,
+      "status": "proposal",
+      "launchGate": "STANDARD_POLICY_REVIEW",
+      "nativeReviewRequired": false
+    }
+  ],
+  "currentToVnextMappings": [
+    {
+      "fromKey": "abayas-modest",
+      "action": "KEEP",
+      "toKeys": [
+        "abayas-modest"
+      ],
+      "sourceParentKey": "womens-fashion",
+      "targetParentKey": "womens-fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "accessories-components",
+      "action": "KEEP",
+      "toKeys": [
+        "accessories-components"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "action-cameras",
+      "action": "KEEP",
+      "toKeys": [
+        "action-cameras"
+      ],
+      "sourceParentKey": "cameras-drones",
+      "targetParentKey": "cameras-drones",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "air-conditioners",
+      "action": "KEEP",
+      "toKeys": [
+        "air-conditioners"
+      ],
+      "sourceParentKey": "large-appliances",
+      "targetParentKey": "large-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "air-fryers",
+      "action": "KEEP",
+      "toKeys": [
+        "air-fryers"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "art-supplies",
+      "action": "KEEP",
+      "toKeys": [
+        "art-supplies"
+      ],
+      "sourceParentKey": "stationery",
+      "targetParentKey": "stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "audio",
+      "action": "KEEP",
+      "toKeys": [
+        "audio"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "backpacks",
+      "action": "KEEP",
+      "toKeys": [
+        "backpacks"
+      ],
+      "sourceParentKey": "bags-accessories",
+      "targetParentKey": "bags-accessories",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "bags-accessories",
+      "action": "KEEP",
+      "toKeys": [
+        "bags-accessories"
+      ],
+      "sourceParentKey": "fashion",
+      "targetParentKey": "fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "bedding-linen",
+      "action": "KEEP",
+      "toKeys": [
+        "bedding-linen"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "bedding-sets",
+      "action": "KEEP",
+      "toKeys": [
+        "bedding-sets"
+      ],
+      "sourceParentKey": "bedding-linen",
+      "targetParentKey": "bedding-linen",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "beds-mattresses",
+      "action": "KEEP",
+      "toKeys": [
+        "beds-mattresses"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "bicycles",
+      "action": "KEEP",
+      "toKeys": [
+        "bicycles"
+      ],
+      "sourceParentKey": "cycling",
+      "targetParentKey": "cycling",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "binders-folders",
+      "action": "MOVE",
+      "toKeys": [
+        "binders-folders"
+      ],
+      "sourceParentKey": "office-supplies",
+      "targetParentKey": "office-supplies",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "blenders-mixers",
+      "action": "KEEP",
+      "toKeys": [
+        "blenders-mixers"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "books",
+      "action": "KEEP",
+      "toKeys": [
+        "books"
+      ],
+      "sourceParentKey": "books-stationery",
+      "targetParentKey": "books-stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "books-stationery",
+      "action": "KEEP",
+      "toKeys": [
+        "books-stationery"
+      ],
+      "sourceParentKey": null,
+      "targetParentKey": null,
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cables",
+      "action": "KEEP",
+      "toKeys": [
+        "cables"
+      ],
+      "sourceParentKey": "accessories-components",
+      "targetParentKey": "accessories-components",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "calculators",
+      "action": "KEEP",
+      "toKeys": [
+        "calculators"
+      ],
+      "sourceParentKey": "stationery",
+      "targetParentKey": "stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cameras-drones",
+      "action": "KEEP",
+      "toKeys": [
+        "cameras-drones"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "chargers-adapters",
+      "action": "KEEP",
+      "toKeys": [
+        "chargers-adapters"
+      ],
+      "sourceParentKey": "accessories-components",
+      "targetParentKey": "accessories-components",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cleaning-laundry",
+      "action": "KEEP",
+      "toKeys": [
+        "cleaning-laundry"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cleaning-supplies",
+      "action": "KEEP",
+      "toKeys": [
+        "cleaning-supplies"
+      ],
+      "sourceParentKey": "cleaning-laundry",
+      "targetParentKey": "cleaning-laundry",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "closet-organizers",
+      "action": "KEEP",
+      "toKeys": [
+        "closet-organizers"
+      ],
+      "sourceParentKey": "storage-organization",
+      "targetParentKey": "storage-organization",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "coffee-makers",
+      "action": "KEEP",
+      "toKeys": [
+        "coffee-makers"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "coffee-side-tables",
+      "action": "KEEP",
+      "toKeys": [
+        "coffee-side-tables"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "computer-accessories",
+      "action": "KEEP",
+      "toKeys": [
+        "computer-accessories"
+      ],
+      "sourceParentKey": "computers",
+      "targetParentKey": "computers",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "computers",
+      "action": "KEEP",
+      "toKeys": [
+        "computers"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "console-games",
+      "action": "KEEP",
+      "toKeys": [
+        "console-games"
+      ],
+      "sourceParentKey": "gaming",
+      "targetParentKey": "gaming",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "consoles",
+      "action": "KEEP",
+      "toKeys": [
+        "consoles"
+      ],
+      "sourceParentKey": "gaming",
+      "targetParentKey": "gaming",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "controllers-accessories",
+      "action": "KEEP",
+      "toKeys": [
+        "controllers-accessories"
+      ],
+      "sourceParentKey": "gaming",
+      "targetParentKey": "gaming",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cookware",
+      "action": "KEEP",
+      "toKeys": [
+        "cookware"
+      ],
+      "sourceParentKey": "kitchen-dining",
+      "targetParentKey": "kitchen-dining",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "curtains-blinds",
+      "action": "KEEP",
+      "toKeys": [
+        "curtains-blinds"
+      ],
+      "sourceParentKey": "bedding-linen",
+      "targetParentKey": "bedding-linen",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "cycling",
+      "action": "KEEP",
+      "toKeys": [
+        "cycling"
+      ],
+      "sourceParentKey": "sports-outdoors",
+      "targetParentKey": "sports-outdoors",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "desktops",
+      "action": "KEEP",
+      "toKeys": [
+        "desktops"
+      ],
+      "sourceParentKey": "computers",
+      "targetParentKey": "computers",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "dining-furniture",
+      "action": "KEEP",
+      "toKeys": [
+        "dining-furniture"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "dinnerware-serveware",
+      "action": "KEEP",
+      "toKeys": [
+        "dinnerware-serveware"
+      ],
+      "sourceParentKey": "kitchen-dining",
+      "targetParentKey": "kitchen-dining",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "dishwashers",
+      "action": "KEEP",
+      "toKeys": [
+        "dishwashers"
+      ],
+      "sourceParentKey": "large-appliances",
+      "targetParentKey": "large-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "drinkware",
+      "action": "KEEP",
+      "toKeys": [
+        "drinkware"
+      ],
+      "sourceParentKey": "kitchen-dining",
+      "targetParentKey": "kitchen-dining",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "drones",
+      "action": "KEEP",
+      "toKeys": [
+        "drones"
+      ],
+      "sourceParentKey": "cameras-drones",
+      "targetParentKey": "cameras-drones",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "dslr-cameras",
+      "action": "KEEP",
+      "toKeys": [
+        "dslr-cameras"
+      ],
+      "sourceParentKey": "cameras-drones",
+      "targetParentKey": "cameras-drones",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "dumbbells-weights",
+      "action": "KEEP",
+      "toKeys": [
+        "dumbbells-weights"
+      ],
+      "sourceParentKey": "fitness",
+      "targetParentKey": "fitness",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "electronics",
+      "action": "KEEP",
+      "toKeys": [
+        "electronics"
+      ],
+      "sourceParentKey": null,
+      "targetParentKey": null,
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "fashion",
+      "action": "KEEP",
+      "toKeys": [
+        "fashion"
+      ],
+      "sourceParentKey": null,
+      "targetParentKey": null,
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "fiction",
+      "action": "KEEP",
+      "toKeys": [
+        "fiction"
+      ],
+      "sourceParentKey": "books",
+      "targetParentKey": "books",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "fitness",
+      "action": "KEEP",
+      "toKeys": [
+        "fitness"
+      ],
+      "sourceParentKey": "sports-outdoors",
+      "targetParentKey": "sports-outdoors",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "food-storage-containers",
+      "action": "KEEP",
+      "toKeys": [
+        "food-storage-containers"
+      ],
+      "sourceParentKey": "kitchen-dining",
+      "targetParentKey": "kitchen-dining",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "furniture",
+      "action": "KEEP",
+      "toKeys": [
+        "furniture"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "gaming",
+      "action": "KEEP",
+      "toKeys": [
+        "gaming"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "gaming-laptops",
+      "action": "KEEP",
+      "toKeys": [
+        "gaming-laptops"
+      ],
+      "sourceParentKey": "computers",
+      "targetParentKey": "computers",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "hand-tools",
+      "action": "MOVE",
+      "toKeys": [
+        "hand-tools"
+      ],
+      "sourceParentKey": "tools-diy",
+      "targetParentKey": "tools-diy",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "handbags",
+      "action": "KEEP",
+      "toKeys": [
+        "handbags"
+      ],
+      "sourceParentKey": "bags-accessories",
+      "targetParentKey": "bags-accessories",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "headphones",
+      "action": "KEEP",
+      "toKeys": [
+        "headphones"
+      ],
+      "sourceParentKey": "audio",
+      "targetParentKey": "audio",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "home-decor",
+      "action": "KEEP",
+      "toKeys": [
+        "home-decor"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "home-living",
+      "action": "KEEP",
+      "toKeys": [
+        "home-living"
+      ],
+      "sourceParentKey": null,
+      "targetParentKey": null,
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "jewelry",
+      "action": "KEEP",
+      "toKeys": [
+        "jewelry"
+      ],
+      "sourceParentKey": "watches-jewelry",
+      "targetParentKey": "watches-jewelry",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "kettles",
+      "action": "KEEP",
+      "toKeys": [
+        "kettles"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "kitchen-dining",
+      "action": "KEEP",
+      "toKeys": [
+        "kitchen-dining"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "kitchen-tools-utensils",
+      "action": "KEEP",
+      "toKeys": [
+        "kitchen-tools-utensils"
+      ],
+      "sourceParentKey": "kitchen-dining",
+      "targetParentKey": "kitchen-dining",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "laptops",
+      "action": "KEEP",
+      "toKeys": [
+        "laptops"
+      ],
+      "sourceParentKey": "computers",
+      "targetParentKey": "computers",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "large-appliances",
+      "action": "KEEP",
+      "toKeys": [
+        "large-appliances"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mens-activewear",
+      "action": "KEEP",
+      "toKeys": [
+        "mens-activewear"
+      ],
+      "sourceParentKey": "mens-fashion",
+      "targetParentKey": "mens-fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mens-clothing",
+      "action": "KEEP",
+      "toKeys": [
+        "mens-clothing"
+      ],
+      "sourceParentKey": "mens-fashion",
+      "targetParentKey": "mens-fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mens-fashion",
+      "action": "KEEP",
+      "toKeys": [
+        "mens-fashion"
+      ],
+      "sourceParentKey": "fashion",
+      "targetParentKey": "fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mens-shoes",
+      "action": "KEEP",
+      "toKeys": [
+        "mens-shoes"
+      ],
+      "sourceParentKey": "shoes",
+      "targetParentKey": "shoes",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mesh-systems",
+      "action": "KEEP",
+      "toKeys": [
+        "mesh-systems"
+      ],
+      "sourceParentKey": "networking-smart-home",
+      "targetParentKey": "networking-smart-home",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "microphones",
+      "action": "KEEP",
+      "toKeys": [
+        "microphones"
+      ],
+      "sourceParentKey": "audio",
+      "targetParentKey": "audio",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "microwaves",
+      "action": "KEEP",
+      "toKeys": [
+        "microwaves"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mirrorless-cameras",
+      "action": "KEEP",
+      "toKeys": [
+        "mirrorless-cameras"
+      ],
+      "sourceParentKey": "cameras-drones",
+      "targetParentKey": "cameras-drones",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mobiles-tablets",
+      "action": "KEEP",
+      "toKeys": [
+        "mobiles-tablets"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "monitors",
+      "action": "KEEP",
+      "toKeys": [
+        "monitors"
+      ],
+      "sourceParentKey": "computers",
+      "targetParentKey": "computers",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "mops-brooms",
+      "action": "KEEP",
+      "toKeys": [
+        "mops-brooms"
+      ],
+      "sourceParentKey": "cleaning-laundry",
+      "targetParentKey": "cleaning-laundry",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "networking-smart-home",
+      "action": "KEEP",
+      "toKeys": [
+        "networking-smart-home"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "non-fiction",
+      "action": "KEEP",
+      "toKeys": [
+        "non-fiction"
+      ],
+      "sourceParentKey": "books",
+      "targetParentKey": "books",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "notebooks-planners",
+      "action": "KEEP",
+      "toKeys": [
+        "notebooks-planners"
+      ],
+      "sourceParentKey": "stationery",
+      "targetParentKey": "stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "office-supplies",
+      "action": "MOVE",
+      "toKeys": [
+        "office-supplies"
+      ],
+      "sourceParentKey": "books-stationery",
+      "targetParentKey": "office-business",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "ovens-stoves",
+      "action": "KEEP",
+      "toKeys": [
+        "ovens-stoves"
+      ],
+      "sourceParentKey": "large-appliances",
+      "targetParentKey": "large-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "paper",
+      "action": "MOVE",
+      "toKeys": [
+        "paper"
+      ],
+      "sourceParentKey": "office-supplies",
+      "targetParentKey": "office-supplies",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "pc-parts",
+      "action": "KEEP",
+      "toKeys": [
+        "pc-parts"
+      ],
+      "sourceParentKey": "accessories-components",
+      "targetParentKey": "accessories-components",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "pens-pencils",
+      "action": "KEEP",
+      "toKeys": [
+        "pens-pencils"
+      ],
+      "sourceParentKey": "stationery",
+      "targetParentKey": "stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "phone-accessories",
+      "action": "KEEP",
+      "toKeys": [
+        "phone-accessories"
+      ],
+      "sourceParentKey": "mobiles-tablets",
+      "targetParentKey": "mobiles-tablets",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "pillows-duvets",
+      "action": "KEEP",
+      "toKeys": [
+        "pillows-duvets"
+      ],
+      "sourceParentKey": "bedding-linen",
+      "targetParentKey": "bedding-linen",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "power-banks",
+      "action": "KEEP",
+      "toKeys": [
+        "power-banks"
+      ],
+      "sourceParentKey": "accessories-components",
+      "targetParentKey": "accessories-components",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "power-tools",
+      "action": "MOVE",
+      "toKeys": [
+        "power-tools"
+      ],
+      "sourceParentKey": "tools-diy",
+      "targetParentKey": "tools-diy",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "printer-ink-toner",
+      "action": "MOVE",
+      "toKeys": [
+        "printer-ink-toner"
+      ],
+      "sourceParentKey": "printers-office",
+      "targetParentKey": "printers-office",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "printers",
+      "action": "MOVE",
+      "toKeys": [
+        "printers"
+      ],
+      "sourceParentKey": "printers-office",
+      "targetParentKey": "printers-office",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "printers-office",
+      "action": "MOVE",
+      "toKeys": [
+        "printers-office"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "office-business",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "projectors",
+      "action": "KEEP",
+      "toKeys": [
+        "projectors"
+      ],
+      "sourceParentKey": "tv-home-entertainment",
+      "targetParentKey": "tv-home-entertainment",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "refrigerators-freezers",
+      "action": "KEEP",
+      "toKeys": [
+        "refrigerators-freezers"
+      ],
+      "sourceParentKey": "large-appliances",
+      "targetParentKey": "large-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "rice-cookers",
+      "action": "KEEP",
+      "toKeys": [
+        "rice-cookers"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "routers",
+      "action": "KEEP",
+      "toKeys": [
+        "routers"
+      ],
+      "sourceParentKey": "networking-smart-home",
+      "targetParentKey": "networking-smart-home",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "rugs-carpets",
+      "action": "KEEP",
+      "toKeys": [
+        "rugs-carpets"
+      ],
+      "sourceParentKey": "home-decor",
+      "targetParentKey": "home-decor",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "sandals-slides",
+      "action": "KEEP",
+      "toKeys": [
+        "sandals-slides"
+      ],
+      "sourceParentKey": "shoes",
+      "targetParentKey": "shoes",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "scanners",
+      "action": "MOVE",
+      "toKeys": [
+        "scanners"
+      ],
+      "sourceParentKey": "printers-office",
+      "targetParentKey": "printers-office",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "shelves-bookcases",
+      "action": "KEEP",
+      "toKeys": [
+        "shelves-bookcases"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "shoe-racks",
+      "action": "KEEP",
+      "toKeys": [
+        "shoe-racks"
+      ],
+      "sourceParentKey": "storage-organization",
+      "targetParentKey": "storage-organization",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "shoes",
+      "action": "KEEP",
+      "toKeys": [
+        "shoes"
+      ],
+      "sourceParentKey": "fashion",
+      "targetParentKey": "fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "small-appliances",
+      "action": "KEEP",
+      "toKeys": [
+        "small-appliances"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "smart-lights",
+      "action": "KEEP",
+      "toKeys": [
+        "smart-lights"
+      ],
+      "sourceParentKey": "networking-smart-home",
+      "targetParentKey": "networking-smart-home",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "smart-security-cameras",
+      "action": "KEEP",
+      "toKeys": [
+        "smart-security-cameras"
+      ],
+      "sourceParentKey": "networking-smart-home",
+      "targetParentKey": "networking-smart-home",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "smartphones",
+      "action": "KEEP",
+      "toKeys": [
+        "smartphones"
+      ],
+      "sourceParentKey": "mobiles-tablets",
+      "targetParentKey": "mobiles-tablets",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "smartwatches",
+      "action": "KEEP",
+      "toKeys": [
+        "smartwatches"
+      ],
+      "sourceParentKey": "mobiles-tablets",
+      "targetParentKey": "mobiles-tablets",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "sneakers",
+      "action": "KEEP",
+      "toKeys": [
+        "sneakers"
+      ],
+      "sourceParentKey": "shoes",
+      "targetParentKey": "shoes",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "sofas-seating",
+      "action": "KEEP",
+      "toKeys": [
+        "sofas-seating"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "soundbars",
+      "action": "KEEP",
+      "toKeys": [
+        "soundbars"
+      ],
+      "sourceParentKey": "tv-home-entertainment",
+      "targetParentKey": "tv-home-entertainment",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "speakers",
+      "action": "KEEP",
+      "toKeys": [
+        "speakers"
+      ],
+      "sourceParentKey": "audio",
+      "targetParentKey": "audio",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "sports-outdoors",
+      "action": "KEEP",
+      "toKeys": [
+        "sports-outdoors"
+      ],
+      "sourceParentKey": null,
+      "targetParentKey": null,
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "stationery",
+      "action": "KEEP",
+      "toKeys": [
+        "stationery"
+      ],
+      "sourceParentKey": "books-stationery",
+      "targetParentKey": "books-stationery",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "storage-boxes-bins",
+      "action": "KEEP",
+      "toKeys": [
+        "storage-boxes-bins"
+      ],
+      "sourceParentKey": "storage-organization",
+      "targetParentKey": "storage-organization",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "storage-memory",
+      "action": "KEEP",
+      "toKeys": [
+        "storage-memory"
+      ],
+      "sourceParentKey": "accessories-components",
+      "targetParentKey": "accessories-components",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "storage-organization",
+      "action": "KEEP",
+      "toKeys": [
+        "storage-organization"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "home-living",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "streaming-devices",
+      "action": "KEEP",
+      "toKeys": [
+        "streaming-devices"
+      ],
+      "sourceParentKey": "tv-home-entertainment",
+      "targetParentKey": "tv-home-entertainment",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "study-guides",
+      "action": "KEEP",
+      "toKeys": [
+        "study-guides"
+      ],
+      "sourceParentKey": "books",
+      "targetParentKey": "books",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "sunglasses",
+      "action": "KEEP",
+      "toKeys": [
+        "sunglasses"
+      ],
+      "sourceParentKey": "bags-accessories",
+      "targetParentKey": "bags-accessories",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "tablets",
+      "action": "KEEP",
+      "toKeys": [
+        "tablets"
+      ],
+      "sourceParentKey": "mobiles-tablets",
+      "targetParentKey": "mobiles-tablets",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "televisions",
+      "action": "KEEP",
+      "toKeys": [
+        "televisions"
+      ],
+      "sourceParentKey": "tv-home-entertainment",
+      "targetParentKey": "tv-home-entertainment",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "textbooks",
+      "action": "KEEP",
+      "toKeys": [
+        "textbooks"
+      ],
+      "sourceParentKey": "books",
+      "targetParentKey": "books",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "toasters-sandwich-makers",
+      "action": "KEEP",
+      "toKeys": [
+        "toasters-sandwich-makers"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "tools-diy",
+      "action": "MOVE",
+      "toKeys": [
+        "tools-diy"
+      ],
+      "sourceParentKey": "home-living",
+      "targetParentKey": "tools-home-improvement",
+      "rationale": "Stable key retained while the subtree moves to the more accurate vNext root.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "true-wireless-earbuds",
+      "action": "KEEP",
+      "toKeys": [
+        "true-wireless-earbuds"
+      ],
+      "sourceParentKey": "audio",
+      "targetParentKey": "audio",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "tv-home-entertainment",
+      "action": "KEEP",
+      "toKeys": [
+        "tv-home-entertainment"
+      ],
+      "sourceParentKey": "electronics",
+      "targetParentKey": "electronics",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "tv-stands",
+      "action": "KEEP",
+      "toKeys": [
+        "tv-stands"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "vacuum-cleaners",
+      "action": "KEEP",
+      "toKeys": [
+        "vacuum-cleaners"
+      ],
+      "sourceParentKey": "small-appliances",
+      "targetParentKey": "small-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "wall-art-frames",
+      "action": "KEEP",
+      "toKeys": [
+        "wall-art-frames"
+      ],
+      "sourceParentKey": "home-decor",
+      "targetParentKey": "home-decor",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "wallets",
+      "action": "KEEP",
+      "toKeys": [
+        "wallets"
+      ],
+      "sourceParentKey": "bags-accessories",
+      "targetParentKey": "bags-accessories",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "wardrobes-closets",
+      "action": "KEEP",
+      "toKeys": [
+        "wardrobes-closets"
+      ],
+      "sourceParentKey": "furniture",
+      "targetParentKey": "furniture",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "washing-machines-dryers",
+      "action": "KEEP",
+      "toKeys": [
+        "washing-machines-dryers"
+      ],
+      "sourceParentKey": "large-appliances",
+      "targetParentKey": "large-appliances",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "watches",
+      "action": "KEEP",
+      "toKeys": [
+        "watches"
+      ],
+      "sourceParentKey": "watches-jewelry",
+      "targetParentKey": "watches-jewelry",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "watches-jewelry",
+      "action": "KEEP",
+      "toKeys": [
+        "watches-jewelry"
+      ],
+      "sourceParentKey": "fashion",
+      "targetParentKey": "fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "womens-activewear",
+      "action": "KEEP",
+      "toKeys": [
+        "womens-activewear"
+      ],
+      "sourceParentKey": "womens-fashion",
+      "targetParentKey": "womens-fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "womens-clothing",
+      "action": "KEEP",
+      "toKeys": [
+        "womens-clothing"
+      ],
+      "sourceParentKey": "womens-fashion",
+      "targetParentKey": "womens-fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "womens-fashion",
+      "action": "KEEP",
+      "toKeys": [
+        "womens-fashion"
+      ],
+      "sourceParentKey": "fashion",
+      "targetParentKey": "fashion",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "womens-shoes",
+      "action": "KEEP",
+      "toKeys": [
+        "womens-shoes"
+      ],
+      "sourceParentKey": "shoes",
+      "targetParentKey": "shoes",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    },
+    {
+      "fromKey": "yoga-mats",
+      "action": "KEEP",
+      "toKeys": [
+        "yoga-mats"
+      ],
+      "sourceParentKey": "fitness",
+      "targetParentKey": "fitness",
+      "rationale": "Stable key, label and parent retained.",
+      "aliasPolicy": "Stable key; historical release references remain unchanged."
+    }
+  ],
+  "mappingSummary": {
+    "sourceNodeCount": 134,
+    "mappedNodeCount": 134,
+    "actionCounts": {
+      "KEEP": 124,
+      "MOVE": 10
+    }
+  },
+  "controlledVerticals": [
+    {
+      "categoryKey": "automotive",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "AUTO1",
+        "MC1"
+      ],
+      "minimumGate": "Part/fitment/conformity, controlled-item, returns, fulfillment and seller-evidence policy.",
+      "uncertainty": "Different components use different technical regulations.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "beauty-personal-care",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "COS1",
+        "COS2",
+        "MC1"
+      ],
+      "minimumGate": "Product classification/notification, claims, labeling, seller evidence, recall and complaint policy.",
+      "uncertainty": "A medical claim may change product classification.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "food-grocery",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "FOOD1",
+        "MC1"
+      ],
+      "minimumGate": "Product/facility registration as applicable, labels/allergens, expiry, temperature, recall and fulfillment policy.",
+      "uncertainty": "Requirements vary by product, origin and storage/delivery model.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "pet-cat-food",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "FEED1",
+        "MC1"
+      ],
+      "minimumGate": "Verify feed-product and establishment registration as applicable, labeling, storage, expiry, recall and seller evidence before publication.",
+      "uncertainty": "Pet-food treatment depends on product type, origin, establishment and fulfillment model.",
+      "status": "proposal"
+    },
+    {
+      "categoryKey": "pet-dog-food",
+      "classification": "REQUIRES_LEGAL/COMPLIANCE_DECISION",
+      "sourceIds": [
+        "FEED1",
+        "MC1"
+      ],
+      "minimumGate": "Verify feed-product and establishment registration as applicable, labeling, storage, expiry, recall and seller evidence before publication.",
+      "uncertainty": "Pet-food treatment depends on product type, origin, establishment and fulfillment model.",
+      "status": "proposal"
+    }
+  ],
+  "sourceRegister": [
+    {
+      "id": "AUTO1",
+      "title": "SASO Technical Regulation for Auto Spare Parts",
+      "url": "https://www.saso.gov.sa/en/Laws-And-Regulations/Technical_regulations/Documents/TR%20-%20Auto%20Spare%20Parts.pdf",
+      "sourceType": "official-saudi-regulator-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Automotive spare parts are subject to category-specific technical requirements.",
+      "jnbkRelevance": "Require fitment, conformity, seller and controlled-item policy before activation.",
+      "doNotCopyNote": "Do not turn a technical regulation into a universal parts checklist."
+    },
+    {
+      "id": "COS1",
+      "title": "SFDA Overview Cosmetics",
+      "url": "https://www.sfda.gov.sa/en/overview-cosmetics",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Cosmetic products and claims fall within SFDA product oversight.",
+      "jnbkRelevance": "Gate beauty leaves by classification, seller evidence, claims and recall operations.",
+      "doNotCopyNote": "Do not reuse regulator wording as merchandising or approval language."
+    },
+    {
+      "id": "COS2",
+      "title": "SFDA cosmetic product notification guidance",
+      "url": "https://www.sfda.gov.sa/sites/default/files/2025-01/GuidanceRequirementsCosmeticProductNotification_compressed.pdf",
+      "sourceType": "official-saudi-regulator-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Cosmetic product notification uses product and responsible-party evidence.",
+      "jnbkRelevance": "Define notification evidence and reject medical-claim ambiguity before publication.",
+      "doNotCopyNote": "Do not copy procedural fields or imply notification equals marketplace approval."
+    },
+    {
+      "id": "FEED1",
+      "title": "SFDA Feed Product Registration Guide",
+      "url": "https://www.sfda.gov.sa/sites/default/files/2021-08/SFDAfeed465E.pdf",
+      "sourceType": "official-saudi-regulator-pdf",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Feed registration guidance covers product and establishment controls and references pet-food requirements.",
+      "jnbkRelevance": "Gate cat and dog food by product, establishment, label, storage and recall evidence.",
+      "doNotCopyNote": "Do not reproduce technical requirements or imply every pet product is feed."
+    },
+    {
+      "id": "FOOD1",
+      "title": "SFDA Food Products Registration Guide",
+      "url": "https://www.sfda.gov.sa/en/node/87260",
+      "sourceType": "official-saudi-regulator",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Food products use product-registration and evidence processes.",
+      "jnbkRelevance": "Gate food leaves by product, facility, label, allergen, expiry and fulfillment model.",
+      "doNotCopyNote": "Do not copy registration steps or generalize across product classes."
+    },
+    {
+      "id": "MC1",
+      "title": "Ministry of Commerce e-store standards",
+      "url": "https://mc.gov.sa/en/mediacenter/News/Pages/09-09-25-01.aspx",
+      "sourceType": "official-saudi-ministry",
+      "accessDate": "2026-08-02",
+      "observedPattern": "Saudi e-store compliance standards distinguish merchant and commerce obligations.",
+      "jnbkRelevance": "Use as a cross-vertical entity and e-commerce governance input.",
+      "doNotCopyNote": "Do not treat the standards article as complete legal or launch authorization."
+    }
+  ],
+  "categoryRules": [
+    "Brands and models are catalog facets, not category descendants.",
+    "Condition and product type are listing or sellable-unit facets.",
+    "Compatibility is a structured product/model/family relation.",
+    "Color, size, storage, pack count and similar choices form SKU variants.",
+    "Inventory and fulfillment are sellable-unit/package truth, not category identity.",
+    "Digital products remain deferred behind a separate product and policy decision."
+  ],
+  "releaseBoundary": {
+    "candidateUnchanged": true,
+    "mobileFixtureUnchanged": true,
+    "requiresOwnerApproval": true,
+    "requiresLegalComplianceApproval": true,
+    "requiresNativeArabicReview": true,
+    "requiresImmutablePublishedRelease": true,
+    "proposalImportForbidden": true
+  }
+}

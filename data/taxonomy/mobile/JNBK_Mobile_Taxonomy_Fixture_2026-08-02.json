@@ -1,0 +1,4667 @@
+{
+  "schemaVersion": "jnbk.mobile-taxonomy.fixture.v1",
+  "contractVersion": "1.0.1",
+  "status": "candidate",
+  "candidateOnly": true,
+  "sourceCommit": "3a757f6a920a0425f0f017e09e7cbd8f177223dc",
+  "generatedAt": "2026-08-01T22:27:22.000Z",
+  "exporterVersion": "1.0.0",
+  "sources": [
+    {
+      "path": "data/taxonomy/shop/shop-taxonomy.candidate.v0.1.json",
+      "sha256": "20a0b1179f1a0f179e8f882b75aa85f99a334aa074cda21b0ff5f5c40aaa2637",
+      "releaseId": "shop-taxonomy-legacy-core-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-taxonomy.candidate.v0.1.json",
+      "sha256": "eecf26a7198511b9717e7caf6c6b47f9e31dcb5a5f6fec84fffdb05cc53d7b14",
+      "releaseId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-gig-schema.candidate.v0.1.json",
+      "sha256": "505ce04feb90bf7713f77ef70054a4773c41a941bbab23068489f76f0532872e",
+      "releaseId": "service-gig-schema-legacy-candidate-2026-08-01",
+      "releaseVersion": "0.1.0-candidate.2",
+      "releaseStatus": "candidate"
+    },
+    {
+      "path": "data/taxonomy/services/service-brief-schema.candidate.v0.1.json",
+      "sha256": "1f379d775a8b3e1f8ba0075235ab2de73a69196cf316740e333e216a76f5360f",
+      "releaseId": "service-brief-schema-legacy-candidate-2026-07-30",
+      "releaseVersion": "0.1.0-candidate.1",
+      "releaseStatus": "candidate-translation-review-required"
+    }
+  ],
+  "shop": {
+    "roots": [
+      "electronics",
+      "home-living",
+      "fashion",
+      "books-stationery",
+      "sports-outdoors"
+    ],
+    "nodes": [
+      {
+        "key": "backpacks",
+        "domain": "shop",
+        "parentKey": "bags-accessories",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Backpacks",
+          "ar": "حقائب ظهر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "bags-accessories",
+          "backpacks"
+        ]
+      },
+      {
+        "key": "bedding-sets",
+        "domain": "shop",
+        "parentKey": "bedding-linen",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Bedding Sets",
+          "ar": "أطقم سرير"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "bedding-linen",
+          "bedding-sets"
+        ]
+      },
+      {
+        "key": "bicycles",
+        "domain": "shop",
+        "parentKey": "cycling",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Bicycles",
+          "ar": "دراجات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "sports-outdoors",
+          "cycling",
+          "bicycles"
+        ]
+      },
+      {
+        "key": "books",
+        "domain": "shop",
+        "parentKey": "books-stationery",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Books",
+          "ar": "كتب"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "textbooks",
+          "study-guides",
+          "fiction",
+          "non-fiction"
+        ],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "books"
+        ]
+      },
+      {
+        "key": "chargers-adapters",
+        "domain": "shop",
+        "parentKey": "accessories-components",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Chargers & Adapters",
+          "ar": "شواحن ومحولات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components",
+          "chargers-adapters"
+        ]
+      },
+      {
+        "key": "cleaning-supplies",
+        "domain": "shop",
+        "parentKey": "cleaning-laundry",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Cleaning Supplies",
+          "ar": "مواد تنظيف"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "cleaning-laundry",
+          "cleaning-supplies"
+        ]
+      },
+      {
+        "key": "consoles",
+        "domain": "shop",
+        "parentKey": "gaming",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Consoles",
+          "ar": "أجهزة ألعاب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "gaming",
+          "consoles"
+        ]
+      },
+      {
+        "key": "cookware",
+        "domain": "shop",
+        "parentKey": "kitchen-dining",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Cookware",
+          "ar": "أواني طبخ"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining",
+          "cookware"
+        ]
+      },
+      {
+        "key": "dumbbells-weights",
+        "domain": "shop",
+        "parentKey": "fitness",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Dumbbells & Weights",
+          "ar": "أثقال ودمبل"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "sports-outdoors",
+          "fitness",
+          "dumbbells-weights"
+        ]
+      },
+      {
+        "key": "electronics",
+        "domain": "shop",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Electronics",
+          "ar": "إلكترونيات"
+        },
+        "childCount": 9,
+        "childKeys": [
+          "mobiles-tablets",
+          "computers",
+          "tv-home-entertainment",
+          "gaming",
+          "audio",
+          "cameras-drones",
+          "networking-smart-home",
+          "printers-office",
+          "accessories-components"
+        ],
+        "breadcrumbKeys": [
+          "electronics"
+        ]
+      },
+      {
+        "key": "fitness",
+        "domain": "shop",
+        "parentKey": "sports-outdoors",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Fitness",
+          "ar": "لياقة"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "dumbbells-weights",
+          "yoga-mats"
+        ],
+        "breadcrumbKeys": [
+          "sports-outdoors",
+          "fitness"
+        ]
+      },
+      {
+        "key": "furniture",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Furniture",
+          "ar": "الأثاث"
+        },
+        "childCount": 7,
+        "childKeys": [
+          "sofas-seating",
+          "beds-mattresses",
+          "wardrobes-closets",
+          "shelves-bookcases",
+          "dining-furniture",
+          "coffee-side-tables",
+          "tv-stands"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture"
+        ]
+      },
+      {
+        "key": "laptops",
+        "domain": "shop",
+        "parentKey": "computers",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Laptops",
+          "ar": "لابتوبات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers",
+          "laptops"
+        ]
+      },
+      {
+        "key": "mens-clothing",
+        "domain": "shop",
+        "parentKey": "mens-fashion",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Men's Clothing",
+          "ar": "ملابس رجالية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "mens-fashion",
+          "mens-clothing"
+        ]
+      },
+      {
+        "key": "microwaves",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Microwaves",
+          "ar": "ميكروويف"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "microwaves"
+        ]
+      },
+      {
+        "key": "mirrorless-cameras",
+        "domain": "shop",
+        "parentKey": "cameras-drones",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Mirrorless Cameras",
+          "ar": "كاميرات ميرورليس"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "cameras-drones",
+          "mirrorless-cameras"
+        ]
+      },
+      {
+        "key": "mobiles-tablets",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Mobiles & Tablets",
+          "ar": "الجوالات والأجهزة اللوحية"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "smartphones",
+          "tablets",
+          "smartwatches",
+          "phone-accessories"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "mobiles-tablets"
+        ]
+      },
+      {
+        "key": "notebooks-planners",
+        "domain": "shop",
+        "parentKey": "stationery",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Notebooks & Planners",
+          "ar": "دفاتر ومخططات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "stationery",
+          "notebooks-planners"
+        ]
+      },
+      {
+        "key": "paper",
+        "domain": "shop",
+        "parentKey": "office-supplies",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Paper",
+          "ar": "ورق"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "office-supplies",
+          "paper"
+        ]
+      },
+      {
+        "key": "power-tools",
+        "domain": "shop",
+        "parentKey": "tools-diy",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Power Tools",
+          "ar": "أدوات كهربائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "tools-diy",
+          "power-tools"
+        ]
+      },
+      {
+        "key": "printers",
+        "domain": "shop",
+        "parentKey": "printers-office",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Printers",
+          "ar": "طابعات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "printers-office",
+          "printers"
+        ]
+      },
+      {
+        "key": "refrigerators-freezers",
+        "domain": "shop",
+        "parentKey": "large-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Refrigerators & Freezers",
+          "ar": "ثلاجات وفريزرات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances",
+          "refrigerators-freezers"
+        ]
+      },
+      {
+        "key": "routers",
+        "domain": "shop",
+        "parentKey": "networking-smart-home",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Routers",
+          "ar": "راوترات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "networking-smart-home",
+          "routers"
+        ]
+      },
+      {
+        "key": "smartphones",
+        "domain": "shop",
+        "parentKey": "mobiles-tablets",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Smartphones",
+          "ar": "هواتف ذكية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "mobiles-tablets",
+          "smartphones"
+        ]
+      },
+      {
+        "key": "sneakers",
+        "domain": "shop",
+        "parentKey": "shoes",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Sneakers",
+          "ar": "سنيكرز"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "shoes",
+          "sneakers"
+        ]
+      },
+      {
+        "key": "sofas-seating",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Sofas & Seating",
+          "ar": "كنب وجلسات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "sofas-seating"
+        ]
+      },
+      {
+        "key": "storage-boxes-bins",
+        "domain": "shop",
+        "parentKey": "storage-organization",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Storage Boxes & Bins",
+          "ar": "صناديق تخزين"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "storage-organization",
+          "storage-boxes-bins"
+        ]
+      },
+      {
+        "key": "televisions",
+        "domain": "shop",
+        "parentKey": "tv-home-entertainment",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Televisions",
+          "ar": "تلفزيونات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "tv-home-entertainment",
+          "televisions"
+        ]
+      },
+      {
+        "key": "textbooks",
+        "domain": "shop",
+        "parentKey": "books",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Textbooks",
+          "ar": "كتب جامعية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "books",
+          "textbooks"
+        ]
+      },
+      {
+        "key": "true-wireless-earbuds",
+        "domain": "shop",
+        "parentKey": "audio",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "True Wireless Earbuds",
+          "ar": "سماعات لاسلكية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "audio",
+          "true-wireless-earbuds"
+        ]
+      },
+      {
+        "key": "wall-art-frames",
+        "domain": "shop",
+        "parentKey": "home-decor",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Wall Art & Frames",
+          "ar": "لوحات وإطارات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "home-decor",
+          "wall-art-frames"
+        ]
+      },
+      {
+        "key": "watches",
+        "domain": "shop",
+        "parentKey": "watches-jewelry",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Watches",
+          "ar": "ساعات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "watches-jewelry",
+          "watches"
+        ]
+      },
+      {
+        "key": "womens-clothing",
+        "domain": "shop",
+        "parentKey": "womens-fashion",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 10,
+        "labels": {
+          "en": "Women's Clothing",
+          "ar": "ملابس نسائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "womens-fashion",
+          "womens-clothing"
+        ]
+      },
+      {
+        "key": "womens-fashion",
+        "domain": "shop",
+        "parentKey": "fashion",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Women's Fashion",
+          "ar": "أزياء نسائية"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "womens-clothing",
+          "abayas-modest",
+          "womens-activewear"
+        ],
+        "breadcrumbKeys": [
+          "fashion",
+          "womens-fashion"
+        ]
+      },
+      {
+        "key": "abayas-modest",
+        "domain": "shop",
+        "parentKey": "womens-fashion",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Abayas & Modest Wear",
+          "ar": "عبايات وملابس محتشمة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "womens-fashion",
+          "abayas-modest"
+        ]
+      },
+      {
+        "key": "air-fryers",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Air Fryers",
+          "ar": "قلايات هوائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "air-fryers"
+        ]
+      },
+      {
+        "key": "beds-mattresses",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Beds & Mattresses",
+          "ar": "أسرة ومراتب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "beds-mattresses"
+        ]
+      },
+      {
+        "key": "binders-folders",
+        "domain": "shop",
+        "parentKey": "office-supplies",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Binders & Folders",
+          "ar": "ملفات ومجلدات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "office-supplies",
+          "binders-folders"
+        ]
+      },
+      {
+        "key": "cables",
+        "domain": "shop",
+        "parentKey": "accessories-components",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Cables",
+          "ar": "كوابل"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components",
+          "cables"
+        ]
+      },
+      {
+        "key": "closet-organizers",
+        "domain": "shop",
+        "parentKey": "storage-organization",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Closet Organizers",
+          "ar": "منظمات دولاب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "storage-organization",
+          "closet-organizers"
+        ]
+      },
+      {
+        "key": "computers",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 20,
+        "labels": {
+          "en": "Computers",
+          "ar": "الكمبيوتر"
+        },
+        "childCount": 5,
+        "childKeys": [
+          "laptops",
+          "gaming-laptops",
+          "desktops",
+          "monitors",
+          "computer-accessories"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers"
+        ]
+      },
+      {
+        "key": "console-games",
+        "domain": "shop",
+        "parentKey": "gaming",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Console Games",
+          "ar": "ألعاب أجهزة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "gaming",
+          "console-games"
+        ]
+      },
+      {
+        "key": "cycling",
+        "domain": "shop",
+        "parentKey": "sports-outdoors",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 20,
+        "labels": {
+          "en": "Cycling",
+          "ar": "دراجات"
+        },
+        "childCount": 1,
+        "childKeys": [
+          "bicycles"
+        ],
+        "breadcrumbKeys": [
+          "sports-outdoors",
+          "cycling"
+        ]
+      },
+      {
+        "key": "dinnerware-serveware",
+        "domain": "shop",
+        "parentKey": "kitchen-dining",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Dinnerware & Serveware",
+          "ar": "أطقم وتقديم"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining",
+          "dinnerware-serveware"
+        ]
+      },
+      {
+        "key": "dslr-cameras",
+        "domain": "shop",
+        "parentKey": "cameras-drones",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "DSLR Cameras",
+          "ar": "كاميرات DSLR"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "cameras-drones",
+          "dslr-cameras"
+        ]
+      },
+      {
+        "key": "gaming-laptops",
+        "domain": "shop",
+        "parentKey": "computers",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Gaming Laptops",
+          "ar": "لابتوبات ألعاب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers",
+          "gaming-laptops"
+        ]
+      },
+      {
+        "key": "hand-tools",
+        "domain": "shop",
+        "parentKey": "tools-diy",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Hand Tools",
+          "ar": "أدوات يدوية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "tools-diy",
+          "hand-tools"
+        ]
+      },
+      {
+        "key": "handbags",
+        "domain": "shop",
+        "parentKey": "bags-accessories",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Handbags",
+          "ar": "شنط يد"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "bags-accessories",
+          "handbags"
+        ]
+      },
+      {
+        "key": "headphones",
+        "domain": "shop",
+        "parentKey": "audio",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Headphones",
+          "ar": "سماعات رأس"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "audio",
+          "headphones"
+        ]
+      },
+      {
+        "key": "home-living",
+        "domain": "shop",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 20,
+        "labels": {
+          "en": "Home & Living",
+          "ar": "المنزل والمعيشة"
+        },
+        "childCount": 9,
+        "childKeys": [
+          "furniture",
+          "kitchen-dining",
+          "small-appliances",
+          "large-appliances",
+          "bedding-linen",
+          "storage-organization",
+          "cleaning-laundry",
+          "home-decor",
+          "tools-diy"
+        ],
+        "breadcrumbKeys": [
+          "home-living"
+        ]
+      },
+      {
+        "key": "jewelry",
+        "domain": "shop",
+        "parentKey": "watches-jewelry",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Jewelry",
+          "ar": "مجوهرات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "watches-jewelry",
+          "jewelry"
+        ]
+      },
+      {
+        "key": "mens-activewear",
+        "domain": "shop",
+        "parentKey": "mens-fashion",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Men's Activewear",
+          "ar": "ملابس رياضية رجالية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "mens-fashion",
+          "mens-activewear"
+        ]
+      },
+      {
+        "key": "mens-fashion",
+        "domain": "shop",
+        "parentKey": "fashion",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 20,
+        "labels": {
+          "en": "Men's Fashion",
+          "ar": "أزياء رجالية"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "mens-clothing",
+          "mens-activewear"
+        ],
+        "breadcrumbKeys": [
+          "fashion",
+          "mens-fashion"
+        ]
+      },
+      {
+        "key": "mens-shoes",
+        "domain": "shop",
+        "parentKey": "shoes",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Men's Shoes",
+          "ar": "أحذية رجالية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "shoes",
+          "mens-shoes"
+        ]
+      },
+      {
+        "key": "mesh-systems",
+        "domain": "shop",
+        "parentKey": "networking-smart-home",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Mesh Systems",
+          "ar": "شبكات Mesh"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "networking-smart-home",
+          "mesh-systems"
+        ]
+      },
+      {
+        "key": "mops-brooms",
+        "domain": "shop",
+        "parentKey": "cleaning-laundry",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Mops & Brooms",
+          "ar": "مماسح ومكانس"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "cleaning-laundry",
+          "mops-brooms"
+        ]
+      },
+      {
+        "key": "pens-pencils",
+        "domain": "shop",
+        "parentKey": "stationery",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Pens & Pencils",
+          "ar": "أقلام"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "stationery",
+          "pens-pencils"
+        ]
+      },
+      {
+        "key": "pillows-duvets",
+        "domain": "shop",
+        "parentKey": "bedding-linen",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Pillows & Duvets",
+          "ar": "مخدات ولحافات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "bedding-linen",
+          "pillows-duvets"
+        ]
+      },
+      {
+        "key": "projectors",
+        "domain": "shop",
+        "parentKey": "tv-home-entertainment",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Projectors",
+          "ar": "بروجكترات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "tv-home-entertainment",
+          "projectors"
+        ]
+      },
+      {
+        "key": "rugs-carpets",
+        "domain": "shop",
+        "parentKey": "home-decor",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Rugs & Carpets",
+          "ar": "سجاد"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "home-decor",
+          "rugs-carpets"
+        ]
+      },
+      {
+        "key": "scanners",
+        "domain": "shop",
+        "parentKey": "printers-office",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Scanners",
+          "ar": "ماسحات ضوئية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "printers-office",
+          "scanners"
+        ]
+      },
+      {
+        "key": "stationery",
+        "domain": "shop",
+        "parentKey": "books-stationery",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 20,
+        "labels": {
+          "en": "Stationery",
+          "ar": "قرطاسية"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "notebooks-planners",
+          "pens-pencils",
+          "art-supplies",
+          "calculators"
+        ],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "stationery"
+        ]
+      },
+      {
+        "key": "study-guides",
+        "domain": "shop",
+        "parentKey": "books",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Study Guides",
+          "ar": "ملخصات ودلائل مذاكرة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "books",
+          "study-guides"
+        ]
+      },
+      {
+        "key": "tablets",
+        "domain": "shop",
+        "parentKey": "mobiles-tablets",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Tablets",
+          "ar": "أجهزة لوحية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "mobiles-tablets",
+          "tablets"
+        ]
+      },
+      {
+        "key": "washing-machines-dryers",
+        "domain": "shop",
+        "parentKey": "large-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Washing Machines & Dryers",
+          "ar": "غسالات ونشافات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances",
+          "washing-machines-dryers"
+        ]
+      },
+      {
+        "key": "yoga-mats",
+        "domain": "shop",
+        "parentKey": "fitness",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 20,
+        "labels": {
+          "en": "Yoga Mats",
+          "ar": "حصائر يوغا"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "sports-outdoors",
+          "fitness",
+          "yoga-mats"
+        ]
+      },
+      {
+        "key": "action-cameras",
+        "domain": "shop",
+        "parentKey": "cameras-drones",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Action Cameras",
+          "ar": "كاميرات أكشن"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "cameras-drones",
+          "action-cameras"
+        ]
+      },
+      {
+        "key": "art-supplies",
+        "domain": "shop",
+        "parentKey": "stationery",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Art Supplies",
+          "ar": "أدوات رسم"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "stationery",
+          "art-supplies"
+        ]
+      },
+      {
+        "key": "blenders-mixers",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Blenders & Mixers",
+          "ar": "خلاطات ومضارب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "blenders-mixers"
+        ]
+      },
+      {
+        "key": "controllers-accessories",
+        "domain": "shop",
+        "parentKey": "gaming",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Controllers & Accessories",
+          "ar": "يد التحكم والملحقات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "gaming",
+          "controllers-accessories"
+        ]
+      },
+      {
+        "key": "curtains-blinds",
+        "domain": "shop",
+        "parentKey": "bedding-linen",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Curtains & Blinds",
+          "ar": "ستائر وستائر رول"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "bedding-linen",
+          "curtains-blinds"
+        ]
+      },
+      {
+        "key": "desktops",
+        "domain": "shop",
+        "parentKey": "computers",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Desktops",
+          "ar": "أجهزة مكتبية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers",
+          "desktops"
+        ]
+      },
+      {
+        "key": "dishwashers",
+        "domain": "shop",
+        "parentKey": "large-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Dishwashers",
+          "ar": "غسالات صحون"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances",
+          "dishwashers"
+        ]
+      },
+      {
+        "key": "drinkware",
+        "domain": "shop",
+        "parentKey": "kitchen-dining",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Drinkware",
+          "ar": "أكواب ومشروبات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining",
+          "drinkware"
+        ]
+      },
+      {
+        "key": "fashion",
+        "domain": "shop",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 30,
+        "labels": {
+          "en": "Fashion",
+          "ar": "الأزياء"
+        },
+        "childCount": 5,
+        "childKeys": [
+          "womens-fashion",
+          "mens-fashion",
+          "shoes",
+          "bags-accessories",
+          "watches-jewelry"
+        ],
+        "breadcrumbKeys": [
+          "fashion"
+        ]
+      },
+      {
+        "key": "fiction",
+        "domain": "shop",
+        "parentKey": "books",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Fiction",
+          "ar": "روايات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "books",
+          "fiction"
+        ]
+      },
+      {
+        "key": "kitchen-dining",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 30,
+        "labels": {
+          "en": "Kitchen & Dining",
+          "ar": "المطبخ والطعام"
+        },
+        "childCount": 5,
+        "childKeys": [
+          "cookware",
+          "dinnerware-serveware",
+          "drinkware",
+          "kitchen-tools-utensils",
+          "food-storage-containers"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining"
+        ]
+      },
+      {
+        "key": "office-supplies",
+        "domain": "shop",
+        "parentKey": "books-stationery",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 30,
+        "labels": {
+          "en": "Office Supplies",
+          "ar": "مستلزمات مكتبية"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "paper",
+          "binders-folders"
+        ],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "office-supplies"
+        ]
+      },
+      {
+        "key": "power-banks",
+        "domain": "shop",
+        "parentKey": "accessories-components",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Power Banks",
+          "ar": "باور بانك"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components",
+          "power-banks"
+        ]
+      },
+      {
+        "key": "printer-ink-toner",
+        "domain": "shop",
+        "parentKey": "printers-office",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Printer Ink & Toner",
+          "ar": "حبر وتونر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "printers-office",
+          "printer-ink-toner"
+        ]
+      },
+      {
+        "key": "shoe-racks",
+        "domain": "shop",
+        "parentKey": "storage-organization",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Shoe Racks",
+          "ar": "رفوف أحذية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "storage-organization",
+          "shoe-racks"
+        ]
+      },
+      {
+        "key": "shoes",
+        "domain": "shop",
+        "parentKey": "fashion",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 30,
+        "labels": {
+          "en": "Shoes",
+          "ar": "أحذية"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "sneakers",
+          "mens-shoes",
+          "womens-shoes",
+          "sandals-slides"
+        ],
+        "breadcrumbKeys": [
+          "fashion",
+          "shoes"
+        ]
+      },
+      {
+        "key": "smart-security-cameras",
+        "domain": "shop",
+        "parentKey": "networking-smart-home",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Smart Security Cameras",
+          "ar": "كاميرات مراقبة ذكية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "networking-smart-home",
+          "smart-security-cameras"
+        ]
+      },
+      {
+        "key": "smartwatches",
+        "domain": "shop",
+        "parentKey": "mobiles-tablets",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Smartwatches",
+          "ar": "ساعات ذكية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "mobiles-tablets",
+          "smartwatches"
+        ]
+      },
+      {
+        "key": "speakers",
+        "domain": "shop",
+        "parentKey": "audio",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Speakers",
+          "ar": "سماعات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "audio",
+          "speakers"
+        ]
+      },
+      {
+        "key": "streaming-devices",
+        "domain": "shop",
+        "parentKey": "tv-home-entertainment",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Streaming Devices",
+          "ar": "أجهزة بث"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "tv-home-entertainment",
+          "streaming-devices"
+        ]
+      },
+      {
+        "key": "tv-home-entertainment",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 30,
+        "labels": {
+          "en": "TVs & Home Entertainment",
+          "ar": "التلفزيونات والترفيه المنزلي"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "televisions",
+          "projectors",
+          "streaming-devices",
+          "soundbars"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "tv-home-entertainment"
+        ]
+      },
+      {
+        "key": "wallets",
+        "domain": "shop",
+        "parentKey": "bags-accessories",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Wallets",
+          "ar": "محافظ"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "bags-accessories",
+          "wallets"
+        ]
+      },
+      {
+        "key": "wardrobes-closets",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Wardrobes & Closets",
+          "ar": "دواليب وخزائن"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "wardrobes-closets"
+        ]
+      },
+      {
+        "key": "womens-activewear",
+        "domain": "shop",
+        "parentKey": "womens-fashion",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Women's Activewear",
+          "ar": "ملابس رياضية نسائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "womens-fashion",
+          "womens-activewear"
+        ]
+      },
+      {
+        "key": "womens-shoes",
+        "domain": "shop",
+        "parentKey": "shoes",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 30,
+        "labels": {
+          "en": "Women's Shoes",
+          "ar": "أحذية نسائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "shoes",
+          "womens-shoes"
+        ]
+      },
+      {
+        "key": "bags-accessories",
+        "domain": "shop",
+        "parentKey": "fashion",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 40,
+        "labels": {
+          "en": "Bags & Accessories",
+          "ar": "شنط وإكسسوارات"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "backpacks",
+          "handbags",
+          "wallets",
+          "sunglasses"
+        ],
+        "breadcrumbKeys": [
+          "fashion",
+          "bags-accessories"
+        ]
+      },
+      {
+        "key": "books-stationery",
+        "domain": "shop",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 40,
+        "labels": {
+          "en": "Books & Stationery",
+          "ar": "الكتب والقرطاسية"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "books",
+          "stationery",
+          "office-supplies"
+        ],
+        "breadcrumbKeys": [
+          "books-stationery"
+        ]
+      },
+      {
+        "key": "calculators",
+        "domain": "shop",
+        "parentKey": "stationery",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Calculators",
+          "ar": "آلات حاسبة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "stationery",
+          "calculators"
+        ]
+      },
+      {
+        "key": "drones",
+        "domain": "shop",
+        "parentKey": "cameras-drones",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Drones",
+          "ar": "درون"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "cameras-drones",
+          "drones"
+        ]
+      },
+      {
+        "key": "gaming",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 40,
+        "labels": {
+          "en": "Gaming",
+          "ar": "الألعاب"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "consoles",
+          "console-games",
+          "controllers-accessories"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "gaming"
+        ]
+      },
+      {
+        "key": "kettles",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Kettles",
+          "ar": "غلايات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "kettles"
+        ]
+      },
+      {
+        "key": "kitchen-tools-utensils",
+        "domain": "shop",
+        "parentKey": "kitchen-dining",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Kitchen Tools & Utensils",
+          "ar": "أدوات مطبخ"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining",
+          "kitchen-tools-utensils"
+        ]
+      },
+      {
+        "key": "microphones",
+        "domain": "shop",
+        "parentKey": "audio",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Microphones",
+          "ar": "مايكروفونات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "audio",
+          "microphones"
+        ]
+      },
+      {
+        "key": "monitors",
+        "domain": "shop",
+        "parentKey": "computers",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Monitors",
+          "ar": "شاشات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers",
+          "monitors"
+        ]
+      },
+      {
+        "key": "non-fiction",
+        "domain": "shop",
+        "parentKey": "books",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Non-fiction",
+          "ar": "كتب غير روائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "books-stationery",
+          "books",
+          "non-fiction"
+        ]
+      },
+      {
+        "key": "ovens-stoves",
+        "domain": "shop",
+        "parentKey": "large-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Ovens & Stoves",
+          "ar": "أفران وأسطح"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances",
+          "ovens-stoves"
+        ]
+      },
+      {
+        "key": "phone-accessories",
+        "domain": "shop",
+        "parentKey": "mobiles-tablets",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Phone Accessories",
+          "ar": "ملحقات الجوال"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "mobiles-tablets",
+          "phone-accessories"
+        ]
+      },
+      {
+        "key": "sandals-slides",
+        "domain": "shop",
+        "parentKey": "shoes",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Sandals & Slides",
+          "ar": "صنادل وشباشب"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "shoes",
+          "sandals-slides"
+        ]
+      },
+      {
+        "key": "shelves-bookcases",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Shelves & Bookcases",
+          "ar": "رفوف ومكتبات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "shelves-bookcases"
+        ]
+      },
+      {
+        "key": "small-appliances",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 40,
+        "labels": {
+          "en": "Small Appliances",
+          "ar": "أجهزة منزلية صغيرة"
+        },
+        "childCount": 8,
+        "childKeys": [
+          "microwaves",
+          "air-fryers",
+          "blenders-mixers",
+          "kettles",
+          "coffee-makers",
+          "rice-cookers",
+          "toasters-sandwich-makers",
+          "vacuum-cleaners"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances"
+        ]
+      },
+      {
+        "key": "smart-lights",
+        "domain": "shop",
+        "parentKey": "networking-smart-home",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Smart Lights",
+          "ar": "إضاءة ذكية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "networking-smart-home",
+          "smart-lights"
+        ]
+      },
+      {
+        "key": "soundbars",
+        "domain": "shop",
+        "parentKey": "tv-home-entertainment",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Soundbars",
+          "ar": "ساوند بار"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "tv-home-entertainment",
+          "soundbars"
+        ]
+      },
+      {
+        "key": "storage-memory",
+        "domain": "shop",
+        "parentKey": "accessories-components",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Storage & Memory",
+          "ar": "تخزين وذاكرة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components",
+          "storage-memory"
+        ]
+      },
+      {
+        "key": "sunglasses",
+        "domain": "shop",
+        "parentKey": "bags-accessories",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 40,
+        "labels": {
+          "en": "Sunglasses",
+          "ar": "نظارات شمسية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "fashion",
+          "bags-accessories",
+          "sunglasses"
+        ]
+      },
+      {
+        "key": "air-conditioners",
+        "domain": "shop",
+        "parentKey": "large-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "Air Conditioners",
+          "ar": "مكيفات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances",
+          "air-conditioners"
+        ]
+      },
+      {
+        "key": "audio",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 50,
+        "labels": {
+          "en": "Audio",
+          "ar": "الصوتيات"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "true-wireless-earbuds",
+          "headphones",
+          "speakers",
+          "microphones"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "audio"
+        ]
+      },
+      {
+        "key": "coffee-makers",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "Coffee Makers",
+          "ar": "ماكينات قهوة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "coffee-makers"
+        ]
+      },
+      {
+        "key": "computer-accessories",
+        "domain": "shop",
+        "parentKey": "computers",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "Computer Accessories",
+          "ar": "ملحقات الكمبيوتر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "computers",
+          "computer-accessories"
+        ]
+      },
+      {
+        "key": "dining-furniture",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "Dining Furniture",
+          "ar": "أثاث طعام"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "dining-furniture"
+        ]
+      },
+      {
+        "key": "food-storage-containers",
+        "domain": "shop",
+        "parentKey": "kitchen-dining",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "Food Storage Containers",
+          "ar": "علب حفظ"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "kitchen-dining",
+          "food-storage-containers"
+        ]
+      },
+      {
+        "key": "large-appliances",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 50,
+        "labels": {
+          "en": "Large Appliances",
+          "ar": "أجهزة منزلية كبيرة"
+        },
+        "childCount": 5,
+        "childKeys": [
+          "refrigerators-freezers",
+          "washing-machines-dryers",
+          "dishwashers",
+          "ovens-stoves",
+          "air-conditioners"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "large-appliances"
+        ]
+      },
+      {
+        "key": "pc-parts",
+        "domain": "shop",
+        "parentKey": "accessories-components",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 50,
+        "labels": {
+          "en": "PC Parts",
+          "ar": "قطع كمبيوتر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components",
+          "pc-parts"
+        ]
+      },
+      {
+        "key": "sports-outdoors",
+        "domain": "shop",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 50,
+        "labels": {
+          "en": "Sports & Outdoors",
+          "ar": "الرياضة والهواء الطلق"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "fitness",
+          "cycling"
+        ],
+        "breadcrumbKeys": [
+          "sports-outdoors"
+        ]
+      },
+      {
+        "key": "watches-jewelry",
+        "domain": "shop",
+        "parentKey": "fashion",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 50,
+        "labels": {
+          "en": "Watches & Jewelry",
+          "ar": "ساعات ومجوهرات"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "watches",
+          "jewelry"
+        ],
+        "breadcrumbKeys": [
+          "fashion",
+          "watches-jewelry"
+        ]
+      },
+      {
+        "key": "bedding-linen",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 60,
+        "labels": {
+          "en": "Bedding & Linen",
+          "ar": "المفارش والبياضات"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "bedding-sets",
+          "pillows-duvets",
+          "curtains-blinds"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "bedding-linen"
+        ]
+      },
+      {
+        "key": "cameras-drones",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 60,
+        "labels": {
+          "en": "Cameras & Drones",
+          "ar": "الكاميرات والدرون"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "mirrorless-cameras",
+          "dslr-cameras",
+          "action-cameras",
+          "drones"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "cameras-drones"
+        ]
+      },
+      {
+        "key": "coffee-side-tables",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 60,
+        "labels": {
+          "en": "Coffee & Side Tables",
+          "ar": "طاولات جانبية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "coffee-side-tables"
+        ]
+      },
+      {
+        "key": "rice-cookers",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 60,
+        "labels": {
+          "en": "Rice Cookers",
+          "ar": "طباخات رز"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "rice-cookers"
+        ]
+      },
+      {
+        "key": "networking-smart-home",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 70,
+        "labels": {
+          "en": "Networking & Smart Home",
+          "ar": "الشبكات والبيت الذكي"
+        },
+        "childCount": 4,
+        "childKeys": [
+          "routers",
+          "mesh-systems",
+          "smart-security-cameras",
+          "smart-lights"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "networking-smart-home"
+        ]
+      },
+      {
+        "key": "storage-organization",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 70,
+        "labels": {
+          "en": "Storage & Organization",
+          "ar": "التخزين والتنظيم"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "storage-boxes-bins",
+          "closet-organizers",
+          "shoe-racks"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "storage-organization"
+        ]
+      },
+      {
+        "key": "toasters-sandwich-makers",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 70,
+        "labels": {
+          "en": "Toasters & Sandwich Makers",
+          "ar": "توست وسندويتش"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "toasters-sandwich-makers"
+        ]
+      },
+      {
+        "key": "tv-stands",
+        "domain": "shop",
+        "parentKey": "furniture",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 70,
+        "labels": {
+          "en": "TV Stands",
+          "ar": "طاولات تلفزيون"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "furniture",
+          "tv-stands"
+        ]
+      },
+      {
+        "key": "cleaning-laundry",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 80,
+        "labels": {
+          "en": "Cleaning & Laundry",
+          "ar": "التنظيف والغسيل"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "cleaning-supplies",
+          "mops-brooms"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "cleaning-laundry"
+        ]
+      },
+      {
+        "key": "printers-office",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 80,
+        "labels": {
+          "en": "Printers & Office",
+          "ar": "الطابعات والمكتب"
+        },
+        "childCount": 3,
+        "childKeys": [
+          "printers",
+          "scanners",
+          "printer-ink-toner"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "printers-office"
+        ]
+      },
+      {
+        "key": "vacuum-cleaners",
+        "domain": "shop",
+        "parentKey": "small-appliances",
+        "depth": 2,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 80,
+        "labels": {
+          "en": "Vacuum Cleaners",
+          "ar": "مكانس كهربائية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "home-living",
+          "small-appliances",
+          "vacuum-cleaners"
+        ]
+      },
+      {
+        "key": "accessories-components",
+        "domain": "shop",
+        "parentKey": "electronics",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 90,
+        "labels": {
+          "en": "Accessories & Components",
+          "ar": "الاكسسوارات والمكونات"
+        },
+        "childCount": 5,
+        "childKeys": [
+          "chargers-adapters",
+          "cables",
+          "power-banks",
+          "storage-memory",
+          "pc-parts"
+        ],
+        "breadcrumbKeys": [
+          "electronics",
+          "accessories-components"
+        ]
+      },
+      {
+        "key": "home-decor",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 100,
+        "labels": {
+          "en": "Home Decor",
+          "ar": "ديكور المنزل"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "wall-art-frames",
+          "rugs-carpets"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "home-decor"
+        ]
+      },
+      {
+        "key": "tools-diy",
+        "domain": "shop",
+        "parentKey": "home-living",
+        "depth": 1,
+        "nodeType": "group",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 110,
+        "labels": {
+          "en": "Tools & DIY",
+          "ar": "الأدوات والأعمال اليدوية"
+        },
+        "childCount": 2,
+        "childKeys": [
+          "power-tools",
+          "hand-tools"
+        ],
+        "breadcrumbKeys": [
+          "home-living",
+          "tools-diy"
+        ]
+      }
+    ]
+  },
+  "services": {
+    "roots": [
+      "graphics-design",
+      "digital-marketing",
+      "writing-translation",
+      "video-animation",
+      "music-audio",
+      "programming-tech",
+      "data",
+      "business",
+      "lifestyle",
+      "tutoring-education"
+    ],
+    "nodes": [
+      {
+        "key": "business.business-plans",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Business Plans",
+          "ar": "خطط عمل"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.business-plans"
+        ]
+      },
+      {
+        "key": "data.data-analysis",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Data Analysis",
+          "ar": "تحليل بيانات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.data-analysis"
+        ]
+      },
+      {
+        "key": "digital-marketing.social-media-marketing",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Social Media Marketing",
+          "ar": "تسويق عبر السوشيال ميديا"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.social-media-marketing"
+        ]
+      },
+      {
+        "key": "graphics-design",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 1,
+        "labels": {
+          "en": "Graphics & Design",
+          "ar": "التصميم والجرافيك"
+        },
+        "childCount": 8,
+        "childKeys": [
+          "graphics-design.logo-design",
+          "graphics-design.brand-style-guides",
+          "graphics-design.ui-ux-design",
+          "graphics-design.social-media-design",
+          "graphics-design.presentation-design",
+          "graphics-design.illustration",
+          "graphics-design.packaging-labels",
+          "graphics-design.print-design"
+        ],
+        "breadcrumbKeys": [
+          "graphics-design"
+        ]
+      },
+      {
+        "key": "graphics-design.logo-design",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Logo Design",
+          "ar": "تصميم شعارات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.logo-design"
+        ]
+      },
+      {
+        "key": "lifestyle.coaching",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Coaching",
+          "ar": "تدريب وإرشاد"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.coaching"
+        ]
+      },
+      {
+        "key": "music-audio.voice-over",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Voice Over",
+          "ar": "تعليق صوتي"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.voice-over"
+        ]
+      },
+      {
+        "key": "programming-tech.website-development",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Website Development",
+          "ar": "تطوير مواقع"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.website-development"
+        ]
+      },
+      {
+        "key": "tutoring-education.tutoring",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Tutoring",
+          "ar": "دروس خصوصية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.tutoring"
+        ]
+      },
+      {
+        "key": "video-animation.video-editing",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Video Editing",
+          "ar": "مونتاج فيديو"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.video-editing"
+        ]
+      },
+      {
+        "key": "writing-translation.articles-blog-posts",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 1,
+        "labels": {
+          "en": "Articles & Blog Posts",
+          "ar": "مقالات ومدونات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.articles-blog-posts"
+        ]
+      },
+      {
+        "key": "business.market-research",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Market Research",
+          "ar": "أبحاث سوق"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.market-research"
+        ]
+      },
+      {
+        "key": "data.data-visualization",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Data Visualization",
+          "ar": "تصور بيانات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.data-visualization"
+        ]
+      },
+      {
+        "key": "digital-marketing",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 2,
+        "labels": {
+          "en": "Digital Marketing",
+          "ar": "التسويق الرقمي"
+        },
+        "childCount": 7,
+        "childKeys": [
+          "digital-marketing.social-media-marketing",
+          "digital-marketing.seo",
+          "digital-marketing.content-marketing",
+          "digital-marketing.email-marketing",
+          "digital-marketing.paid-ads",
+          "digital-marketing.marketing-strategy",
+          "digital-marketing.analytics-tracking"
+        ],
+        "breadcrumbKeys": [
+          "digital-marketing"
+        ]
+      },
+      {
+        "key": "digital-marketing.seo",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "SEO",
+          "ar": "تحسين محركات البحث"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.seo"
+        ]
+      },
+      {
+        "key": "graphics-design.brand-style-guides",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Brand Style Guides",
+          "ar": "دليل الهوية البصرية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.brand-style-guides"
+        ]
+      },
+      {
+        "key": "lifestyle.fitness-nutrition",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Fitness & Nutrition",
+          "ar": "لياقة وتغذية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.fitness-nutrition"
+        ]
+      },
+      {
+        "key": "music-audio.mixing-mastering",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Mixing & Mastering",
+          "ar": "ميكس وماستر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.mixing-mastering"
+        ]
+      },
+      {
+        "key": "programming-tech.mobile-apps",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Mobile Apps",
+          "ar": "تطبيقات جوال"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.mobile-apps"
+        ]
+      },
+      {
+        "key": "tutoring-education.exam-prep",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Exam Prep",
+          "ar": "تحضير اختبارات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.exam-prep"
+        ]
+      },
+      {
+        "key": "video-animation.short-form-reels",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Short Form / Reels",
+          "ar": "مقاطع قصيرة (ريلز)"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.short-form-reels"
+        ]
+      },
+      {
+        "key": "writing-translation.copywriting",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 2,
+        "labels": {
+          "en": "Copywriting",
+          "ar": "كتابة إعلانية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.copywriting"
+        ]
+      },
+      {
+        "key": "business.presentations",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Presentations",
+          "ar": "عروض تقديمية للأعمال"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.presentations"
+        ]
+      },
+      {
+        "key": "data.dashboards",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Dashboards",
+          "ar": "لوحات معلومات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.dashboards"
+        ]
+      },
+      {
+        "key": "digital-marketing.content-marketing",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Content Marketing",
+          "ar": "تسويق بالمحتوى"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.content-marketing"
+        ]
+      },
+      {
+        "key": "graphics-design.ui-ux-design",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "UI/UX Design",
+          "ar": "تصميم واجهات وتجربة المستخدم"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.ui-ux-design"
+        ]
+      },
+      {
+        "key": "lifestyle.personal-development",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Personal Development",
+          "ar": "تطوير ذاتي"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.personal-development"
+        ]
+      },
+      {
+        "key": "music-audio.podcast-editing",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Podcast Editing",
+          "ar": "تحرير بودكاست"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.podcast-editing"
+        ]
+      },
+      {
+        "key": "programming-tech.ecommerce-development",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "E-commerce Development",
+          "ar": "تطوير متاجر إلكترونية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.ecommerce-development"
+        ]
+      },
+      {
+        "key": "tutoring-education.language-learning",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Language Learning",
+          "ar": "تعلم لغات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.language-learning"
+        ]
+      },
+      {
+        "key": "video-animation.explainer-videos",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Explainer Videos",
+          "ar": "فيديوهات توضيحية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.explainer-videos"
+        ]
+      },
+      {
+        "key": "writing-translation",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 3,
+        "labels": {
+          "en": "Writing & Translation",
+          "ar": "الكتابة والترجمة"
+        },
+        "childCount": 7,
+        "childKeys": [
+          "writing-translation.articles-blog-posts",
+          "writing-translation.copywriting",
+          "writing-translation.proofreading-editing",
+          "writing-translation.translation",
+          "writing-translation.cv-resume-cover",
+          "writing-translation.technical-writing",
+          "writing-translation.research-summaries"
+        ],
+        "breadcrumbKeys": [
+          "writing-translation"
+        ]
+      },
+      {
+        "key": "writing-translation.proofreading-editing",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 3,
+        "labels": {
+          "en": "Proofreading & Editing",
+          "ar": "تدقيق ومراجعة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.proofreading-editing"
+        ]
+      },
+      {
+        "key": "business.virtual-assistant",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Virtual Assistant",
+          "ar": "مساعد افتراضي"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.virtual-assistant"
+        ]
+      },
+      {
+        "key": "data.data-entry",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Data Entry",
+          "ar": "إدخال بيانات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.data-entry"
+        ]
+      },
+      {
+        "key": "digital-marketing.email-marketing",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Email Marketing",
+          "ar": "تسويق عبر البريد الإلكتروني"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.email-marketing"
+        ]
+      },
+      {
+        "key": "graphics-design.social-media-design",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Social Media Design",
+          "ar": "تصميم للسوشيال ميديا"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.social-media-design"
+        ]
+      },
+      {
+        "key": "lifestyle.travel-planning",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Travel Planning",
+          "ar": "تخطيط سفر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.travel-planning"
+        ]
+      },
+      {
+        "key": "music-audio.jingles-intros",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Jingles & Intros",
+          "ar": "جينجل/مقدمات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.jingles-intros"
+        ]
+      },
+      {
+        "key": "programming-tech.wordpress",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "WordPress",
+          "ar": "ووردبريس"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.wordpress"
+        ]
+      },
+      {
+        "key": "tutoring-education.programming-tutoring",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Programming Tutoring",
+          "ar": "تعليم برمجة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.programming-tutoring"
+        ]
+      },
+      {
+        "key": "video-animation",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 4,
+        "labels": {
+          "en": "Video & Animation",
+          "ar": "الفيديو والأنيميشن"
+        },
+        "childCount": 7,
+        "childKeys": [
+          "video-animation.video-editing",
+          "video-animation.short-form-reels",
+          "video-animation.explainer-videos",
+          "video-animation.motion-graphics",
+          "video-animation.2d-animation",
+          "video-animation.3d-animation",
+          "video-animation.subtitles-captions"
+        ],
+        "breadcrumbKeys": [
+          "video-animation"
+        ]
+      },
+      {
+        "key": "video-animation.motion-graphics",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Motion Graphics",
+          "ar": "موشن جرافيك"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.motion-graphics"
+        ]
+      },
+      {
+        "key": "writing-translation.translation",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 4,
+        "labels": {
+          "en": "Translation",
+          "ar": "ترجمة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.translation"
+        ]
+      },
+      {
+        "key": "business.project-management",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Project Management",
+          "ar": "إدارة مشاريع"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.project-management"
+        ]
+      },
+      {
+        "key": "data.data-engineering",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Data Engineering",
+          "ar": "هندسة بيانات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.data-engineering"
+        ]
+      },
+      {
+        "key": "digital-marketing.paid-ads",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Paid Ads (SEM)",
+          "ar": "إعلانات مدفوعة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.paid-ads"
+        ]
+      },
+      {
+        "key": "graphics-design.presentation-design",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Presentation Design",
+          "ar": "تصميم عروض تقديمية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.presentation-design"
+        ]
+      },
+      {
+        "key": "lifestyle.events",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Events",
+          "ar": "تنظيم فعاليات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.events"
+        ]
+      },
+      {
+        "key": "music-audio",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 5,
+        "labels": {
+          "en": "Music & Audio",
+          "ar": "الموسيقى والصوت"
+        },
+        "childCount": 6,
+        "childKeys": [
+          "music-audio.voice-over",
+          "music-audio.mixing-mastering",
+          "music-audio.podcast-editing",
+          "music-audio.jingles-intros",
+          "music-audio.sound-design",
+          "music-audio.music-production"
+        ],
+        "breadcrumbKeys": [
+          "music-audio"
+        ]
+      },
+      {
+        "key": "music-audio.sound-design",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Sound Design",
+          "ar": "تصميم صوت"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.sound-design"
+        ]
+      },
+      {
+        "key": "programming-tech.qa-testing",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "QA & Testing",
+          "ar": "اختبار وضمان الجودة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.qa-testing"
+        ]
+      },
+      {
+        "key": "tutoring-education.academic-help",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "Thesis & Academic Help",
+          "ar": "مساعدة أكاديمية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.academic-help"
+        ]
+      },
+      {
+        "key": "video-animation.2d-animation",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "2D Animation",
+          "ar": "أنيميشن ثنائي الأبعاد"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.2d-animation"
+        ]
+      },
+      {
+        "key": "writing-translation.cv-resume-cover",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 5,
+        "labels": {
+          "en": "CV/Resume & Cover Letters",
+          "ar": "سيرة ذاتية وخطابات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.cv-resume-cover"
+        ]
+      },
+      {
+        "key": "business.accounting-bookkeeping",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Accounting & Bookkeeping",
+          "ar": "محاسبة ومسك دفاتر"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.accounting-bookkeeping"
+        ]
+      },
+      {
+        "key": "data.machine-learning",
+        "domain": "services",
+        "parentKey": "data",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Machine Learning",
+          "ar": "تعلم الآلة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "data",
+          "data.machine-learning"
+        ]
+      },
+      {
+        "key": "digital-marketing.marketing-strategy",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Marketing Strategy",
+          "ar": "استراتيجية تسويق"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.marketing-strategy"
+        ]
+      },
+      {
+        "key": "graphics-design.illustration",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Illustration",
+          "ar": "رسوم توضيحية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.illustration"
+        ]
+      },
+      {
+        "key": "lifestyle.fashion-style",
+        "domain": "services",
+        "parentKey": "lifestyle",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Fashion & Style",
+          "ar": "موضة وأناقة"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "lifestyle",
+          "lifestyle.fashion-style"
+        ]
+      },
+      {
+        "key": "music-audio.music-production",
+        "domain": "services",
+        "parentKey": "music-audio",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Music Production",
+          "ar": "إنتاج موسيقي"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "music-audio",
+          "music-audio.music-production"
+        ]
+      },
+      {
+        "key": "programming-tech",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 6,
+        "labels": {
+          "en": "Programming & Tech",
+          "ar": "البرمجة والتقنية"
+        },
+        "childCount": 8,
+        "childKeys": [
+          "programming-tech.website-development",
+          "programming-tech.mobile-apps",
+          "programming-tech.ecommerce-development",
+          "programming-tech.wordpress",
+          "programming-tech.qa-testing",
+          "programming-tech.cybersecurity",
+          "programming-tech.cloud-devops",
+          "programming-tech.apis-integrations"
+        ],
+        "breadcrumbKeys": [
+          "programming-tech"
+        ]
+      },
+      {
+        "key": "programming-tech.cybersecurity",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Cybersecurity",
+          "ar": "الأمن السيبراني"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.cybersecurity"
+        ]
+      },
+      {
+        "key": "tutoring-education.career-guidance",
+        "domain": "services",
+        "parentKey": "tutoring-education",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Career Guidance",
+          "ar": "إرشاد مهني"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "tutoring-education",
+          "tutoring-education.career-guidance"
+        ]
+      },
+      {
+        "key": "video-animation.3d-animation",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "3D Animation",
+          "ar": "أنيميشن ثلاثي الأبعاد"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.3d-animation"
+        ]
+      },
+      {
+        "key": "writing-translation.technical-writing",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 6,
+        "labels": {
+          "en": "Technical Writing",
+          "ar": "كتابة تقنية"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.technical-writing"
+        ]
+      },
+      {
+        "key": "business.hr-recruiting",
+        "domain": "services",
+        "parentKey": "business",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "HR & Recruiting",
+          "ar": "موارد بشرية وتوظيف"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "business",
+          "business.hr-recruiting"
+        ]
+      },
+      {
+        "key": "data",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 7,
+        "labels": {
+          "en": "Data",
+          "ar": "البيانات"
+        },
+        "childCount": 6,
+        "childKeys": [
+          "data.data-analysis",
+          "data.data-visualization",
+          "data.dashboards",
+          "data.data-entry",
+          "data.data-engineering",
+          "data.machine-learning"
+        ],
+        "breadcrumbKeys": [
+          "data"
+        ]
+      },
+      {
+        "key": "digital-marketing.analytics-tracking",
+        "domain": "services",
+        "parentKey": "digital-marketing",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "Analytics & Tracking",
+          "ar": "تحليلات وتتبع"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "digital-marketing",
+          "digital-marketing.analytics-tracking"
+        ]
+      },
+      {
+        "key": "graphics-design.packaging-labels",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "Packaging & Labels",
+          "ar": "تصميم تغليف وملصقات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.packaging-labels"
+        ]
+      },
+      {
+        "key": "programming-tech.cloud-devops",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "Cloud & DevOps",
+          "ar": "سحابة وDevOps"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.cloud-devops"
+        ]
+      },
+      {
+        "key": "video-animation.subtitles-captions",
+        "domain": "services",
+        "parentKey": "video-animation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "Subtitles & Captions",
+          "ar": "ترجمة وكتابة نصوص للفيديو"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "video-animation",
+          "video-animation.subtitles-captions"
+        ]
+      },
+      {
+        "key": "writing-translation.research-summaries",
+        "domain": "services",
+        "parentKey": "writing-translation",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 7,
+        "labels": {
+          "en": "Research & Summaries",
+          "ar": "أبحاث وملخصات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "writing-translation",
+          "writing-translation.research-summaries"
+        ]
+      },
+      {
+        "key": "business",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 8,
+        "labels": {
+          "en": "Business",
+          "ar": "الأعمال"
+        },
+        "childCount": 7,
+        "childKeys": [
+          "business.business-plans",
+          "business.market-research",
+          "business.presentations",
+          "business.virtual-assistant",
+          "business.project-management",
+          "business.accounting-bookkeeping",
+          "business.hr-recruiting"
+        ],
+        "breadcrumbKeys": [
+          "business"
+        ]
+      },
+      {
+        "key": "graphics-design.print-design",
+        "domain": "services",
+        "parentKey": "graphics-design",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 8,
+        "labels": {
+          "en": "Print Design",
+          "ar": "تصميم مطبوعات"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "graphics-design",
+          "graphics-design.print-design"
+        ]
+      },
+      {
+        "key": "programming-tech.apis-integrations",
+        "domain": "services",
+        "parentKey": "programming-tech",
+        "depth": 1,
+        "nodeType": "leaf",
+        "selectable": true,
+        "isLeaf": true,
+        "order": 8,
+        "labels": {
+          "en": "APIs & Integrations",
+          "ar": "واجهات برمجية وتكامل"
+        },
+        "childCount": 0,
+        "childKeys": [],
+        "breadcrumbKeys": [
+          "programming-tech",
+          "programming-tech.apis-integrations"
+        ]
+      },
+      {
+        "key": "lifestyle",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 9,
+        "labels": {
+          "en": "Lifestyle",
+          "ar": "أسلوب الحياة"
+        },
+        "childCount": 6,
+        "childKeys": [
+          "lifestyle.coaching",
+          "lifestyle.fitness-nutrition",
+          "lifestyle.personal-development",
+          "lifestyle.travel-planning",
+          "lifestyle.events",
+          "lifestyle.fashion-style"
+        ],
+        "breadcrumbKeys": [
+          "lifestyle"
+        ]
+      },
+      {
+        "key": "tutoring-education",
+        "domain": "services",
+        "parentKey": null,
+        "depth": 0,
+        "nodeType": "root",
+        "selectable": false,
+        "isLeaf": false,
+        "order": 10,
+        "labels": {
+          "en": "Tutoring & Education",
+          "ar": "التعليم والدروس"
+        },
+        "childCount": 6,
+        "childKeys": [
+          "tutoring-education.tutoring",
+          "tutoring-education.exam-prep",
+          "tutoring-education.language-learning",
+          "tutoring-education.programming-tutoring",
+          "tutoring-education.academic-help",
+          "tutoring-education.career-guidance"
+        ],
+        "breadcrumbKeys": [
+          "tutoring-education"
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "shop": {
+      "nodeCount": 134,
+      "rootCount": 5,
+      "groupCount": 28,
+      "selectableLeafCount": 101,
+      "maximumDepth": 2,
+      "rootKeys": [
+        "electronics",
+        "home-living",
+        "fashion",
+        "books-stationery",
+        "sports-outdoors"
+      ]
+    },
+    "services": {
+      "nodeCount": 78,
+      "rootCount": 10,
+      "groupCount": 0,
+      "selectableLeafCount": 68,
+      "maximumDepth": 1,
+      "rootKeys": [
+        "graphics-design",
+        "digital-marketing",
+        "writing-translation",
+        "video-animation",
+        "music-audio",
+        "programming-tech",
+        "data",
+        "business",
+        "lifestyle",
+        "tutoring-education"
+      ]
+    }
+  }
+}

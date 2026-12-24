@@ -1,0 +1,198 @@
+{
+  "schema": "service-vocabulary-b2b-composition-authority/v1",
+  "release": {
+    "id": "service-vocabulary-b2b-composition-authority-manifest-2026-08-09",
+    "version": "0.2.0-candidate.1",
+    "status": "candidate",
+    "generatedAt": "2026-08-09",
+    "timezone": "Asia/Riyadh",
+    "semanticSkillCurationStatus": "incomplete",
+    "ownerApproved": false,
+    "runtimeActive": false,
+    "publishReady": false
+  },
+  "compositionOrder": [
+    "base-vocabulary",
+    "technical",
+    "w1-creative",
+    "w2-business-marketing",
+    "w3-software-data",
+    "w4-writing-education-local"
+  ],
+  "pinnedAuthorities": {
+    "structureCandidate": {
+      "id": "service-taxonomy-vnext-structure-candidate-2026-08-06-2",
+      "sha256": "f2a16c44dc8307c79e063d789ce16f8d98b1769e41e3a581e96c8ca23baeb6b6",
+      "role": "structure"
+    },
+    "baseVocabulary": {
+      "id": "service-vocabularies-vnext-curation-candidate-2026-08-06-2",
+      "sha256": "ba7a3ba9e784de386b79157851b4585a5c91e29a2d21935289634efd62ad8b61",
+      "role": "base-vocabulary"
+    },
+    "baseMigration": {
+      "id": "service-vocabulary-source-migration-candidate-2026-08-06-2",
+      "sha256": "5bbd35a90ce22699d8a49e5638383e5175fdb55598d80b300e5069364e0be25a",
+      "role": "base-migration"
+    },
+    "technicalCandidate": {
+      "id": "service-vocabulary-domain-curation-wave1-technical-candidate-2026-08-07-3",
+      "sha256": "d7eeda5840412950cb0996487bb73e199dd4161ff9c514a3de3ab42c0878c311",
+      "role": "technical-candidate"
+    },
+    "technicalRegistry": {
+      "id": "b2a2-wave1-technical-explicit-decision-registry-2026-08-07",
+      "sha256": "c456008d4fe9691a64d4adabe4496b07bac0edc7175b4a79ef683dc7bd9f1b6f",
+      "role": "technical-registry"
+    },
+    "technicalSeal": {
+      "id": "b2a2-wave1-technical-curation-seal-manifest-2026-08-07",
+      "sha256": "9fbbf93ac1607ec00516366950ec6daca358b8e60b72949e0c22e9f762a0f5f3",
+      "role": "technical-seal"
+    },
+    "w1Candidate": {
+      "id": "service-vocabulary-domain-curation-wave1-creative-candidate-2026-08-08-2",
+      "sha256": "5cba3fddac6730422303a14be1bc33371d9970f1d4470d1365bad493f05bcfa3",
+      "role": "w1-candidate"
+    },
+    "w1Registry": {
+      "id": "b2a3-wave1-creative-explicit-decision-registry-2026-08-08-2",
+      "sha256": "aba7a995657f7e573d3522ae61861babff495b1cf56abed4bfc49ff11f20b6b1",
+      "role": "w1-registry"
+    },
+    "w2Candidate": {
+      "id": "service-vocabulary-domain-curation-wave2-business-marketing-candidate-2026-08-08-2",
+      "sha256": "1b5a542543af978d454115be5f2b4a33945f4b9e709b7a2271b8374c92ea8af2",
+      "role": "w2-candidate"
+    },
+    "w2Registry": {
+      "id": "b2a3-wave2-business-marketing-explicit-decision-registry-2026-08-08-2",
+      "sha256": "1e15905d6acf3a83e31e86f7f71cf20ecdcea7a50d4acaa9e13fec9252420977",
+      "role": "w2-registry"
+    },
+    "w3Candidate": {
+      "id": "service-vocabulary-domain-curation-wave3-software-data-candidate-2026-08-08-3",
+      "sha256": "73a8f748fed6c62592c953dcec1b9a0ae204f8bd3587445449d3984db19e3a83",
+      "role": "w3-candidate"
+    },
+    "w3Registry": {
+      "id": "b2a3-wave3-software-data-explicit-decision-registry-2026-08-08-3",
+      "sha256": "a8c4adb31929080c4b430c9eaf0b39cdb12c32334a3ceedb771c967e7821ef32",
+      "role": "w3-registry"
+    },
+    "w4Candidate": {
+      "id": "service-vocabulary-domain-curation-wave4-writing-education-local-candidate-2026-08-09-2",
+      "sha256": "67bb196a53e642ae4d3f1770bd0680919bb2c303748c73f14113ef063253d6d0",
+      "role": "w4-candidate"
+    },
+    "w4Registry": {
+      "id": "b2a3-wave4-writing-education-local-explicit-decision-registry-2026-08-09-2",
+      "sha256": "d316ca95ef9a5657e0b5bd339e15fc95ec7ca5798623b0c88ee2164a526d8e51",
+      "role": "w4-registry"
+    }
+  },
+  "outputs": {
+    "vocabularyCandidate": {
+      "id": "service-vocabularies-vnext-semantic-candidate-2026-08-09",
+      "version": "0.2.0-candidate.1",
+      "sha256": "64abe8ef5024e0d0ae56f7f2a81a00abe5b5e4541cb18b6e78b9a84d301386c1"
+    },
+    "migrationCandidate": {
+      "id": "service-vocabulary-source-migration-vnext-semantic-candidate-2026-08-09",
+      "version": "0.2.0-candidate.1",
+      "sha256": "68241de14fdb2e41e32323a01095ca9e3b910e4533ded85055e0a9fd69ad07d6"
+    }
+  },
+  "summary": {
+    "sourceTotal": 700,
+    "resolvedSourceCount": 635,
+    "deferredSourceCount": 65,
+    "baseRegistryCounts": {
+      "skills": 50,
+      "toolsSoftware": 43,
+      "platforms": 23,
+      "frameworksSdks": 23,
+      "programmingLanguages": 19,
+      "naturalLanguages": 15,
+      "specializations": 24,
+      "industries": 16,
+      "deliverables": 37,
+      "deliveryModes": 6,
+      "engagementModels": 8,
+      "providerEvidenceTypes": 9
+    },
+    "finalRegistryCounts": {
+      "skills": 278,
+      "toolsSoftware": 126,
+      "platforms": 53,
+      "frameworksSdks": 55,
+      "programmingLanguages": 23,
+      "naturalLanguages": 15,
+      "specializations": 35,
+      "industries": 16,
+      "deliverables": 109,
+      "deliveryModes": 6,
+      "engagementModels": 8,
+      "providerEvidenceTypes": 9
+    },
+    "finalTargetTotal": 733,
+    "finalActiveTargetTotal": 732,
+    "technicalDelta": {
+      "add": 149,
+      "amend": 0,
+      "deprecate": 0
+    },
+    "w1Delta": {
+      "add": 82,
+      "amend": 8,
+      "deprecate": 1
+    },
+    "w2Delta": {
+      "add": 84,
+      "amend": 0,
+      "deprecate": 0
+    },
+    "w3Delta": {
+      "add": 73,
+      "amend": 0,
+      "deprecate": 0
+    },
+    "w4Delta": {
+      "add": 72,
+      "amend": 0,
+      "deprecate": 0
+    },
+    "baseRelationshipCount": 8,
+    "waveRelationshipCount": 85,
+    "relationshipRetirementCount": 1,
+    "finalActiveRelationshipCount": 92,
+    "relationshipConflictCount": 0,
+    "subtitlingAddCount": 1,
+    "subtitlingOwner": "service-vocabulary-domain-curation-wave1-creative-candidate-2026-08-08-2",
+    "finalMergeCount": 11,
+    "finalMergeSourceIds": [
+      "skill_automation-testing",
+      "skill_brand-style-guide",
+      "skill_corporate-events",
+      "skill_data-pipeline",
+      "skill_data-pipelines",
+      "skill_jupyter-notebook",
+      "skill_maya",
+      "skill_resume-writing",
+      "skill_sfx",
+      "skill_sound-effects",
+      "skill_test-automation"
+    ],
+    "nativeReviewRequiredCount": 733,
+    "deferredByWave": [
+      4,
+      4,
+      0,
+      25,
+      32
+    ],
+    "ownerApproved": false,
+    "runtimeActive": false,
+    "publishReady": false
+  }
+}

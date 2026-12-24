@@ -1,0 +1,3555 @@
+{
+  "schema": "b2a2-wave1-technical-explicit-decision-registry/v1",
+  "id": "b2a2-wave1-technical-explicit-decision-registry-2026-08-07",
+  "runId": "2026-08-07_1717",
+  "generatedAt": "2026-08-07",
+  "timezone": "Asia/Riyadh",
+  "sourceSkillCount": 222,
+  "sourceScopeDigestSha256": "27b771a2ae5998fa5ab313d4a24578d28631e6d90ca1c3613c4217c8e3ccbf1b",
+  "decisions": [
+    {
+      "sourceSkillId": "skill_3ds-max",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.3ds-max"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places 3ds Max in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.autodesk.com/products/3ds-max/overview",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_ableton-live",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.ableton-live"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Ableton Live in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.ableton.com/en/live/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_acf",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.acf"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places ACF in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.advancedcustomfields.com/resources/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-after-effects",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-after-effects"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.adobe-after-effects",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-animate",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-animate"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Adobe Animate in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.adobe.com/products/animate.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-audition",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-audition"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Adobe Audition in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.adobe.com/products/audition.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-illustrator",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-illustrator"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.adobe-illustrator",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-indesign",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-indesign"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Adobe InDesign in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.adobe.com/products/indesign.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-lightroom",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-lightroom"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Adobe Lightroom in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.adobe.com/products/photoshop-lightroom.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-photoshop",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-photoshop"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.adobe-photoshop",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-premiere-pro",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-premiere-pro"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.adobe-premiere-pro",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_adobe-xd",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.adobe-xd"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Adobe XD in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://helpx.adobe.com/xd/user-guide.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_affinity-designer",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.affinity-designer"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Affinity Designer in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://affinity.serif.com/en-us/designer/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_ahrefs",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.ahrefs"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Ahrefs in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://ahrefs.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_airflow",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.airflow"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Airflow in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://airflow.apache.org/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_amplitude",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.amplitude"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Amplitude in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://amplitude.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_angular",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.angular"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.angular",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_ansible",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.ansible"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.ansible",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_asana",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.asana"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Asana in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.asana.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_asp-net",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.asp-net"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places ASP.NET in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://dotnet.microsoft.com/en-us/apps/aspnet",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_asp-net-core",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.aspnet-core"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.aspnet-core",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_astro",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.astro"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Astro in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.astro.build/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_audacity",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.audacity"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Audacity in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.audacityteam.org/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_auth0",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.auth0"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Auth0 is an identity-as-a-service platform; official docs confirm hosted authentication/authorization product identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://auth0.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_autodesk-maya",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.autodesk-maya"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Autodesk Maya in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.autodesk.com/products/maya/overview",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_aws",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.aws"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "CANDIDATE1_ADD_CONFIRMED",
+      "rationale": "Semantic product review places AWS in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://aws.amazon.com/documentation/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_azure",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.azure"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "CANDIDATE1_ADD_CONFIRMED",
+      "rationale": "Semantic product review places Azure in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/azure/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_azure-data-factory",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.azure-data-factory"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Azure Data Factory in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/azure/data-factory/introduction",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_bcrypt",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.bcrypt"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Bcrypt in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.npmjs.com/package/bcrypt",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_bigcommerce",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.bigcommerce"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places BigCommerce in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.bigcommerce.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_bigquery",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.bigquery"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "BigQuery is Google Cloud serverless data warehouse platform; official docs confirm platform product identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://cloud.google.com/bigquery/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_blender",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.blender"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.blender",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_bootstrap",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.bootstrap"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Bootstrap is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_bootstrap",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_c-plus-plus",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.cpp"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.cpp",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_c-sharp",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.csharp"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.csharp",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_canva",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.canva"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.canva",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_capcut",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.capcut"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places CapCut in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.capcut.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_chakra-ui",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.chakra-ui"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Chakra UI is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_chakra-ui",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cinema-4d",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.cinema-4d"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.cinema-4d",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_clip-studio-paint",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.clip-studio-paint"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Clip Studio Paint in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.clipstudio.net/en/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cloudflare",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.cloudflare"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 platform.cloudflare",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cloudflare-r2",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.cloudflare-r2"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Cloudflare R2 in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.cloudflare.com/r2/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cloudflare-waf",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.cloudflare-waf"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Cloudflare WAF in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.cloudflare.com/waf/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cloudflare-workers",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.cloudflare-workers"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Cloudflare Workers is a serverless edge compute platform; official developer docs confirm platform product identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.cloudflare.com/workers/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_css",
+      "decisionStatus": "DEFERRED_EDITORIAL",
+      "proposedAction": "REVIEW_REQUIRED",
+      "targetIds": [],
+      "targetRegistry": null,
+      "confidence": "EDITORIAL_REVIEW_REQUIRED",
+      "reasonCode": "MARKUP_LANGUAGE_REGISTRY_POLICY",
+      "rationale": "CSS is a style-sheet language (w3.org/TR/CSS). It is distinct from HTML and from programming-language identities; defer pending B2B layer policy rather than retain candidate.1 combined html-css mapping.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.w3.org/TR/CSS/",
+      "curationEvidenceClassification": "editorial-defer",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_cypress",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.cypress"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Cypress in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.cypress.io/guides/overview/why-cypress",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_d3-js",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.d3-js"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "D3.js is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_d3-js",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_dart",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.dart"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.dart",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_davinci-resolve",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.davinci-resolve"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.davinci-resolve",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_dax",
+      "decisionStatus": "DEFERRED_EDITORIAL",
+      "proposedAction": "REVIEW_REQUIRED",
+      "targetIds": [],
+      "targetRegistry": null,
+      "confidence": "EDITORIAL_REVIEW_REQUIRED",
+      "reasonCode": "ANALYTICS_EXPRESSION_LANGUAGE_AMBIGUITY",
+      "rationale": "DAX spans Power BI analytics expressions and SQL-like semantics; defer until owner confirms programming-language vs specialization treatment.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1316_agent-d-programming-languages-adversarial.md",
+      "curationEvidenceClassification": "editorial-defer",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_dbt",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.dbt"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places dbt in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.getdbt.com/docs/intro",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_descript",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.descript"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Descript in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.descript.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_django",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.django"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.django",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_docker",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.docker"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.docker.com/",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_docker-compose",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.docker-compose"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Docker Compose in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.docker.com/compose/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_elementor",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.elementor"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Elementor in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://elementor.com/help/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_elk-stack",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.elk-stack"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places ELK Stack in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.elastic.co/guide/en/elastic-stack/current/index.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_eslint",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.eslint"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places ESLint in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://eslint.org/docs/latest/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_excel",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.excel"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "CANDIDATE1_ADD_CONFIRMED",
+      "rationale": "Semantic product review places Excel in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.microsoft.com/en-us/excel",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_excel-vba",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.excel-vba"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "Excel VBA is a domain-specific scripting language for Microsoft Excel automation.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/office/vba/",
+      "curationEvidenceClassification": "domain-scripting-language",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_expo",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.expo"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.expo",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_express-js",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.express-js"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Express.js in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://expressjs.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_fastapi",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.fastapi"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.fastapi",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_figma",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.figma"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.figma",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_final-cut-pro",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.final-cut-pro"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.final-cut-pro",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_firebase",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.firebase"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Firebase is Google app development platform (BaaS); official docs confirm platform ecosystem identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://firebase.google.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_firebase-auth",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.firebase-auth"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Firebase Auth in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://firebase.google.com/docs/auth",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_fl-studio",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.fl-studio"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places FL Studio in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.image-line.com/fl-studio-learning",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_flask",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.flask"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Flask in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://flask.palletsprojects.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_flutter",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.flutter"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.flutter",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_formik",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.formik"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Formik is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_formik",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_framer",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.framer"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Framer in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.framer.com/developers/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_freshdesk",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.freshdesk"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Freshdesk in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.freshdesk.com/api/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_gatsby",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.gatsby"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Gatsby in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.gatsbyjs.com/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_github-actions",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.github-actions"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places GitHub Actions in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.github.com/en/actions",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_gitlab-ci",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.gitlab-ci"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places GitLab CI in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.gitlab.com/ee/ci/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_go",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.go"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.go",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-ads",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.google-ads"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Ads in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/google-ads/api/docs/start",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-analytics-4",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-analytics-4"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Analytics 4 in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/analytics/devguides/collection/ga4",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-cloud",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.google-cloud"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 platform.google-cloud",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-merchant-center",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-merchant-center"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Merchant Center in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.google.com/merchants/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-search-console",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-search-console"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Search Console in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/search/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-sheets",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-sheets"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.google-sheets",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-shopping",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.google-shopping"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Shopping in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/merchant/api/guides/quickstart",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-slides",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-slides"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Slides in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.google.com/docs/topic/9054603",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_google-tag-manager",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.google-tag-manager"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Google Tag Manager in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/tag-platform/tag-manager",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_grafana",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.grafana"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Grafana in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://grafana.com/docs/grafana/latest/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_grammarly",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.grammarly"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Grammarly in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.grammarly.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_html",
+      "decisionStatus": "DEFERRED_EDITORIAL",
+      "proposedAction": "REVIEW_REQUIRED",
+      "targetIds": [],
+      "targetRegistry": null,
+      "confidence": "EDITORIAL_REVIEW_REQUIRED",
+      "reasonCode": "MARKUP_LANGUAGE_REGISTRY_POLICY",
+      "rationale": "HTML is a markup language (whatwg.org/html), not a general-purpose programming language. Mapping to programmingLanguages or a combined html-css identity is not substantiated; defer pending B2B layer policy.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://html.spec.whatwg.org/",
+      "curationEvidenceClassification": "editorial-defer",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_hubspot",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.hubspot"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places HubSpot in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.hubspot.com/docs/api/overview",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_inkscape",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.inkscape"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Inkscape in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://inkscape.org/doc/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_ionic",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.ionic"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Ionic in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://ionicframework.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_java",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.java"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.java",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_javascript",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.javascript"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.javascript",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jenkins",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.jenkins"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Jenkins in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.jenkins.io/doc/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jest",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.jest"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Jest in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://jestjs.io/docs/getting-started",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jetpack-compose",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.jetpack-compose"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.jetpack-compose",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jira",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.jira"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.jira",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jmeter",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.jmeter"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places JMeter in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://jmeter.apache.org/usermanual/index.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jupyter",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.jupyter"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Jupyter in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://jupyter.org/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_jupyter-notebook",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MERGE",
+      "targetIds": [
+        "tool.jupyter"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "MEDIUM",
+      "reasonCode": "PRODUCT_SURFACE_MERGE",
+      "rationale": "Jupyter Notebook is the notebook interface of the Jupyter project (jupyter.org); merge under canonical Jupyter tool identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://jupyter.org/",
+      "curationEvidenceClassification": "alias-or-product-surface-merge",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_k6",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.k6"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places k6 in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://grafana.com/docs/k6/latest/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_kafka",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.kafka"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Kafka in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://kafka.apache.org/documentation/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_keynote",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.keynote"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Keynote in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.apple.com/keynote",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_klaviyo",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.klaviyo"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Klaviyo in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.klaviyo.com/en/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_kotlin",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.kotlin"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.kotlin",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_kotlin-multiplatform",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.kotlin-multiplatform"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Kotlin Multiplatform in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://kotlinlang.org/docs/multiplatform.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_kubernetes",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.kubernetes"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://kubernetes.io/docs/home/",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_laravel",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.laravel"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.laravel",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_lets-encrypt",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.lets-encrypt"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Let's Encrypt in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://letsencrypt.org/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_logic-pro",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.logic-pro"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Logic Pro in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.apple.com/logic-pro",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_looker-studio",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.looker-studio"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.looker-studio",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_magento",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.magento"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Magento in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.adobe.com/commerce/php/coding-standards/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_mailchimp",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.mailchimp"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.mailchimp",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_markdown",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.markdown"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "Markdown is a lightweight markup notation; programmingLanguages is the closest existing layer with unresolved editorial fit.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-d-languages-adversarial-matrix.json#skill_markdown",
+      "curationEvidenceClassification": "markup-notation-language",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_material-ui",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.material-ui"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Material UI is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_material-ui",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_matplotlib",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.matplotlib"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Matplotlib is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://matplotlib.org/stable/users/index.html",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_maya",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MERGE",
+      "targetIds": [
+        "tool.autodesk-maya"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "ALIAS_CANONICALIZATION",
+      "rationale": "Legacy Maya and Autodesk Maya are reciprocal aliases for the same Autodesk 3D animation product; merge into canonical tool.autodesk-maya.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.autodesk-maya",
+      "curationEvidenceClassification": "alias-or-product-surface-merge",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_meta-ads",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.meta-ads"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Meta Ads in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.facebook.com/docs/marketing-api/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_mixpanel",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.mixpanel"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Mixpanel in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.mixpanel.com/reference/overview",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_mongodb",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.mongodb"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "MongoDB is database server software selected by providers, not a hosting platform ecosystem.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.mongodb.com/docs/",
+      "curationEvidenceClassification": "database-engine-software",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_mongoose",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.mongoose"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Mongoose is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://mongoosejs.com/docs/",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_mysql",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.mysql"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "MySQL is a relational database management system product, not a platform ecosystem.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://dev.mysql.com/doc/",
+      "curationEvidenceClassification": "database-engine-software",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_nestjs",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.nestjs"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.nestjs",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_next-js",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.nextjs"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.nextjs",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_nextauth",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.nextauth"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places NextAuth in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://next-auth.js.org/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_nginx",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.nginx"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Nginx in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://nginx.org/en/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_node-js",
+      "decisionStatus": "DEFERRED_EDITORIAL",
+      "proposedAction": "REVIEW_REQUIRED",
+      "targetIds": [],
+      "targetRegistry": null,
+      "confidence": "EDITORIAL_REVIEW_REQUIRED",
+      "reasonCode": "RUNTIME_REGISTRY_POLICY_UNAVAILABLE",
+      "rationale": "Node.js is a JavaScript runtime environment (nodejs.org). The twelve-layer registry has no runtime layer; frameworksSdks, platforms, and toolsSoftware are all semantically inaccurate, so the record remains deferred pending B2B registry policy.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://nodejs.org/en/about",
+      "curationEvidenceClassification": "editorial-defer",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_notion",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.notion"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.notion",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_numpy",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.numpy"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "NumPy is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://numpy.org/doc/",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_nuxt",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.nuxt"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Nuxt in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://nuxt.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_pandas",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.pandas"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.pandas",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_php",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.php"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.php",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_playwright",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.playwright"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Playwright in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://playwright.dev/docs/intro",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_postgresql",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.postgresql"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "PostgreSQL is an object-relational database system product, not a platform ecosystem.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.postgresql.org/docs/",
+      "curationEvidenceClassification": "database-engine-software",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_postman",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.postman"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Postman in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learning.postman.com/docs/introduction/overview/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_power-bi",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.power-bi"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.power-bi",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_power-pivot",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.power-pivot"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Power Pivot in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-power-pivot-overview",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_power-query",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.power-query"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Power Query in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/power-query/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_powerpoint",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.powerpoint"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "CANDIDATE1_ADD_CONFIRMED",
+      "rationale": "Semantic product review places PowerPoint in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://support.microsoft.com/en-us/powerpoint",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_prettier",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.prettier"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Prettier in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://prettier.io/docs/en/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_prisma",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.prisma"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Prisma is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.prisma.io/docs",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_pro-tools",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.pro-tools"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.pro-tools",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_procreate",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.procreate"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Procreate in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://procreate.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_prometheus",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.prometheus"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Prometheus in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://prometheus.io/docs/introduction/overview/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_python",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.python"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.python",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_pytorch",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.pytorch"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.pytorch",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_quickbooks",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.quickbooks"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.quickbooks",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_r",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.r"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.r",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_rabbitmq",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.rabbitmq"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places RabbitMQ in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.rabbitmq.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_react",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.react"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.react",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_react-hook-form",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.react-hook-form"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "React Hook Form is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_react-hook-form",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_react-native",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.react-native"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.react-native",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_react-query",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.react-query"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "React Query is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_react-query",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_reaper",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.reaper"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.reaper",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_redis",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.redis"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "Redis is in-memory data store software; legacy platform typing does not match product semantics.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://redis.io/docs/",
+      "curationEvidenceClassification": "database-engine-software",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_redux",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.redux"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Redux is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_redux",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_remix",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.remix"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Remix in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://remix.run/docs/en/main",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_resend",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.resend"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Resend in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://resend.com/docs/introduction",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_ruby-on-rails",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.ruby-on-rails"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Ruby on Rails in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://guides.rubyonrails.org/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_rust",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.rust"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.rust",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_sass",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.sass"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "Sass is a CSS preprocessor language dialect; programmingLanguages with native review required.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-d-languages-adversarial-matrix.json#skill_sass",
+      "curationEvidenceClassification": "stylesheet-preprocessor-language",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_scikit-learn",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.scikit-learn"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.scikit-learn",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_selenium",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.selenium"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Selenium in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.selenium.dev/documentation/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_semrush",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.semrush"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.semrush",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_sentry",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.sentry"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Sentry in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.sentry.io/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shadcn-ui",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.shadcn-ui"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "shadcn/ui is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_shadcn-ui",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shopify",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.shopify"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 platform.shopify",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shopify-admin-api",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.shopify-admin-api"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Shopify Admin API in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://shopify.dev/docs/api/admin",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shopify-hydrogen",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.shopify-hydrogen"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Shopify Hydrogen in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://shopify.dev/docs/custom-storefronts/hydrogen",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shopify-liquid",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.shopify-liquid"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_RECLASSIFICATION",
+      "rationale": "Shopify Liquid is a template language for Shopify themes.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://shopify.dev/docs/api/liquid",
+      "curationEvidenceClassification": "template-language",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_shopify-polaris",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.shopify-polaris"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Shopify Polaris in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://polaris.shopify.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_sketch",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.sketch"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Sketch in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.sketch.com/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_snapchat-ads",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.snapchat-ads"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Snapchat Ads in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.snap.com/api/marketing-api/Ads-API/introduction",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_snowflake",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.snowflake"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Snowflake is a cloud data platform; official documentation confirms platform product identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.snowflake.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_socket-io",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.socket-io"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Socket.IO is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://socket.io/docs/v4/",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_spark",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.spark"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Spark in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://spark.apache.org/docs/latest/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_spring-boot",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.spring-boot"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.spring-boot",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_spss",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.spss"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places SPSS in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.ibm.com/docs/en/spss-statistics",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_sql",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.sql"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.sql",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_stripe",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.stripe"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Stripe in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://stripe.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_stripe-api",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.stripe-api"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Stripe API in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://stripe.com/docs/api",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_stripe-checkout",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.stripe-checkout"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Stripe Checkout in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://stripe.com/docs/payments/checkout",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_stripe-elements",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.stripe-elements"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Stripe Elements in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://stripe.com/docs/payments/elements",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_substance-painter",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.substance-painter"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Substance Painter in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://helpx.adobe.com/substance-3d-painter/user-guide.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_supabase",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.supabase"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Supabase is an open-source backend-as-a-service platform; official docs confirm hosted platform product identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://supabase.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_svelte",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.svelte"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Svelte in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://svelte.dev/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_sveltekit",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.sveltekit"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places SvelteKit in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://svelte.dev/docs/kit",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_swagger",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.swagger"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Swagger in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://swagger.io/docs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_swagger-ui",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.swagger-ui"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Swagger UI in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://swagger.io/tools/swagger-ui/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_swift",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.swift"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.swift",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_swiftui",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.swiftui"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.swiftui",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_tableau",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.tableau"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.tableau",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_tailwind-css",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.tailwind-css"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Tailwind CSS is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_tailwind-css",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_tensorflow",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.tensorflow"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 framework.tensorflow",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_terraform",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.terraform"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.terraform",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_tiktok-ads",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.tiktok-ads"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places TikTok Ads in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://business-api.tiktok.com/portal/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_toon-boom-harmony",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.toon-boom-harmony"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Toon Boom Harmony in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.toonboom.com/products/harmony",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_trello",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.trello"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Trello in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.atlassian.com/cloud/trello/rest/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_trpc",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.trpc"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "tRPC is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://trpc.io/docs",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_twilio",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.twilio"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Twilio in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://www.twilio.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_typescript",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "programming-language.typescript"
+      ],
+      "targetRegistry": "programmingLanguages",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 programming-language.typescript",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_vercel",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.vercel"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Vercel is a frontend cloud/deployment platform; official docs confirm platform ecosystem identity.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://vercel.com/docs",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_vite",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.vite"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Vite in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://vite.dev/guide/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_vitest",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.vitest"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Vitest in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://vitest.dev/guide/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_vue-js",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.vue-js"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Vue.js in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://vuejs.org/guide/introduction.html",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_webpack",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.webpack"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Webpack in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://webpack.js.org/concepts/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_whatsapp-api",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.whatsapp-api"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places WhatsApp API in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.facebook.com/docs/whatsapp",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_woocommerce",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.woocommerce"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places WooCommerce in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://woocommerce.com/documentation/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_wordpress",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.wordpress"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 platform.wordpress",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_wp-rocket",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.wp-rocket"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places WP Rocket in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://docs.wp-rocket.me/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_x-twitter-marketing",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.x-twitter-marketing"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places X (Twitter) Marketing in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.x.com/en/docs/twitter-ads-api",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_xamarin",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.xamarin"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Xamarin in frameworksSdks based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://learn.microsoft.com/en-us/xamarin/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_xero",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.xero"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Xero in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.xero.com/documentation/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_yoast-seo",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.yoast-seo"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Yoast SEO in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developer.yoast.com/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_youtube-ads",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.youtube-ads"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places YouTube Ads in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/google-ads/api/docs/start",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_youtube-marketing",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.youtube-marketing"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places YouTube Marketing in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.google.com/youtube/v3",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_zapier",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.zapier"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Zapier in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://platform.zapier.com/docs",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_zendesk",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.zendesk"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "BASE_TARGET_CONFIRMED",
+      "rationale": "Base vocabulary candidate.2 MAP target independently confirmed; exact product identity and registry match migration authority.",
+      "evidenceKind": "REPOSITORY_EXACT",
+      "evidenceReference": "service-vocabularies-vnext-curation-candidate-2026-08-06-2 tool.zendesk",
+      "curationEvidenceClassification": "base-target-confirmed",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_zod",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "framework.zod"
+      ],
+      "targetRegistry": "frameworksSdks",
+      "confidence": "MEDIUM",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Zod is a development library/SDK surface; frameworksSdks is more accurate than legacy tool typing.",
+      "evidenceKind": "EDITORIAL_JUDGMENT",
+      "evidenceReference": "docs/agent-runs/2026-08-07_1401_agent-c-framework-sdk-runtime-curation.md#skill_zod",
+      "curationEvidenceClassification": "library-sdk-reclassification",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_zoom-api",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "platform.zoom-api"
+      ],
+      "targetRegistry": "platforms",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Zoom API in platforms based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://developers.zoom.us/docs/api/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    },
+    {
+      "sourceSkillId": "skill_zustand",
+      "decisionStatus": "RESOLVED_CANDIDATE",
+      "proposedAction": "MAP",
+      "targetIds": [
+        "tool.zustand"
+      ],
+      "targetRegistry": "toolsSoftware",
+      "confidence": "HIGH",
+      "reasonCode": "SEMANTIC_ADD_REVIEWED",
+      "rationale": "Semantic product review places Zustand in toolsSoftware based on product function, not legacy source type alone.",
+      "evidenceKind": "OFFICIAL_SOURCE",
+      "evidenceReference": "https://zustand.docs.pmnd.rs/",
+      "curationEvidenceClassification": "explicit-evidence-review",
+      "nativeReviewRequired": true
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+JNBK PROVIDER AGREEMENT
+
+Agreement Key: PROVIDER_AGREEMENT
+Version: 1.0.0
+
+Operator: Fahad Adeeb albassam
+E-store: JNBK.sa
+Legal Contact: contact@jnbk.sa
+Complaints and Support: support@jnbk.sa
+National Address Short Code: XXXX0000, Kingdom of Saudi Arabia
+
+1. Parties and Scope
+
+This Provider Agreement is between Fahad Adeeb albassam, operator of JNBK.sa ("JNBK"), and the individual or business using JNBK as a Service Provider ("Provider").
+
+This Agreement governs the Provider's Provider profile, private Service drafts, published Services, managed Service Engagements, and related use of JNBK.
+
+A "Client" is a user who seeks or purchases a Service.
+
+A "Service Engagement" is a managed transaction created through an authoritative JNBK Checkout or another transaction process expressly authorized by JNBK.
+
+A feature that is not enabled by JNBK does not become available merely because this Agreement describes the rules that will apply if that feature is later offered.
+
+2. Provider Eligibility and Legal Capacity
+
+As a JNBK product requirement, an individual Provider must be at least eighteen Gregorian years old and must have the legal capacity required by applicable law.
+
+This eighteen-Gregorian-year requirement is a JNBK eligibility rule and is not a statement that Saudi statutory majority is measured in Gregorian years.
+
+A person acting for a business or another person must have sufficient authority to bind that business or person.
+
+The Provider must not offer or perform a Service where the Provider lacks any licence, authorization, qualification, approval, insurance, supervision, or legal capacity required for that Service.
+
+3. Independent Provider Relationship
+
+The Provider supplies Services independently.
+
+Using JNBK alone does not create an employment, agency, partnership, franchise, joint venture, or authorized-representative relationship between JNBK and the Provider.
+
+Nothing in this Agreement determines a legal characterization contrary to the actual relationship or applicable Saudi law.
+
+4. Account and Profile Accuracy
+
+The Provider must provide and maintain accurate, current, and non-misleading account and profile information.
+
+The Provider must not impersonate another person or business, create deceptive duplicate profiles, conceal a material restriction, or knowingly provide false information.
+
+JNBK may require correction, clarification, re-verification, or supporting evidence when reasonably necessary.
+
+5. Phone Verification
+
+JNBK may require verification of the phone associated with the Provider's JNBK account.
+
+Phone verification demonstrates control of the challenged phone at the time of verification.
+
+Phone verification does not by itself constitute civil-identity verification, KYC, address verification, professional-licence verification, or proof of professional competence.
+
+6. Provider-Submitted Credentials
+
+Education, certifications, licences, work history, experience, and similar credentials entered by the Provider are Provider-submitted representations.
+
+Unless a separate active JNBK verification record expressly states otherwise, those credentials are not verified by JNBK.
+
+The Provider is responsible for the truthfulness, validity, continued status, and lawful display of those credentials.
+
+7. JNBK Verified Provider
+
+Where JNBK offers a Verified Provider program, JNBK may review specified evidence and display a badge whose meaning is limited to the evidence actually reviewed.
+
+Payment does not guarantee approval.
+
+A JNBK verification badge does not by itself certify overall skill, quality, safety, professional competence, regulatory eligibility, or successful future performance.
+
+The scope, evidence, validity, renewal, expiry, suspension, revocation, and applicable fee of a verification program are governed by the current verification terms presented for that program.
+
+8. Service Drafts
+
+An eligible Provider may create private Service drafts using the categories, Service types, metadata, packages, prices, and other governed inputs that JNBK makes available.
+
+A private draft is not public and does not create a Client contract, payment entitlement, settlement entitlement, or publication right.
+
+JNBK may require a draft to be updated where an applicable taxonomy, schema, policy, or other governing authority changes.
+
+9. Service Publication Eligibility
+
+Accepting this Agreement does not by itself:
+
+activate the Provider;
+grant service.publish;
+make the Provider profile public; or
+publish a Service.
+
+Publication remains subject to separate server-authoritative requirements, including applicable account state, Provider state, capability, phone readiness, agreement readiness, category availability, restrictions, Service completeness, Provider limits, and other applicable publication controls.
+
+10. Service Description Accuracy
+
+The Provider must describe each Service clearly, accurately, and without misleading statements.
+
+The description must identify material matters relevant to the Service, including its scope, exclusions, deliverables, price, expected delivery time, revision allowance, Client dependencies, and material limitations.
+
+The Provider must not promise outcomes that cannot reasonably be substantiated or misrepresent any professional, technical, commercial, regulated, or other capability.
+
+11. Service Modes
+
+Where enabled by JNBK, Services may use approved modes including fixed-price Services, packages, extras, and custom offers.
+
+Fixed-unit pricing and other separately phased modes apply only when JNBK has commercially and technically enabled them.
+
+The binding Service mode, package, quantity, extras, scope, price, delivery terms, revision allowance, and other transaction-specific terms are those preserved in the applicable Service Engagement snapshot.
+
+12. Pricing and Fee Schedule
+
+The Provider sets Service prices within JNBK's current pricing rules.
+
+JNBK may charge platform fees or other disclosed charges under a separately versioned Fee Schedule.
+
+Before a Provider first publishes a Service or issues a custom offer for which a Fee Schedule applies, the Provider must be presented with and accept the applicable current Fee Schedule through the authoritative JNBK process.
+
+A material fee change requires the acceptance or transaction commitment required by the applicable current policy before new affected publications, offers, or Service Engagements.
+
+An existing Service Engagement retains the fee-policy terms preserved in its transaction snapshot and is not retroactively rewritten by a later fee change.
+
+13. Prohibited and Restricted Services
+
+The Provider must comply with JNBK's current Prohibited and Restricted Services Policy where that policy applies.
+
+A category appearing in JNBK's taxonomy does not mean that the category is enabled for publication.
+
+JNBK may prohibit, restrict, pause, or remove Services involving unlawful activity, fraud, abuse, exploitation, unsafe conduct, unauthorized regulated activity, infringement, deceptive conduct, or other risk prohibited by applicable law or an applicable JNBK policy.
+
+14. Regulated Services
+
+The Provider must obtain and maintain every licence, authorization, registration, qualification, insurance, supervision, or other approval legally required for a regulated Service.
+
+The Provider must not use a regulated professional title or perform a restricted activity without lawful authority.
+
+JNBK may keep a category unavailable, require evidence, restrict public wording, or suspend publication while eligibility is not established.
+
+15. Deliverable Intellectual Property
+
+Unless the applicable Service Engagement expressly provides otherwise:
+
+a. The Provider retains ownership of the Provider's pre-existing materials, reusable libraries, tools, templates, methods, know-how, generic components, and third-party materials.
+
+b. After full payment and acceptance, and subject to any later lawful rescission or refund outcome, the Client receives a non-exclusive, worldwide, royalty-free commercial licence to the final deliverable for the duration of the applicable economic rights, allowing lawful use, reproduction, modification, and distribution for the Client's purposes.
+
+c. The Client may permit reasonable use by its employees, contractors, customers, or successors where necessary for those lawful purposes.
+
+d. An individual Service or custom offer may instead expressly provide for assignment of specified transferable economic rights in an exclusively commissioned deliverable.
+
+e. Any assignment of economic rights must identify the rights transferred, their territorial scope, and their duration in the applicable transaction record or other written agreement.
+
+f. Pre-existing Provider materials and third-party materials remain excluded from an assignment unless expressly and lawfully included.
+
+g. Moral rights and third-party licence conditions remain unaffected to the extent required by applicable law.
+
+The applicable intellectual-property model must be presented before the Client commits to the Service Engagement and must be preserved in the transaction snapshot.
+
+16. Licence to JNBK for Provider Content
+
+The Provider grants JNBK a non-exclusive, worldwide, royalty-free, purpose-limited licence to Provider Content for the period reasonably required to operate, secure, document, and promote the relevant JNBK functionality.
+
+That licence permits JNBK, as reasonably necessary, to host, reproduce, technically format, create necessary thumbnails or technical derivatives, display, distribute through JNBK, translate for interface presentation, moderate, secure, back up, preserve as evidence, and promote public Provider profiles and public Services.
+
+JNBK may permit processors, hosting or CDN providers, and other service providers to exercise those rights only to the extent reasonably necessary to provide JNBK's services.
+
+This licence does not make JNBK the author or owner of Provider Content and does not grant JNBK a general right to sell Provider Content independently.
+
+Public-display and promotional use ends after lawful removal or termination, subject to reasonable technical wind-down, backups, transaction evidence, disputes, security evidence, legal holds, audit requirements, and other lawful retention.
+
+17. Portfolio and Uploaded Content
+
+The Provider may submit only content that the Provider owns or is authorized to use.
+
+Where governed uploads are available, JNBK may scan, quarantine, reject, restrict, remove, or preserve uploaded content under the applicable Upload Content Policy and applicable law.
+
+The existence of an object in storage does not mean that the object is safe, approved, public, or deliverable.
+
+18. Client Requirements
+
+The Provider must review Client requirements before performing the Service Engagement.
+
+The Provider should promptly identify any material omission, incompatibility, unlawful request, or work that falls outside the agreed scope.
+
+The Provider must not knowingly proceed with an unlawful request.
+
+19. JNBK-Managed Checkout
+
+Where managed Service Checkout is enabled, a JNBK Service Engagement is created only through the authoritative JNBK Checkout, an accepted JNBK custom offer, or another transaction operation expressly authorized by JNBK.
+
+A message, screenshot, browser return page, mobile deep link, external transfer, external receipt, or Client statement is not JNBK payment truth.
+
+20. Payment Confirmation
+
+JNBK determines managed payment status through authenticated payment-provider confirmation, inquiry, webhook, reconciliation, or another authoritative backend process approved by JNBK.
+
+Browser return pages and mobile deep links are user-experience mechanisms only.
+
+The Provider must not rely solely on a success-looking browser or mobile return screen as authorization to begin performance when JNBK's authoritative Service Engagement state does not permit performance.
+
+21. No Wallet, Stored Value, or Escrow Claim
+
+JNBK does not provide the Provider with a spendable user wallet, stored-value balance, or on-demand withdrawal balance.
+
+JNBK does not represent Provider proceeds as bank escrow.
+
+Amounts described as pending, on hold, eligible, processing, transferred, or similar are operational liability and settlement records and are not a spendable JNBK balance.
+
+22. Pending Provider Proceeds
+
+After a managed payment is authoritatively confirmed, JNBK may record the Provider's provisional proceeds as an internal pending liability.
+
+Pending proceeds remain subject to the applicable Service Engagement, fees, delivery and acceptance state, revisions, disputes, refunds, chargebacks, fraud or security controls, reconciliation, and settlement eligibility.
+
+No right to manual transfer arises before the applicable eligibility requirements are satisfied.
+
+23. Refund and Dispute Effects
+
+A valid refund, partial refund, chargeback, dispute decision, rescission, or other authorized adjustment may reduce, hold, reverse, or extinguish Provider proceeds to the extent permitted by the applicable transaction and applicable law.
+
+JNBK must represent refund and settlement actions through durable platform records rather than relying solely on informal communications.
+
+24. Settlement Eligibility and Manual Transfer
+
+Provider proceeds become eligible for settlement only after the requirements in the applicable Service Engagement, Settlement Agreement, and JNBK settlement policy have been satisfied.
+
+Eligibility may require, among other applicable conditions:
+
+authoritatively confirmed and reconciled payment;
+valid delivery or acceptance;
+expiry of the applicable review period;
+absence of an active refund or dispute;
+absence of an applicable chargeback, fraud, security, legal, or Admin hold; and
+a valid authorized settlement beneficiary.
+
+JNBK may manually transfer eligible proceeds and record the transfer reference, evidence, and reconciliation result.
+
+The Provider has no user-triggered withdrawal right.
+
+25. Settlement Beneficiary
+
+The Provider must provide accurate settlement-beneficiary information and must be authorized to use the nominated account.
+
+JNBK may require phone verification, recent step-up authentication, validation, review, a cooling period, security notification, or a settlement hold when a beneficiary is added or changed.
+
+A beneficiary declaration does not prevent JNBK from applying additional validation or security controls.
+
+26. Taxes
+
+The Provider is responsible for understanding and satisfying the Provider's own applicable tax, zakat, licensing, registration, invoicing, and reporting obligations.
+
+JNBK may issue ordinary receipts, commercial statements, or settlement statements where applicable.
+
+JNBK will not describe a document as a JNBK VAT tax invoice unless JNBK is lawfully registered for VAT and that document satisfies the applicable requirements.
+
+27. Delivery
+
+Where managed delivery is enabled, the Provider must submit delivery through JNBK's designated authoritative delivery workflow.
+
+Delivery must correspond to the contracted scope and applicable delivery format.
+
+The Provider must not falsely mark incomplete work as delivered or manipulate the authoritative delivery time or record.
+
+28. Revisions
+
+The Provider must honor the revision allowance recorded in the Service Engagement snapshot.
+
+Revision obligations remain within the agreed scope.
+
+Additional work outside that scope requires an authorized change, a new offer, or another valid JNBK transaction mechanism.
+
+29. Acceptance and Auto-Accept
+
+Under JNBK's initial managed Services policy, the Client has seventy-two hours after a valid delivery submission to:
+
+accept the delivery;
+request an allowed revision; or
+open a dispute.
+
+JNBK sends the applicable reminder twenty-four hours before the calculated deadline.
+
+If the Client takes no valid action before that deadline, JNBK may mark the delivery operationally accepted unless a revision request, dispute, or authorized hold prevents auto-accept.
+
+The calculated deadline and applicable policy version must be preserved in the Service Engagement record.
+
+Operational acceptance and auto-accept govern the JNBK Service Engagement and settlement workflow. They do not waive or extinguish any cancellation, refund, remedy, data-protection, or other right that applicable Saudi law makes mandatory or non-waivable.
+
+30. Disputes
+
+Either participant may open a dispute where the applicable Service Engagement Policy permits.
+
+A dispute may place Provider proceeds on hold.
+
+JNBK may request relevant responses, files, communications, transaction evidence, and technical evidence and may issue an outcome permitted by the applicable policy and applicable law.
+
+31. Evidence Preservation
+
+The Provider must not delete, fabricate, conceal, or materially alter authoritative evidence relating to Service scope, Client requirements, delivery, revisions, payment, dispute, refund, or settlement.
+
+JNBK may preserve relevant transaction and audit evidence in accordance with applicable retention policies, legal requirements, and lawful holds.
+
+32. Client Data, Confidentiality, and Privacy
+
+The Provider may process Client Personal Data and confidential information only to the extent reasonably necessary to perform the Service Engagement, comply with applicable law, or fulfil another lawful purpose disclosed to the relevant data subject.
+
+The Provider must apply reasonable safeguards, restrict unnecessary access, avoid unrelated marketing, avoid unauthorized disclosure, and delete or return information when there is no lawful reason to retain it.
+
+The Provider must promptly notify JNBK of suspected unauthorized access, disclosure, loss, compromise, or misuse involving JNBK or Client data where the incident may affect the Service Engagement or JNBK's obligations.
+
+This Agreement does not replace JNBK's Privacy Notice or any separate data-processing terms that may apply.
+
+33. Communication, External Work Tools, and Payment Bypass
+
+The Provider may use legitimate external work tools where permitted by the Service Engagement, including repositories, design tools, document-sharing systems, meeting tools, and deployment tools.
+
+Those tools do not replace:
+
+JNBK Checkout;
+JNBK payment truth;
+the authoritative JNBK Service Engagement; or
+authoritative delivery, revision, dispute, refund, or settlement records where JNBK provides those workflows.
+
+For a managed JNBK Service Engagement, the Provider must not solicit, request, accept, or redirect payment through cash, direct bank transfer, an external payment link, an external wallet, cryptocurrency, another marketplace, or another payment provider for the purpose of replacing or bypassing JNBK Checkout.
+
+A payment exception is valid only where JNBK expressly authorizes that exact case through an authoritative JNBK operation.
+
+34. Ratings and Reviews
+
+Where ratings or reviews are offered, they must relate to genuine eligible activity and comply with the applicable JNBK review rules.
+
+The Provider must not buy, fabricate, trade, coerce, manipulate, or retaliate in relation to reviews.
+
+JNBK may investigate and suppress review abuse.
+
+35. Enforcement and Restrictions
+
+JNBK may apply proportionate restrictions where reasonably necessary to address fraud, account compromise, unlawful or unsafe conduct, prohibited content, infringement, payment bypass, privacy or security risk, regulatory risk, valid reports, or material policy violations.
+
+A restriction may affect Provider activity, publication, public-profile visibility, a specific Service, a Service Engagement, evidence access, or another affected capability.
+
+JNBK should avoid broader restrictions than reasonably necessary for the identified risk where a narrower control is sufficient.
+
+36. Suspension, Notice, and Appeal
+
+JNBK may apply an immediate temporary restriction without advance notice where reasonably necessary to address urgent fraud, account compromise, security, safety, legal, financial, privacy, or evidence-preservation risk.
+
+For ordinary non-urgent enforcement, JNBK should provide the Provider with a reason category, the capability or content affected, the effective time, and an available appeal channel.
+
+The Provider may submit an appeal within fourteen calendar days after the applicable notice.
+
+Where reasonably practical, an authorized reviewer other than the original decision-maker should consider the appeal.
+
+An appeal does not automatically suspend a safety, legal, payment, refund, dispute, fraud, security, privacy, or evidence-preservation hold.
+
+37. Fraud and Abuse
+
+The Provider must not use JNBK for fraud, impersonation, money laundering, sanctions evasion, malicious software, account takeover, deceptive conduct, harassment, exploitation, or other unlawful activity.
+
+JNBK may preserve relevant evidence, apply lawful holds, restrict access, and cooperate with competent authorities as permitted or required by law.
+
+38. Platform Availability
+
+JNBK may experience maintenance, outages, third-party-provider failures, or feature limitations.
+
+JNBK does not guarantee uninterrupted or error-free availability.
+
+This clause does not remove JNBK's responsibility for payment, Personal Data, refund, settlement, authoritative records, or other platform operations that JNBK actually controls.
+
+39. Changes to Services and Features
+
+JNBK may prospectively add, change, restrict, suspend, or discontinue Platform features.
+
+A later feature change does not retroactively rewrite an existing Service Engagement's recorded scope, price, fees, intellectual-property terms, delivery terms, revision allowance, deadlines, dispute terms, or other immutable transaction terms.
+
+40. Liability
+
+Nothing in this Agreement excludes or limits liability where exclusion or limitation is prohibited by applicable Saudi law.
+
+Each party remains responsible for direct and proven loss caused by that party's breach, fraud, intentional misconduct, gross fault where applicable, or unlawful conduct, in accordance with applicable law and the proven causal relationship.
+
+For contractual obligations, claims for remote, speculative, insufficiently proven, or unforeseeable loss are subject to the limitations permitted by applicable Saudi law.
+
+JNBK does not guarantee Provider competence, Service quality, Client satisfaction, a particular commercial result, Client cooperation, or uninterrupted operation of third-party services.
+
+JNBK remains responsible for the payment, privacy, refund, settlement, authoritative-record, and other platform operations that JNBK actually controls to the extent required by the applicable contract and law.
+
+Nothing in this clause excludes liability arising from a tortious act where such exclusion is prohibited, or liability resulting from fraud or gross fault to the extent applicable law prevents its exclusion.
+
+41. Responsibility for Third-Party Claims
+
+To the extent permitted by applicable law, the Provider is responsible for third-party claims and direct, reasonable, and documented loss or cost that are proven to result directly from:
+
+Provider Content or deliverables infringing third-party rights;
+an unlawful or knowingly unlicensed Service;
+Provider fraud, impersonation, or intentional misconduct;
+unauthorized use or disclosure of Client Personal Data or confidential information by the Provider; or
+another material Provider violation that directly causes the third-party claim.
+
+JNBK must provide reasonable notice of the claim where practicable, take reasonable steps to avoid unnecessary loss, and allow the Provider reasonable participation in the defence where appropriate.
+
+JNBK must not require the Provider to bear responsibility under this clause for JNBK's own breach, negligence, unlawful conduct, or failure of payment, privacy, refund, settlement, or other operations controlled by JNBK.
+
+Nothing in this clause creates liability beyond what applicable law permits.
+
+42. Governing Law and Competent Authority
+
+This Agreement is governed by the laws of the Kingdom of Saudi Arabia.
+
+A dispute that is not resolved through an applicable JNBK complaint or dispute process may be submitted to the competent court or competent authority in the Kingdom of Saudi Arabia.
+
+Nothing in this Agreement creates an exclusive venue, arbitration requirement, waiver, or restriction of mandatory jurisdiction or statutory rights that applicable law does not permit.
+
+43. Agreement Changes and Reacceptance
+
+JNBK may issue a new version of this Agreement.
+
+For Provider Agreement version 1, any change to the canonical contractual content that changes the authoritative content hash requires a new explicit acceptance before JNBK treats the Provider as having accepted that new current version.
+
+Acceptance of an older version does not satisfy a current-version requirement.
+
+Continued use alone does not constitute acceptance where JNBK requires explicit reacceptance.
+
+44. Notices and Contact
+
+Legal notices relating to this Agreement may be sent to:
+
+contact@jnbk.sa
+
+Complaints and ordinary support matters may be sent to:
+
+support@jnbk.sa
+
+JNBK may also provide lawful electronic notices through the Platform or through the account contact information maintained by the Provider.
+
+Operator:
+
+Fahad Adeeb albassam
+
+National Address Short Code:
+
+XXXX0000, Kingdom of Saudi Arabia
+
+JNBK's authenticated e-store status may be checked through the official Saudi Business Center authentication seal displayed on JNBK.sa.
+
+If applicable law requires additional operator or address information to be displayed, JNBK will provide that information through its official Platform Terms, Trust/legal information, or authenticated-store disclosure.
+
+45. Arabic and English Versions
+
+The Arabic and English versions are intended to express the same meaning.
+
+If an inconsistency remains after reasonable interpretation, the Arabic version prevails, subject to mandatory Saudi law.
+
+Neither version is represented as having been reviewed by external legal counsel.
+
+46. Mandatory Rights and Applicable-Law Savings
+
+Nothing in this Agreement is intended to waive, restrict, or replace any consumer, data-protection, intellectual-property, contractual, procedural, or other right that applicable Saudi law makes mandatory or non-waivable.
+
+If a provision of this Agreement conflicts with a mandatory rule of Saudi law, the mandatory rule prevails to the extent of that conflict.
+
+Any invalid or unenforceable portion should, where legally possible, be limited to the minimum extent necessary without invalidating the remaining provisions.
+
+An operational JNBK state such as acceptance, auto-acceptance, closure, settlement eligibility, suspension, or termination does not eliminate a mandatory statutory right that remains available under applicable law.

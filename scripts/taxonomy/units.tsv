@@ -1,0 +1,456 @@
+need-type	Need Type	
+overview	Overview	1-3 sentences.
+scope-bullets	Scope of work	Outline the scope in short bullet lines.
+deliverables-format	Deliverables and format	Deliverables and format.
+timeline	Timeline	Timeline details.
+budget	Budget	Budget type, range, and currency.
+references-attachments	References Attachments	References links list, upload attachments, and access notes.
+style-references	Style References	
+output-format	Output Format	
+competitors	Competitors	
+deliverables	Deliverables	
+objective	Objective	
+purpose	Purpose	
+brand-overview	Brand Overview	
+color-preferences	Color Preferences	
+typography-preferences	Typography Preferences	
+existing-assets	Existing Assets	
+dimensions	Dimensions	
+formats-required	Formats Required	
+usage-context	Usage Context	
+goal-users	Goal Users	
+features-list	Features List	
+programming-languages	Programming languages	Pick or add programming languages.
+frameworks-tools	Frameworks & tools	Pick or add frameworks, libraries, or tools.
+design-assets	Design Assets	
+integrations	Integrations	
+hosting-deployment	Hosting Deployment	
+security-compliance	Security Compliance	
+access-needed	Access Needed	
+delivery-format	Delivery Format	
+business-overview	Business Overview	
+target-audience-geo	Target Audience Geo	
+current-channels	Current Channels	
+goals-kpis	Goals Kpis	
+brand-voice	Brand Voice	
+access-permissions	Access Permissions	
+reporting-cadence	Reporting Cadence	
+audience-tone	Audience Tone	
+language-locale	Language Locale	
+references-sources	References Sources	
+formatting-style-guide	Formatting Style Guide	
+citations	Citations	
+sensitive-topics	Sensitive Topics	
+platform-aspect-ratio	Platform Aspect Ratio	
+resolution	Resolution	
+brand-assets	Brand Assets	
+script-status	Script Status	
+audio-voice	Audio Voice	
+source-assets	Source Assets	
+captions	Captions	
+company-overview	Company Overview	
+target-market	Target Market	
+assumptions-constraints	Assumptions Constraints	
+availability	Availability	
+length	Length	
+usage-rights	Usage Rights	
+materials-provided	Materials Provided	
+quality-notes	Quality Notes	
+data-sources-access	Data Sources Access	
+sample-data	Sample Data	
+questions-kpis	Questions Kpis	
+refresh-frequency	Refresh Frequency	
+audience-permissions	Audience Permissions	
+privacy	Privacy	
+goal-current-state	Goal Current State	
+preferences	Preferences	
+accountability	Accountability	
+non-medical-disclaimer	Non Medical Disclaimer	
+current-level	Current Level	
+topics-syllabus	Topics Syllabus	
+exam-date	Exam Date	
+learning-style	Learning Style	
+availability-sessions	Availability Sessions	
+materials	Materials	
+tools	Tools	
+platforms	Platforms	
+audience	Audience	
+goal	Goal	
+brand-kit	Brand Kit	
+content-provided	Content Provided	
+distribution	Distribution	
+voice-examples	Voice Examples	
+compliance	Compliance	
+tracking	Tracking	
+channels	Channels	
+reporting	Reporting	
+references	References	
+tone	Tone	
+language	Language	
+deadline	Deadline	
+format	Format	
+citation-style	Citation Style	
+duration	Duration	
+style-refs	Style Refs	
+features	Features	
+design-figma	Design Figma	
+migration	Migration	
+depth	Depth	
+outputs	Outputs	
+schedule	Schedule	
+level	Level	
+cadence	Cadence	
+logo-type-preference	Logo Type Preference	
+usage-context-details	Usage Context Details	
+brand-keywords	Brand Keywords	
+inspiration-links	Inspiration Links	
+color-avoidance	Color Avoidance	
+logo-deliverables	Logo Deliverables	
+existing-brand-assets	Existing Brand Assets	
+brand-personality	Brand Personality	
+palette-direction	Palette Direction	
+typography-direction	Typography Direction	
+brand-applications	Brand Applications	
+do-dont-examples	Do Dont Examples	
+product-type	Product Type	
+target-users-primary-goal	Target Users Primary Goal	
+required-flows	Required Flows	
+platform-breakpoints	Platform Breakpoints	
+existing-design-links	Existing Design Links	
+accessibility-rtl	Accessibility Rtl	
+handoff-expectations	Handoff Expectations	
+post-types	Post Types	
+quantity-schedule	Quantity Schedule	
+brand-kit-available	Brand Kit Available	
+copy-provided	Copy Provided	
+campaign-cta	Campaign Cta	
+deck-purpose	Deck Purpose	
+audience-type	Audience Type	
+slide-count-structure	Slide Count Structure	
+content-readiness	Content Readiness	
+charts-data	Charts Data	
+illustration-style-links	Illustration Style Links	
+subject-details	Subject Details	
+background-complexity	Background Complexity	
+usage	Usage	
+dimensions-resolution	Dimensions Resolution	
+count-variations	Count Variations	
+color-style	Color Style	
+product-type-size-shape	Product Type Size Shape	
+dieline-availability	Dieline Availability	
+materials-printing	Materials Printing	
+required-text-legal	Required Text Legal	
+variants-count	Variants Count	
+mockup-needs	Mockup Needs	
+print-specs	Print Specs	
+print-item-type	Print Item Type	
+final-dimensions-bleed	Final Dimensions Bleed	
+print-vendor-reqs	Print Vendor Reqs	
+paper-finish	Paper Finish	
+distribution-context	Distribution Context	
+file-delivery	File Delivery	
+platform-priority	Platform Priority	
+audience-geo	Audience Geo	
+brand-voice-details	Brand Voice Details	
+content-pillars	Content Pillars	
+posting-frequency	Posting Frequency	
+account-access	Account Access	
+reporting-kpis	Reporting Kpis	
+website-urls	Website Urls	
+target-geo-language	Target Geo Language	
+cms-stack	Cms Stack	
+access-tools	Access Tools	
+deliverable-type	Deliverable Type	
+keywords	Keywords	
+topics-niche	Topics Niche	
+audience-funnel-stage	Audience Funnel Stage	
+seo-requirement	Seo Requirement	
+volume-schedule	Volume Schedule	
+sources-links	Sources Links	
+cta-goal	Cta Goal	
+esp-tool	Esp Tool	
+list-size-segmentation	List Size Segmentation	
+campaign-type	Campaign Type	
+templates-branding	Templates Branding	
+budget-pacing	Budget Pacing	
+landing-page-conversion	Landing Page Conversion	
+creatives	Creatives	
+tracking-pixel	Tracking Pixel	
+targeting	Targeting	
+product-pricing	Product Pricing	
+audience-market	Audience Market	
+current-performance	Current Performance	
+competitors-differentiators	Competitors Differentiators	
+budget-timeline	Budget Timeline	
+launch-plan	Launch Plan	
+tools-stack	Tools Stack	
+events-list	Events List	
+platform-connections	Platform Connections	
+access-admin	Access Admin	
+dashboard-requirements	Dashboard Requirements	
+privacy-requirements	Privacy Requirements	
+qa-testing	Qa Testing	
+topic-audience	Topic Audience	
+tone-style	Tone Style	
+length-range	Length Range	
+seo-keywords	Seo Keywords	
+links	Links	
+cta-purpose	Cta Purpose	
+asset-type	Asset Type	
+product-usp	Product Usp	
+audience-painpoints	Audience Painpoints	
+cta-links	Cta Links	
+seo	Seo	
+compliance-claims	Compliance Claims	
+document-type	Document Type	
+locale	Locale	
+editing-level	Editing Level	
+style-guide	Style Guide	
+track-changes	Track Changes	
+file-format	File Format	
+source-target-locale	Source Target Locale	
+domain	Domain	
+glossary	Glossary	
+layout-preservation	Layout Preservation	
+certification	Certification	
+qa-review	Qa Review	
+target-role-industry	Target Role Industry	
+current-cv	Current Cv	
+ats	Ats	
+style	Style	
+linkedin	Linkedin	
+product-overview	Product Overview	
+access	Access	
+structure	Structure	
+diagrams-screens	Diagrams Screens	
+versioning	Versioning	
+research-question	Research Question	
+sources-allowed	Sources Allowed	
+depth-level	Depth Level	
+length-deadline	Length Deadline	
+market-focus	Market Focus	
+footage-links	Footage Links	
+duration-target	Duration Target	
+platform-ratio	Platform Ratio	
+color-grade	Color Grade	
+music-licensing	Music Licensing	
+clips-count	Clips Count	
+target-length	Target Length	
+caption-style	Caption Style	
+hook-style	Hook Style	
+schedule-quantity	Schedule Quantity	
+cta-hashtags	Cta Hashtags	
+message-summary	Message Summary	
+target-audience	Target Audience	
+script-provided	Script Provided	
+visual-style	Visual Style	
+voiceover	Voiceover	
+assets-provided	Assets Provided	
+background	Background	
+sound	Sound	
+characters	Characters	
+script-outline	Script Outline	
+storyboard-needed	Storyboard Needed	
+background-level	Background Level	
+fps-duration	Fps Duration	
+voice-lipsync	Voice Lipsync	
+models-availability	Models Availability	
+scene-env	Scene Env	
+duration-camera	Duration Camera	
+render-style	Render Style	
+output-spec	Output Spec	
+product-refs	Product Refs	
+subtitle-language	Subtitle Language	
+speaker-labels	Speaker Labels	
+style-rules	Style Rules	
+volume-minutes	Volume Minutes	
+deadline-priority	Deadline Priority	
+script-text	Script Text	
+accent-language	Accent Language	
+pacing-style	Pacing Style	
+takes-versions	Takes Versions	
+stems-count-format	Stems Count Format	
+genre-references	Genre References	
+loudness-target	Loudness Target	
+noise-issues	Noise Issues	
+turnaround	Turnaround	
+episodes-length	Episodes Length	
+cleanup-level	Cleanup Level	
+intro-outro	Intro Outro	
+ads-markers	Ads Markers	
+chapters	Chapters	
+brand-tagline	Brand Tagline	
+vibe	Vibe	
+lyrics	Lyrics	
+reference-jingles	Reference Jingles	
+use-case	Use Case	
+asset-list	Asset List	
+looping	Looping	
+naming	Naming	
+genre-bpm-key	Genre Bpm Key	
+vocals	Vocals	
+instruments	Instruments	
+complexity	Complexity	
+site-type	Site Type	
+pages-count	Pages Count	
+content-ready	Content Ready	
+domain-hosting	Domain Hosting	
+seo-performance	Seo Performance	
+backend-exists	Backend Exists	
+auth-method	Auth Method	
+push-notifications	Push Notifications	
+store-deploy	Store Deploy	
+release-timeline	Release Timeline	
+platform	Platform	
+products-variants	Products Variants	
+payments	Payments	
+shipping-logistics	Shipping Logistics	
+vat-tax	Vat Tax	
+theme-design	Theme Design	
+apps-plugins	Apps Plugins	
+new-vs-redesign	New Vs Redesign	
+theme	Theme	
+plugins	Plugins	
+speed-seo	Speed Seo	
+security-hardening	Security Hardening	
+hosting-access	Hosting Access	
+app-build-env	App Build Env	
+platforms-devices	Platforms Devices	
+scope-type	Scope Type	
+testcases-exist	Testcases Exist	
+bug-reporting	Bug Reporting	
+access-credentials	Access Credentials	
+target-type	Target Type	
+authorization	Authorization	
+allowed-methods	Allowed Methods	
+retest	Retest	
+current-infra	Current Infra	
+target-cloud	Target Cloud	
+cicd-needs	Cicd Needs	
+dockerization	Dockerization	
+monitoring-logging	Monitoring Logging	
+secrets	Secrets	
+rollback	Rollback	
+systems-list	Systems List	
+auth	Auth	
+endpoints-mapping	Endpoints Mapping	
+webhooks	Webhooks	
+retries-errors	Retries Errors	
+test-env	Test Env	
+dataset-format	Dataset Format	
+kpis-questions	Kpis Questions	
+output	Output	
+confidentiality	Confidentiality	
+story-goal	Story Goal	
+style-branding	Style Branding	
+tool	Tool	
+rtl-accessibility	Rtl Accessibility	
+dashboard-tool	Dashboard Tool	
+data-sources	Data Sources	
+pages-tabs	Pages Tabs	
+kpis	Kpis	
+rls-roles	Rls Roles	
+refresh	Refresh	
+handover-training	Handover Training	
+source-type	Source Type	
+fields-template	Fields Template	
+output-template	Output Template	
+volume-units	Volume Units	
+quality	Quality	
+sources-access	Sources Access	
+destination	Destination	
+transforms	Transforms	
+scheduling	Scheduling	
+monitoring-alerts	Monitoring Alerts	
+documentation	Documentation	
+problem-type	Problem Type	
+data-size	Data Size	
+labels-features	Labels Features	
+metric	Metric	
+deployment	Deployment	
+interpretability	Interpretability	
+business-model	Business Model	
+market-geo	Market Geo	
+pricing-revenue	Pricing Revenue	
+funding	Funding	
+financials	Financials	
+deadline-reviews	Deadline Reviews	
+research-objective	Research Objective	
+geo-segments	Geo Segments	
+method	Method	
+slides	Slides	
+charts	Charts	
+tasks-priority	Tasks Priority	
+hours-schedule	Hours Schedule	
+timezone-response	Timezone Response	
+access-security	Access Security	
+methodology	Methodology	
+scope-timeline	Scope Timeline	
+stakeholders	Stakeholders	
+artifacts	Artifacts	
+risk-tracking	Risk Tracking	
+system	System	
+period	Period	
+inputs	Inputs	
+vat	Vat	
+access-confidentiality	Access Confidentiality	
+roles-seniority	Roles Seniority	
+volume-timeline	Volume Timeline	
+criteria	Criteria	
+interview-support	Interview Support	
+employer-brand	Employer Brand	
+goal-success	Goal Success	
+current-situation	Current Situation	
+sessions-frequency	Sessions Frequency	
+style-preference	Style Preference	
+boundaries	Boundaries	
+checkins	Checkins	
+goals	Goals	
+equipment	Equipment	
+diet	Diet	
+injuries	Injuries	
+focus-area	Focus Area	
+blockers	Blockers	
+routine	Routine	
+destinations-dates	Destinations Dates	
+budget-level	Budget Level	
+traveler-profile	Traveler Profile	
+interests	Interests	
+pace	Pace	
+constraints	Constraints	
+hotel-flight	Hotel Flight	
+event-details	Event Details	
+location-venue	Location Venue	
+guest-count	Guest Count	
+theme-style	Theme Style	
+budget-priorities	Budget Priorities	
+vendors	Vendors	
+run-of-show	Run Of Show	
+style-goal	Style Goal	
+occasions	Occasions	
+colors-avoid	Colors Avoid	
+wardrobe-photos	Wardrobe Photos	
+budget-brands	Budget Brands	
+outfit-count	Outfit Count	
+subject-level	Subject Level	
+topics	Topics	
+exam-name-date	Exam Name Date	
+target-score	Target Score	
+weak-areas	Weak Areas	
+plan-length	Plan Length	
+mock-exams	Mock Exams	
+dialect	Dialect	
+topics-interest	Topics Interest	
+homework	Homework	
+language-topics	Language Topics	
+code-sharing	Code Sharing	
+deliverable	Deliverable	
+rubric	Rubric	
+deadline-milestones	Deadline Milestones	
+policy	Policy	
+target-role	Target Role	
+cv-linkedin	Cv Linkedin	
+portfolio-review	Portfolio Review	
+interview-stage	Interview Stage	
+timeline-constraints	Timeline Constraints	
+salary-discussion	Salary Discussion	

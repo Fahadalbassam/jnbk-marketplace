@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "policyId": "service-media-integrity-v1",
+  "policyVersion": "v1",
+  "engineCode": "service-media-sharp-inspection-v1",
+  "engineContractVersion": "service-media-image-engine-contract-v1",
+  "sharpVersion": "0.35.4",
+  "libvipsVersion": "8.18.6",
+  "libwebpVersion": "1.6.0",
+  "simd": false,
+  "input": {
+    "failOn": "warning",
+    "limitInputPixels": 20000000,
+    "limitInputChannels": 4,
+    "unlimited": false,
+    "autoOrient": false,
+    "sequentialRead": true,
+    "ignoreIcc": false,
+    "pages": 1,
+    "page": 0,
+    "animated": false
+  },
+  "loaderAllowlist": [
+    "VipsForeignLoadJpegBuffer",
+    "VipsForeignLoadPngBuffer",
+    "VipsForeignLoadWebpBuffer"
+  ],
+  "orientation": "explicit-exif-auto-orient-in-pipeline",
+  "metadata": "strip-all-scalars-only",
+  "maxSourceBytes": 15728640,
+  "maxEdgePx": 4096,
+  "maxDecodedPixels": 20000000,
+  "maxMetadataBytes": 1048576,
+  "rejectAnimated": true,
+  "rejectMultiFrame": true
+}

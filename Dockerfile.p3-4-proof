@@ -1,0 +1,40 @@
+# JNBK V2 Services P3.4 proof-only image.
+# This file is NOT a production deployment artifact.
+# P3.4B resolved NODE_BOOKWORM_DIGEST from physical registry evidence.
+
+ARG NODE_BOOKWORM_DIGEST=sha256:752ea8a2f758c34002a0461bd9f1cee4f9a3c36d48494586f60ffce1fc708e0e
+FROM node:22.18.0-bookworm-slim@${NODE_BOOKWORM_DIGEST} AS proof-base
+
+ARG NODE_BOOKWORM_DIGEST
+RUN node -e "if (!/^sha256:[0-9a-f]{64}$/.test(process.argv[1] || '')) process.exit(1)" "${NODE_BOOKWORM_DIGEST}"
+
+RUN groupadd --gid 10001 jnbkproof \
+  && useradd --uid 10001 --gid jnbkproof --create-home --shell /usr/sbin/nologin jnbkproof
+
+WORKDIR /opt/jnbk-proof
+RUN chown jnbkproof:jnbkproof /opt/jnbk-proof
+
+USER 10001:10001
+
+COPY --chown=10001:10001 package.json package-lock.json ./
+RUN npm ci --ignore-scripts
+
+COPY --chown=10001:10001 . .
+
+ENV NEXT_TELEMETRY_DISABLED=1
+
+RUN NODE_ENV=test \
+  APP_ENV=test \
+  MONGODB_URI=mongodb://127.0.0.1:1/p34_build \
+  MONGODB_DB_NAME=p34_build \
+  SERVICE_MEDIA_GOVERNANCE_RUNTIME_ENABLED=false \
+  SERVICE_MEDIA_R2_RUNTIME_ENABLED=false \
+  SERVICE_MEDIA_MALWARE_RUNTIME_ENABLED=false \
+  SERVICE_MEDIA_IMAGE_SAFETY_RUNTIME_ENABLED=false \
+  SERVICE_MEDIA_CONTENT_MODERATION_RUNTIME_ENABLED=false \
+  npm run build
+
+ENV NODE_ENV=production
+
+# Default entrypoint performs no network/provider/storage/database work.
+CMD ["node", "scripts/service-media-p3-4-physical-proof-cli.cjs", "--wave", "B", "--dry-run"]

@@ -1,0 +1,63 @@
+.viewport {
+  background: transparent;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  width: 100%;
+  height: 100%;
+}
+
+.pattern {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  direction: ltr;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  width: var(--image-pattern-width);
+  height: var(--image-pattern-height);
+  flex-shrink: 0;
+}
+
+.tileImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center;
+}
+
+.perspective .tileImage {
+  transform: scale(var(--image-pattern-tile-scale));
+}
+
+.perspective .row {
+  opacity: var(--image-pattern-row-opacity-light);
+}
+
+.darkSource {
+  display: none;
+}
+
+:global(.dark) .lightSource {
+  display: none;
+}
+
+:global(.dark) .darkSource {
+  display: block;
+}
+
+:global(.dark) .perspective .row {
+  opacity: var(--image-pattern-row-opacity-dark);
+}

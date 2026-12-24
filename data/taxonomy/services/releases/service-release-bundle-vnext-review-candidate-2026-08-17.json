@@ -1,0 +1,83 @@
+{
+  "schema": "service-release-bundle/v1",
+  "release": {
+    "id": "service-release-bundle-vnext-review-candidate-2026-08-17",
+    "version": "0.2.1-candidate.1",
+    "status": "candidate",
+    "domain": "services",
+    "generatedAt": "2026-08-17",
+    "timezone": "Asia/Riyadh",
+    "source": "VNX1-E3 curated successor bundle (taxonomy, gig, brief, B2B vocabulary, provider languages)",
+    "activationRule": "Candidate-only VNX1-E3 review bundle; not manifest-listed, owner-approved, published, runtime-resolvable, or selectable.",
+    "predecessorBundleId": "service-release-bundle-vnext-review-candidate-2026-08-10",
+    "componentSummary": {
+      "taxonomyReleaseId": "service-taxonomy-vnext-structure-candidate-2026-08-17",
+      "gigSchemaReleaseId": "service-gig-schema-vnext-candidate-2026-08-17",
+      "briefSchemaReleaseId": "service-brief-schema-vnext-candidate-2026-08-17",
+      "b2bVocabularyReleaseId": "service-vocabularies-vnext-semantic-candidate-2026-08-17",
+      "providerLanguagesReleaseId": "service-provider-languages-vnext-candidate-2026-08-17",
+      "componentCount": 5,
+      "ownerApproved": false,
+      "runtimeActive": false,
+      "publishReady": false,
+      "currentPublished": false
+    }
+  },
+  "components": {
+    "taxonomy": {
+      "id": "service-taxonomy-vnext-structure-candidate-2026-08-17",
+      "version": "0.2.1-candidate.3",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-vnext-structure-candidate-2026-08-17.json",
+      "sha256": "2023fb9f17e3e0b29ca54c7beb389a7e513d88c7b44131692f43f6e62cd71f45",
+      "predecessorId": "service-taxonomy-vnext-structure-candidate-2026-08-06-2"
+    },
+    "gigSchema": {
+      "id": "service-gig-schema-vnext-candidate-2026-08-17",
+      "version": "0.2.1-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-vnext-candidate-2026-08-17.json",
+      "sha256": "a10242a5bfea5278444eb17bca50e47e86c55a5a5a247b565851a49c27667ca0",
+      "predecessorId": "service-gig-schema-vnext-candidate-2026-08-10"
+    },
+    "briefSchema": {
+      "id": "service-brief-schema-vnext-candidate-2026-08-17",
+      "version": "0.2.1-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-vnext-candidate-2026-08-17.json",
+      "sha256": "f119923f44b4a0577b61c2e89edf55a48f63f2857ecd633a6626f85ff510fcd3",
+      "predecessorId": "service-brief-schema-vnext-candidate-2026-08-10"
+    },
+    "b2bVocabulary": {
+      "id": "service-vocabularies-vnext-semantic-candidate-2026-08-17",
+      "version": "0.2.1-candidate.3",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/curation/service-vocabularies-vnext-semantic-candidate-2026-08-17.json",
+      "sha256": "685213a2572b48a75483ccb3ebbfab90de65b9d0aee50b9f330d940cf8f91422",
+      "predecessorId": "service-vocabularies-vnext-semantic-candidate-2026-08-09-2"
+    },
+    "providerLanguages": {
+      "id": "service-provider-languages-vnext-candidate-2026-08-17",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-provider-languages-vnext-candidate-2026-08-17.json",
+      "sha256": "1a90361f6a1b241f84f39a808c6d4c611f911f47fa19ef0837b21fb472d6c66d",
+      "predecessorId": "service-vocabularies-vnext-semantic-candidate-2026-08-17",
+      "predecessorSha256": "685213a2572b48a75483ccb3ebbfab90de65b9d0aee50b9f330d940cf8f91422"
+    }
+  },
+  "vnx1E3Summary": {
+    "skillApplicabilityResolvedCount": 21,
+    "skillEmptyApplicabilityRemaining": 0,
+    "linkedinArabicCollisionResolved": true,
+    "sfxMergedAliasPreserved": true,
+    "colorGradingRetirementPreserved": true,
+    "taxonomyArabicCorrectionsApplied": 6,
+    "gigOrphanedPaymentsFieldRemoved": true,
+    "gigPaymentsLiveConsumerCount": 0,
+    "briefHelpTextFieldsReplaced": 129,
+    "briefHelpTextGenericTemplateRemaining": 0,
+    "providerLanguageCount": 15,
+    "providerLanguageStandard": "ISO-639-1"
+  }
+}

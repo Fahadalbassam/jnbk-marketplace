@@ -1,0 +1,47 @@
+{
+  "release": {
+    "id": "service-release-bundle-review-candidate-2026-08-06",
+    "domain": "services",
+    "version": "0.1.0-candidate.1",
+    "status": "candidate",
+    "generatedAt": "2026-08-06",
+    "source": "PR-RELEASES-R1.3 immutable Services release bundle",
+    "activationRule": "Candidate bundle selects one exact taxonomy, Gig, brief and availability set for owner review only.",
+    "componentSummary": {
+      "taxonomyReleaseId": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "gigSchemaReleaseId": "service-gig-schema-legacy-candidate-2026-08-01",
+      "briefSchemaReleaseId": "service-brief-schema-arabic-editorial-candidate-2026-08-05",
+      "availabilityReleaseId": "service-launch-availability-review-candidate-2026-08-05-3"
+    }
+  },
+  "components": {
+    "taxonomy": {
+      "id": "service-taxonomy-legacy-core-candidate-2026-07-30",
+      "version": "0.1.0-candidate.1",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-taxonomy-legacy-core-candidate-2026-07-30.json",
+      "sha256": "eecf26a7198511b9717e7caf6c6b47f9e31dcb5a5f6fec84fffdb05cc53d7b14"
+    },
+    "gigSchema": {
+      "id": "service-gig-schema-legacy-candidate-2026-08-01",
+      "version": "0.1.0-candidate.2",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-gig-schema-legacy-candidate-2026-08-01.json",
+      "sha256": "505ce04feb90bf7713f77ef70054a4773c41a941bbab23068489f76f0532872e"
+    },
+    "briefSchema": {
+      "id": "service-brief-schema-arabic-editorial-candidate-2026-08-05",
+      "version": "0.1.0-candidate.3",
+      "status": "candidate-translation-review-required",
+      "artifactPath": "data/taxonomy/services/releases/service-brief-schema-arabic-editorial-candidate-2026-08-05.json",
+      "sha256": "e024b9d48dc3804b5fa14d3175b49fed7ecd2feee25704000b416589b450330d"
+    },
+    "availability": {
+      "id": "service-launch-availability-review-candidate-2026-08-05-3",
+      "version": "0.1.0-candidate.3",
+      "status": "candidate",
+      "artifactPath": "data/taxonomy/services/releases/service-launch-availability-review-candidate-2026-08-05-3.json",
+      "sha256": "d4a7d73b791d09e47b50435a282bd27c896e7d3fb76b9e05b65e02c08890d6cd"
+    }
+  }
+}

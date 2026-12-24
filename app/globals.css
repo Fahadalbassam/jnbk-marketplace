@@ -1,0 +1,509 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* -------------------------------------------------------------------------- */
+/* Semantic token registry (H2A) — mapped into shadcn aliases below           */
+/* -------------------------------------------------------------------------- */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces — H3-CONTROLS: white page canvas; eggshell raised components */
+  --surface-page: oklch(1 0 0);
+  --surface-raised: oklch(0.96 0.025 85);
+  --surface-inset: oklch(0.93 0.03 82);
+  --surface-interactive: oklch(0.9 0.035 80);
+  --surface-overlay: oklch(0.96 0.025 85);
+  --surface-selected: oklch(0.93 0.04 55);
+  --surface-disabled: oklch(0.9 0.01 85);
+
+  /* Text */
+  --text-primary: oklch(0.22 0.015 55);
+  --text-secondary: oklch(0.45 0.02 55);
+  --text-muted: oklch(0.5 0.02 55);
+  --text-inverse: oklch(0.98 0.01 85);
+  --text-link: oklch(0.48 0.14 42);
+  --text-destructive: oklch(0.48 0.2 25);
+
+  /* Actions and borders */
+  --action-primary: oklch(0.52 0.17 42);
+  --action-primary-hover: oklch(0.46 0.17 42);
+  --action-primary-foreground: oklch(0.98 0.01 85);
+  --action-secondary: oklch(0.93 0.03 82);
+  --border-subtle: oklch(0.82 0.03 80);
+  --border-strong: oklch(0.72 0.025 75);
+  --border-selected: oklch(0.52 0.17 42);
+  --border-invalid: oklch(0.55 0.2 25);
+  --focus-ring: oklch(0.48 0.14 42);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* Status */
+  --status-neutral: oklch(0.55 0.02 280);
+  --status-info: oklch(0.52 0.12 250);
+  --status-success: oklch(0.52 0.14 145);
+  --status-warning: oklch(0.62 0.15 75);
+  --status-destructive: oklch(0.52 0.2 25);
+  --status-pending: oklch(0.58 0.1 280);
+
+  /* Trust (semantic only) */
+  --trust-verified: oklch(0.52 0.14 145);
+  --trust-unverified: oklch(0.55 0.02 280);
+  --trust-participant-reported: oklch(0.58 0.1 280);
+  --trust-jnbk-controlled: oklch(0.52 0.12 250);
+
+  /* Spacing */
+  --space-compact: 0.25rem;
+  --space-control: 0.5rem;
+  --space-card: 1rem;
+  --space-section: 1.75rem;
+  --space-page: 1rem;
+
+  /* Motion */
+  --motion-fast: 120ms;
+  --motion-standard: 200ms;
+  --motion-deliberate: 320ms;
+
+  /*
+   * Scoped marketplace surfaces.
+   * Presentation source: pivot/trust-discovery-platform app/globals.css and
+   * components/detail/DetailShell.tsx. These intentionally do not replace the
+   * warmer global foundation tokens used by other product areas.
+   */
+  --marketplace-page-canvas: hsl(240 7% 96.4%);
+  --marketplace-card: hsl(0 0% 100%);
+  --marketplace-card-foreground: hsl(240 10% 3.9%);
+  --marketplace-secondary: hsl(240 6% 92.8%);
+  --marketplace-inset: hsl(240 6% 90.8%);
+  --marketplace-muted-foreground: hsl(240 4% 36%);
+  --marketplace-border: hsl(240 7% 81.5%);
+  --marketplace-border-strong: hsl(240 7% 76%);
+  --marketplace-primary-action: hsl(240 5.9% 10%);
+  --marketplace-primary-action-foreground: hsl(0 0% 98%);
+  --marketplace-shadow-strong: 0 18px 45px hsl(240 10% 3.9% / 0.09);
+  --marketplace-shadow-subtle: 0 10px 28px hsl(240 10% 3.9% / 0.06);
+
+  /* Elevation */
+  --elevation-none: none;
+  --elevation-raised: 0 1px 2px oklch(0.2 0.02 55 / 8%);
+  --elevation-overlay: 0 8px 24px oklch(0.2 0.02 55 / 12%);
+  --elevation-sticky: 0 2px 8px oklch(0.2 0.02 55 / 10%);
+
+  /* Glass — opaque fallbacks; no global glass in H2A */
+  --glass-blur: 10px;
+  --glass-opacity: 0.84;
+  --glass-border: var(--border-subtle);
+  --glass-fallback-surface: var(--surface-raised);
+
+  /* Touch */
+  --touch-target-min: 2.75rem;
+
+  /* Typography scale */
+  --font-size-display: clamp(2rem, 5vw, 3rem);
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h3: 1.25rem;
+  --font-size-body: 1rem;
+  --font-size-small: 0.875rem;
+  --font-size-label: 0.75rem;
+
+  /* shadcn alias mapping */
+  --background: var(--surface-page);
+  --foreground: var(--text-primary);
+  --card: var(--surface-raised);
+  --card-foreground: var(--text-primary);
+  --popover: var(--surface-overlay);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--action-primary);
+  --primary-foreground: var(--action-primary-foreground);
+  --secondary: var(--action-secondary);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--surface-inset);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--surface-interactive);
+  --accent-foreground: var(--text-primary);
+  --destructive: var(--status-destructive);
+  --border: var(--border-subtle);
+  --input: var(--border-subtle);
+  --ring: var(--focus-ring);
+  --chart-1: oklch(0.62 0.15 42);
+  --chart-2: oklch(0.55 0.12 250);
+  --chart-3: oklch(0.52 0.14 145);
+  --chart-4: oklch(0.58 0.1 280);
+  --chart-5: oklch(0.5 0.02 55);
+  --radius: 0.875rem;
+  --sidebar: var(--surface-raised);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--action-primary);
+  --sidebar-primary-foreground: var(--action-primary-foreground);
+  --sidebar-accent: var(--surface-interactive);
+  --sidebar-accent-foreground: var(--text-primary);
+  --sidebar-border: var(--border-subtle);
+  --sidebar-ring: var(--focus-ring);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --surface-page: oklch(0.12 0.015 280);
+  --surface-raised: oklch(0.2 0.02 280);
+  --surface-inset: oklch(0.16 0.018 280);
+  --surface-interactive: oklch(0.22 0.022 280);
+  --surface-overlay: oklch(0.18 0.019 280);
+  --surface-selected: oklch(0.24 0.05 45);
+  --surface-disabled: oklch(0.18 0.015 280);
+
+  --text-primary: oklch(0.98 0.005 85);
+  --text-secondary: oklch(0.78 0.012 85);
+  --text-muted: oklch(0.62 0.015 85);
+  --text-inverse: oklch(0.14 0.015 280);
+  --text-link: oklch(0.74 0.16 48);
+  --text-destructive: oklch(0.72 0.18 25);
+
+  --action-primary: oklch(0.7 0.18 45);
+  --action-primary-hover: oklch(0.76 0.19 48);
+  --action-primary-foreground: oklch(0.14 0.015 280);
+  --action-secondary: oklch(0.24 0.02 280);
+  --border-subtle: oklch(1 0 0 / 12%);
+  --border-strong: oklch(1 0 0 / 22%);
+  --border-selected: oklch(0.7 0.18 45);
+  --border-invalid: oklch(0.72 0.18 25);
+  --focus-ring: oklch(0.78 0.14 48);
+
+  --status-neutral: oklch(0.65 0.02 280);
+  --status-info: oklch(0.68 0.1 250);
+  --status-success: oklch(0.68 0.12 145);
+  --status-warning: oklch(0.75 0.14 75);
+  --status-destructive: oklch(0.72 0.18 25);
+  --status-pending: oklch(0.7 0.08 280);
+
+  --trust-verified: oklch(0.68 0.12 145);
+  --trust-unverified: oklch(0.65 0.02 280);
+  --trust-participant-reported: oklch(0.7 0.08 280);
+  --trust-jnbk-controlled: oklch(0.68 0.1 250);
+
+  --marketplace-page-canvas: hsl(222 17% 9%);
+  --marketplace-card: hsl(223 15% 13%);
+  --marketplace-card-foreground: hsl(240 5% 96%);
+  --marketplace-secondary: hsl(240 4% 20%);
+  --marketplace-inset: hsl(240 3% 18%);
+  --marketplace-muted-foreground: hsl(240 4.8% 65%);
+  --marketplace-border: hsl(223 12% 28%);
+  --marketplace-border-strong: hsl(223 12% 28%);
+  --marketplace-primary-action: hsl(0 0% 100%);
+  --marketplace-primary-action-foreground: hsl(240 5.9% 10%);
+  --marketplace-shadow-strong:
+    0 1px 2px rgba(0, 0, 0, 0.42), 0 12px 30px rgba(0, 0, 0, 0.22);
+  --marketplace-shadow-subtle:
+    0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 24px rgba(0, 0, 0, 0.18);
+
+  --glass-fallback-surface: var(--surface-raised);
+
+  --background: var(--surface-page);
+  --foreground: var(--text-primary);
+  --card: var(--surface-raised);
+  --card-foreground: var(--text-primary);
+  --popover: var(--surface-overlay);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--action-primary);
+  --primary-foreground: var(--action-primary-foreground);
+  --secondary: var(--action-secondary);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--surface-inset);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--surface-interactive);
+  --accent-foreground: var(--text-primary);
+  --destructive: var(--status-destructive);
+  --border: var(--border-subtle);
+  --input: oklch(1 0 0 / 15%);
+  --ring: var(--focus-ring);
+  --chart-1: oklch(0.74 0.16 48);
+  --chart-2: oklch(0.68 0.1 250);
+  --chart-3: oklch(0.68 0.12 145);
+  --chart-4: oklch(0.7 0.08 280);
+  --chart-5: oklch(0.62 0.015 85);
+  --sidebar: var(--surface-raised);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--action-primary);
+  --sidebar-primary-foreground: var(--action-primary-foreground);
+  --sidebar-accent: var(--surface-inset);
+  --sidebar-accent-foreground: var(--text-primary);
+  --sidebar-border: var(--border-subtle);
+  --sidebar-ring: var(--focus-ring);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-arabic: var(--font-noto-sans-arabic), "Segoe UI", Tahoma, sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * The authenticated workspace owns the viewport and its scroll region. Keep
+ * this root-level and outside cascade layers so portalled Sidebar/Dropdown
+ * content inherits the same marketplace surface tokens.
+ */
+html:has([data-jnbk-workspace]) {
+  scrollbar-gutter: auto;
+  --background: var(--marketplace-page-canvas);
+  --foreground: var(--marketplace-card-foreground);
+  --card: var(--marketplace-card);
+  --card-foreground: var(--marketplace-card-foreground);
+  --popover: var(--marketplace-card);
+  --popover-foreground: var(--marketplace-card-foreground);
+  --secondary: var(--marketplace-secondary);
+  --secondary-foreground: var(--marketplace-card-foreground);
+  --muted: var(--marketplace-secondary);
+  --muted-foreground: var(--marketplace-muted-foreground);
+  --accent: var(--marketplace-secondary);
+  --accent-foreground: var(--marketplace-card-foreground);
+  --border: var(--marketplace-border);
+  --input: var(--marketplace-border);
+  --sidebar: var(--marketplace-card);
+  --sidebar-foreground: var(--marketplace-card-foreground);
+  --sidebar-primary: var(--marketplace-primary-action);
+  --sidebar-primary-foreground: var(--marketplace-primary-action-foreground);
+  --sidebar-accent: var(--marketplace-secondary);
+  --sidebar-accent-foreground: var(--marketplace-card-foreground);
+  --sidebar-border: var(--marketplace-border);
+  --sidebar-ring: var(--focus-ring);
+}
+
+.marketplace-page-canvas {
+  background-color: var(--marketplace-page-canvas);
+  color: var(--marketplace-card-foreground);
+}
+
+.marketplace-card,
+.marketplace-sidebar-card,
+.marketplace-popover {
+  border: 1px solid var(--marketplace-border-strong);
+  background-color: var(--marketplace-card);
+  color: var(--marketplace-card-foreground);
+  box-shadow: var(--marketplace-shadow-strong);
+}
+
+.marketplace-card-subtle {
+  border: 1px solid var(--marketplace-border);
+  background-color: var(--marketplace-card);
+  color: var(--marketplace-card-foreground);
+  box-shadow: var(--marketplace-shadow-subtle);
+}
+
+.marketplace-inset {
+  border: 1px solid var(--marketplace-border);
+  background-color: var(--marketplace-inset);
+  color: var(--marketplace-muted-foreground);
+}
+
+.marketplace-primary-action {
+  background-color: var(--marketplace-primary-action);
+  color: var(--marketplace-primary-action-foreground);
+}
+
+.marketplace-primary-action:hover {
+  background-color: color-mix(
+    in oklch,
+    var(--marketplace-primary-action),
+    var(--marketplace-card) 12%
+  );
+  color: var(--marketplace-primary-action-foreground);
+}
+
+.marketplace-secondary-action {
+  border-color: var(--marketplace-border);
+  background-color: var(--marketplace-card);
+  color: var(--marketplace-card-foreground);
+}
+
+.marketplace-secondary-action:hover {
+  background-color: var(--marketplace-secondary);
+  color: var(--marketplace-card-foreground);
+}
+
+.marketplace-card-interactive {
+  transition:
+    transform var(--motion-standard) ease-out,
+    box-shadow var(--motion-standard) ease-out;
+}
+
+.marketplace-card-interactive:hover {
+  transform: translateY(-0.125rem);
+  box-shadow: var(--marketplace-shadow-strong);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans;
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+    overflow-x: clip;
+    scrollbar-gutter: stable;
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-noto-sans-arabic), "Segoe UI", Tahoma, sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100dvh;
+  }
+
+  code,
+  kbd,
+  samp,
+  pre,
+  .font-mono {
+    font-family:
+      var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  }
+
+  :focus-visible {
+    outline: var(--focus-ring-width) solid var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  a {
+    color: var(--text-link);
+    text-underline-offset: 0.15em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  :root,
+  .dark {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+    --motion-deliberate: 0ms;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  .dark {
+    --glass-blur: 0px;
+    --glass-opacity: 1;
+    --surface-overlay: var(--glass-fallback-surface);
+    --popover: var(--glass-fallback-surface);
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --border-subtle: oklch(0.72 0.03 75);
+    --text-muted: oklch(0.42 0.03 55);
+    --focus-ring: oklch(0.38 0.18 42);
+  }
+
+  .dark {
+    --border-subtle: oklch(1 0 0 / 24%);
+    --text-muted: oklch(0.72 0.015 85);
+    --focus-ring: oklch(0.86 0.16 48);
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  .dark {
+    --background: Canvas;
+    --foreground: CanvasText;
+    --card: Canvas;
+    --card-foreground: CanvasText;
+    --popover: Canvas;
+    --popover-foreground: CanvasText;
+    --primary: LinkText;
+    --primary-foreground: Canvas;
+    --secondary: ButtonFace;
+    --secondary-foreground: ButtonText;
+    --muted: Canvas;
+    --muted-foreground: GrayText;
+    --accent: Canvas;
+    --accent-foreground: CanvasText;
+    --destructive: LinkText;
+    --border: CanvasText;
+    --input: CanvasText;
+    --ring: Highlight;
+    --focus-ring: Highlight;
+    --text-link: LinkText;
+    --marketplace-page-canvas: Canvas;
+    --marketplace-card: Canvas;
+    --marketplace-card-foreground: CanvasText;
+    --marketplace-secondary: ButtonFace;
+    --marketplace-inset: Canvas;
+    --marketplace-muted-foreground: GrayText;
+    --marketplace-border: CanvasText;
+    --marketplace-border-strong: CanvasText;
+    --marketplace-primary-action: ButtonText;
+    --marketplace-primary-action-foreground: ButtonFace;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --space-page: 1.5rem;
+  }
+}

@@ -1,0 +1,2788 @@
+{
+  "need-type|Need Type|": {
+    "arLabel": "نوع الاحتياج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "overview|Overview|1-3 sentences.": {
+    "arLabel": "نظرة عامة",
+    "arHelp": "جملة إلى 3 جمل.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "scope-bullets|Scope of work|Outline the scope in short bullet lines.": {
+    "arLabel": "نطاق العمل",
+    "arHelp": "حدّد النطاق في نقاط قصيرة.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deliverables-format|Deliverables and format|Deliverables and format.": {
+    "arLabel": "المخرجات والتنسيق",
+    "arHelp": "المخرجات والتنسيق.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "timeline|Timeline|Timeline details.": {
+    "arLabel": "الجدول الزمني",
+    "arHelp": "تفاصيل الجدول الزمني.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget|Budget|Budget type, range, and currency.": {
+    "arLabel": "الميزانية",
+    "arHelp": "نوع الميزانية والنطاق والعملة.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "references-attachments|References Attachments|References links list, upload attachments, and access notes.": {
+    "arLabel": "المراجع والمرفقات",
+    "arHelp": "قائمة روابط المراجع ورفع المرفقات وملاحظات الوصول.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-references|Style References|": {
+    "arLabel": "مراجع الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "output-format|Output Format|": {
+    "arLabel": "تنسيق المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "competitors|Competitors|": {
+    "arLabel": "المنافسون",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deliverables|Deliverables|": {
+    "arLabel": "المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "objective|Objective|": {
+    "arLabel": "الهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "purpose|Purpose|": {
+    "arLabel": "الغرض",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-overview|Brand Overview|": {
+    "arLabel": "نظرة عامة على العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "color-preferences|Color Preferences|": {
+    "arLabel": "تفضيلات الألوان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "typography-preferences|Typography Preferences|": {
+    "arLabel": "تفضيلات الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "existing-assets|Existing Assets|": {
+    "arLabel": "الأصول الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dimensions|Dimensions|": {
+    "arLabel": "الأبعاد",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "formats-required|Formats Required|": {
+    "arLabel": "التنسيقات المطلوبة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "usage-context|Usage Context|": {
+    "arLabel": "سياق الاستخدام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goal-users|Goal Users|": {
+    "arLabel": "المستخدمون المستهدفون",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "features-list|Features List|": {
+    "arLabel": "قائمة الميزات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "programming-languages|Programming languages|Pick or add programming languages.": {
+    "arLabel": "لغات البرمجة",
+    "arHelp": "اختر أو أضف لغات البرمجة.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "frameworks-tools|Frameworks & tools|Pick or add frameworks, libraries, or tools.": {
+    "arLabel": "الأطر والأدوات",
+    "arHelp": "اختر أو أضف أطر عمل أو مكتبات أو أدوات.",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "design-assets|Design Assets|": {
+    "arLabel": "أصول التصميم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "integrations|Integrations|": {
+    "arLabel": "التكاملات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "hosting-deployment|Hosting Deployment|": {
+    "arLabel": "الاستضافة والنشر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "security-compliance|Security Compliance|": {
+    "arLabel": "الأمان والامتثال",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access-needed|Access Needed|": {
+    "arLabel": "الوصول المطلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "delivery-format|Delivery Format|": {
+    "arLabel": "تنسيق التسليم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "business-overview|Business Overview|": {
+    "arLabel": "نظرة عامة على النشاط",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-audience-geo|Target Audience Geo|": {
+    "arLabel": "الجمهور المستهدف والمنطقة الجغرافية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-channels|Current Channels|": {
+    "arLabel": "القنوات الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goals-kpis|Goals Kpis|": {
+    "arLabel": "الأهداف ومؤشرات الأداء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "KPI"
+    ]
+  },
+  "brand-voice|Brand Voice|": {
+    "arLabel": "صوت العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access-permissions|Access Permissions|": {
+    "arLabel": "أذونات الوصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "reporting-cadence|Reporting Cadence|": {
+    "arLabel": "وتيرة التقارير",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-tone|Audience Tone|": {
+    "arLabel": "نبرة الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "language-locale|Language Locale|": {
+    "arLabel": "اللغة والإعدادات المحلية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "references-sources|References Sources|": {
+    "arLabel": "مصادر المراجع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "formatting-style-guide|Formatting Style Guide|": {
+    "arLabel": "دليل التنسيق والأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "citations|Citations|": {
+    "arLabel": "الاقتباسات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sensitive-topics|Sensitive Topics|": {
+    "arLabel": "الموضوعات الحساسة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform-aspect-ratio|Platform Aspect Ratio|": {
+    "arLabel": "نسبة أبعاد المنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "resolution|Resolution|": {
+    "arLabel": "الدقة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-assets|Brand Assets|": {
+    "arLabel": "أصول العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "script-status|Script Status|": {
+    "arLabel": "حالة النص",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audio-voice|Audio Voice|": {
+    "arLabel": "الصوت والتعليق الصوتي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "source-assets|Source Assets|": {
+    "arLabel": "الأصول المصدرية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "captions|Captions|": {
+    "arLabel": "التعليقات التوضيحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "company-overview|Company Overview|": {
+    "arLabel": "نظرة عامة على الشركة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-market|Target Market|": {
+    "arLabel": "السوق المستهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "assumptions-constraints|Assumptions Constraints|": {
+    "arLabel": "الافتراضات والقيود",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "availability|Availability|": {
+    "arLabel": "التوفر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "length|Length|": {
+    "arLabel": "المدة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "usage-rights|Usage Rights|": {
+    "arLabel": "حقوق الاستخدام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "materials-provided|Materials Provided|": {
+    "arLabel": "المواد المقدّمة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "quality-notes|Quality Notes|": {
+    "arLabel": "ملاحظات الجودة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "data-sources-access|Data Sources Access|": {
+    "arLabel": "الوصول إلى مصادر البيانات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sample-data|Sample Data|": {
+    "arLabel": "بيانات عينة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "questions-kpis|Questions Kpis|": {
+    "arLabel": "الأسئلة ومؤشرات الأداء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "KPI"
+    ]
+  },
+  "refresh-frequency|Refresh Frequency|": {
+    "arLabel": "وتيرة التحديث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-permissions|Audience Permissions|": {
+    "arLabel": "أذونات الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "privacy|Privacy|": {
+    "arLabel": "الخصوصية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goal-current-state|Goal Current State|": {
+    "arLabel": "الهدف والوضع الحالي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "preferences|Preferences|": {
+    "arLabel": "التفضيلات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "accountability|Accountability|": {
+    "arLabel": "المساءلة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "non-medical-disclaimer|Non Medical Disclaimer|": {
+    "arLabel": "إخلاء مسؤولية طبية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-level|Current Level|": {
+    "arLabel": "المستوى الحالي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "topics-syllabus|Topics Syllabus|": {
+    "arLabel": "الموضوعات والمنهج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "exam-date|Exam Date|": {
+    "arLabel": "تاريخ الاختبار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "learning-style|Learning Style|": {
+    "arLabel": "أسلوب التعلّم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "availability-sessions|Availability Sessions|": {
+    "arLabel": "توفر الجلسات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "materials|Materials|": {
+    "arLabel": "المواد",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tools|Tools|": {
+    "arLabel": "الأدوات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platforms|Platforms|": {
+    "arLabel": "المنصات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience|Audience|": {
+    "arLabel": "الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goal|Goal|": {
+    "arLabel": "الهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-kit|Brand Kit|": {
+    "arLabel": "حزمة العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "content-provided|Content Provided|": {
+    "arLabel": "المحتوى المقدّم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "distribution|Distribution|": {
+    "arLabel": "التوزيع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "voice-examples|Voice Examples|": {
+    "arLabel": "أمثلة على الصوت",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "compliance|Compliance|": {
+    "arLabel": "الامتثال",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tracking|Tracking|": {
+    "arLabel": "التتبع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "channels|Channels|": {
+    "arLabel": "القنوات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "reporting|Reporting|": {
+    "arLabel": "التقارير",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "references|References|": {
+    "arLabel": "المراجع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tone|Tone|": {
+    "arLabel": "النبرة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "language|Language|": {
+    "arLabel": "اللغة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deadline|Deadline|": {
+    "arLabel": "الموعد النهائي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "format|Format|": {
+    "arLabel": "التنسيق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "citation-style|Citation Style|": {
+    "arLabel": "أسلوب الاقتباس",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "duration|Duration|": {
+    "arLabel": "المدة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-refs|Style Refs|": {
+    "arLabel": "مراجع الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "features|Features|": {
+    "arLabel": "الميزات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "design-figma|Design Figma|": {
+    "arLabel": "تصميم Figma",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "Figma"
+    ]
+  },
+  "migration|Migration|": {
+    "arLabel": "الترحيل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "depth|Depth|": {
+    "arLabel": "العمق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "outputs|Outputs|": {
+    "arLabel": "المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "schedule|Schedule|": {
+    "arLabel": "الجدول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "level|Level|": {
+    "arLabel": "المستوى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cadence|Cadence|": {
+    "arLabel": "الوتيرة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "logo-type-preference|Logo Type Preference|": {
+    "arLabel": "تفضيل نوع الشعار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "usage-context-details|Usage Context Details|": {
+    "arLabel": "تفاصيل سياق الاستخدام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-keywords|Brand Keywords|": {
+    "arLabel": "كلمات مفتاحية للعلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "inspiration-links|Inspiration Links|": {
+    "arLabel": "روابط الإلهام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "color-avoidance|Color Avoidance|": {
+    "arLabel": "الألوان التي يجب تجنّبها",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "logo-deliverables|Logo Deliverables|": {
+    "arLabel": "مخرجات الشعار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "existing-brand-assets|Existing Brand Assets|": {
+    "arLabel": "أصول العلامة التجارية الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-personality|Brand Personality|": {
+    "arLabel": "شخصية العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "palette-direction|Palette Direction|": {
+    "arLabel": "اتجاه لوحة الألوان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "typography-direction|Typography Direction|": {
+    "arLabel": "اتجاه الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-applications|Brand Applications|": {
+    "arLabel": "تطبيقات العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "do-dont-examples|Do Dont Examples|": {
+    "arLabel": "أمثلة على ما يُفعل وما لا يُفعل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-type|Product Type|": {
+    "arLabel": "نوع المنتج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-users-primary-goal|Target Users Primary Goal|": {
+    "arLabel": "الهدف الرئيسي للمستخدمين المستهدفين",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "required-flows|Required Flows|": {
+    "arLabel": "التدفقات المطلوبة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform-breakpoints|Platform Breakpoints|": {
+    "arLabel": "نقاط التوقف للمنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "existing-design-links|Existing Design Links|": {
+    "arLabel": "روابط التصميم الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "accessibility-rtl|Accessibility Rtl|": {
+    "arLabel": "إمكانية الوصول واتجاه RTL",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "RTL"
+    ]
+  },
+  "handoff-expectations|Handoff Expectations|": {
+    "arLabel": "توقعات التسليم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "post-types|Post Types|": {
+    "arLabel": "أنواع المنشورات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "quantity-schedule|Quantity Schedule|": {
+    "arLabel": "جدول الكمية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-kit-available|Brand Kit Available|": {
+    "arLabel": "توفر حزمة العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "copy-provided|Copy Provided|": {
+    "arLabel": "النص المقدّم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "campaign-cta|Campaign Cta|": {
+    "arLabel": "هدف الحملة (CTA)",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CTA"
+    ]
+  },
+  "deck-purpose|Deck Purpose|": {
+    "arLabel": "غرض العرض التقديمي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-type|Audience Type|": {
+    "arLabel": "نوع الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "slide-count-structure|Slide Count Structure|": {
+    "arLabel": "عدد الشرائح والهيكل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "content-readiness|Content Readiness|": {
+    "arLabel": "جاهزية المحتوى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "charts-data|Charts Data|": {
+    "arLabel": "بيانات الرسوم البيانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "illustration-style-links|Illustration Style Links|": {
+    "arLabel": "روابط أسلوب الرسوم التوضيحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "subject-details|Subject Details|": {
+    "arLabel": "تفاصيل الموضوع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "background-complexity|Background Complexity|": {
+    "arLabel": "تعقيد الخلفية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "usage|Usage|": {
+    "arLabel": "الاستخدام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dimensions-resolution|Dimensions Resolution|": {
+    "arLabel": "الأبعاد والدقة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "count-variations|Count Variations|": {
+    "arLabel": "عدد الاختلافات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "color-style|Color Style|": {
+    "arLabel": "أسلوب الألوان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-type-size-shape|Product Type Size Shape|": {
+    "arLabel": "نوع المنتج والحجم والشكل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dieline-availability|Dieline Availability|": {
+    "arLabel": "توفر قالب القص",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "materials-printing|Materials Printing|": {
+    "arLabel": "مواد الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "required-text-legal|Required Text Legal|": {
+    "arLabel": "النص المطلوب والجوانب القانونية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "variants-count|Variants Count|": {
+    "arLabel": "عدد المتغيرات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "mockup-needs|Mockup Needs|": {
+    "arLabel": "احتياجات النماذج التجريبية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "print-specs|Print Specs|": {
+    "arLabel": "مواصفات الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "print-item-type|Print Item Type|": {
+    "arLabel": "نوع عنصر الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "final-dimensions-bleed|Final Dimensions Bleed|": {
+    "arLabel": "الأبعاد النهائية وهامش القص",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "print-vendor-reqs|Print Vendor Reqs|": {
+    "arLabel": "متطلبات مطبعة الطباعة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "paper-finish|Paper Finish|": {
+    "arLabel": "نوع الورق والتشطيب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "distribution-context|Distribution Context|": {
+    "arLabel": "سياق التوزيع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "file-delivery|File Delivery|": {
+    "arLabel": "تسليم الملفات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform-priority|Platform Priority|": {
+    "arLabel": "أولوية المنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-geo|Audience Geo|": {
+    "arLabel": "الجمهور والمنطقة الجغرافية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-voice-details|Brand Voice Details|": {
+    "arLabel": "تفاصيل صوت العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "content-pillars|Content Pillars|": {
+    "arLabel": "ركائز المحتوى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "posting-frequency|Posting Frequency|": {
+    "arLabel": "وتيرة النشر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "account-access|Account Access|": {
+    "arLabel": "الوصول إلى الحساب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "reporting-kpis|Reporting Kpis|": {
+    "arLabel": "التقارير ومؤشرات الأداء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "KPI"
+    ]
+  },
+  "website-urls|Website Urls|": {
+    "arLabel": "روابط الموقع الإلكتروني",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-geo-language|Target Geo Language|": {
+    "arLabel": "المنطقة الجغرافية واللغة المستهدفة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cms-stack|Cms Stack|": {
+    "arLabel": "بنية CMS",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CMS"
+    ]
+  },
+  "access-tools|Access Tools|": {
+    "arLabel": "أدوات الوصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deliverable-type|Deliverable Type|": {
+    "arLabel": "نوع المخرج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "keywords|Keywords|": {
+    "arLabel": "الكلمات المفتاحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "topics-niche|Topics Niche|": {
+    "arLabel": "الموضوعات والتخصص",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-funnel-stage|Audience Funnel Stage|": {
+    "arLabel": "مرحلة قمع الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "seo-requirement|Seo Requirement|": {
+    "arLabel": "متطلبات SEO",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "SEO"
+    ]
+  },
+  "volume-schedule|Volume Schedule|": {
+    "arLabel": "جدول الحجم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sources-links|Sources Links|": {
+    "arLabel": "روابط المصادر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cta-goal|Cta Goal|": {
+    "arLabel": "هدف الدعوة لاتخاذ إجراء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CTA"
+    ]
+  },
+  "esp-tool|Esp Tool|": {
+    "arLabel": "أداة ESP",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "ESP"
+    ]
+  },
+  "list-size-segmentation|List Size Segmentation|": {
+    "arLabel": "حجم القائمة والتقسيم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "campaign-type|Campaign Type|": {
+    "arLabel": "نوع الحملة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "templates-branding|Templates Branding|": {
+    "arLabel": "القوالب والهوية البصرية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget-pacing|Budget Pacing|": {
+    "arLabel": "وتيرة الميزانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "landing-page-conversion|Landing Page Conversion|": {
+    "arLabel": "صفحة الهبوط والتحويل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "creatives|Creatives|": {
+    "arLabel": "المواد الإبداعية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tracking-pixel|Tracking Pixel|": {
+    "arLabel": "بكسل التتبع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "targeting|Targeting|": {
+    "arLabel": "الاستهداف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-pricing|Product Pricing|": {
+    "arLabel": "تسعير المنتج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-market|Audience Market|": {
+    "arLabel": "الجمهور والسوق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-performance|Current Performance|": {
+    "arLabel": "الأداء الحالي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "competitors-differentiators|Competitors Differentiators|": {
+    "arLabel": "المنافسون وعوامل التمييز",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget-timeline|Budget Timeline|": {
+    "arLabel": "الميزانية والجدول الزمني",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "launch-plan|Launch Plan|": {
+    "arLabel": "خطة الإطلاق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tools-stack|Tools Stack|": {
+    "arLabel": "مجموعة الأدوات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "events-list|Events List|": {
+    "arLabel": "قائمة الأحداث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform-connections|Platform Connections|": {
+    "arLabel": "اتصالات المنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access-admin|Access Admin|": {
+    "arLabel": "وصول المسؤول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dashboard-requirements|Dashboard Requirements|": {
+    "arLabel": "متطلبات لوحة المعلومات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "privacy-requirements|Privacy Requirements|": {
+    "arLabel": "متطلبات الخصوصية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "qa-testing|Qa Testing|": {
+    "arLabel": "اختبار QA",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "QA"
+    ]
+  },
+  "topic-audience|Topic Audience|": {
+    "arLabel": "الموضوع والجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tone-style|Tone Style|": {
+    "arLabel": "النبرة والأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "length-range|Length Range|": {
+    "arLabel": "نطاق الطول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "seo-keywords|Seo Keywords|": {
+    "arLabel": "كلمات SEO المفتاحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "SEO"
+    ]
+  },
+  "links|Links|": {
+    "arLabel": "الروابط",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cta-purpose|Cta Purpose|": {
+    "arLabel": "غرض الدعوة لاتخاذ إجراء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CTA"
+    ]
+  },
+  "asset-type|Asset Type|": {
+    "arLabel": "نوع الأصل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-usp|Product Usp|": {
+    "arLabel": "الميزة التنافسية للمنتج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "audience-painpoints|Audience Painpoints|": {
+    "arLabel": "نقاط ألم الجمهور",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cta-links|Cta Links|": {
+    "arLabel": "روابط الدعوة لاتخاذ إجراء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CTA"
+    ]
+  },
+  "seo|Seo|": {
+    "arLabel": "تحسين محركات البحث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "SEO"
+    ]
+  },
+  "compliance-claims|Compliance Claims|": {
+    "arLabel": "الامتثال والادعاءات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "document-type|Document Type|": {
+    "arLabel": "نوع المستند",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "locale|Locale|": {
+    "arLabel": "الإعدادات المحلية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "editing-level|Editing Level|": {
+    "arLabel": "مستوى التحرير",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-guide|Style Guide|": {
+    "arLabel": "دليل الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "track-changes|Track Changes|": {
+    "arLabel": "تتبع التغييرات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "file-format|File Format|": {
+    "arLabel": "تنسيق الملف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "source-target-locale|Source Target Locale|": {
+    "arLabel": "اللغة المصدر والهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "domain|Domain|": {
+    "arLabel": "المجال",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "glossary|Glossary|": {
+    "arLabel": "المسرد",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "layout-preservation|Layout Preservation|": {
+    "arLabel": "الحفاظ على التخطيط",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "certification|Certification|": {
+    "arLabel": "الشهادة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "qa-review|Qa Review|": {
+    "arLabel": "مراجعة QA",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "QA"
+    ]
+  },
+  "target-role-industry|Target Role Industry|": {
+    "arLabel": "الدور المستهدف والقطاع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-cv|Current Cv|": {
+    "arLabel": "السيرة الذاتية الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "ats|Ats|": {
+    "arLabel": "نظام ATS",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "ATS"
+    ]
+  },
+  "style|Style|": {
+    "arLabel": "الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "linkedin|Linkedin|": {
+    "arLabel": "لينكدإن",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-overview|Product Overview|": {
+    "arLabel": "نظرة عامة على المنتج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access|Access|": {
+    "arLabel": "الوصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "structure|Structure|": {
+    "arLabel": "الهيكل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "diagrams-screens|Diagrams Screens|": {
+    "arLabel": "المخططات والشاشات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "versioning|Versioning|": {
+    "arLabel": "إدارة الإصدارات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "research-question|Research Question|": {
+    "arLabel": "سؤال البحث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sources-allowed|Sources Allowed|": {
+    "arLabel": "المصادر المسموح بها",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "depth-level|Depth Level|": {
+    "arLabel": "مستوى العمق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "length-deadline|Length Deadline|": {
+    "arLabel": "الطول والموعد النهائي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "market-focus|Market Focus|": {
+    "arLabel": "تركيز السوق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "footage-links|Footage Links|": {
+    "arLabel": "روابط اللقطات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "duration-target|Duration Target|": {
+    "arLabel": "المدة المستهدفة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform-ratio|Platform Ratio|": {
+    "arLabel": "نسبة المنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "color-grade|Color Grade|": {
+    "arLabel": "تصحيح الألوان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "music-licensing|Music Licensing|": {
+    "arLabel": "ترخيص الموسيقى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "clips-count|Clips Count|": {
+    "arLabel": "عدد المقاطع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-length|Target Length|": {
+    "arLabel": "الطول المستهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "caption-style|Caption Style|": {
+    "arLabel": "أسلوب التعليقات التوضيحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "hook-style|Hook Style|": {
+    "arLabel": "أسلوب الافتتاحية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "schedule-quantity|Schedule Quantity|": {
+    "arLabel": "الجدول والكمية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cta-hashtags|Cta Hashtags|": {
+    "arLabel": "الدعوة لاتخاذ إجراء والهاشتاغات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "CTA"
+    ]
+  },
+  "message-summary|Message Summary|": {
+    "arLabel": "ملخص الرسالة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-audience|Target Audience|": {
+    "arLabel": "الجمهور المستهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "script-provided|Script Provided|": {
+    "arLabel": "النص المقدّم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "visual-style|Visual Style|": {
+    "arLabel": "الأسلوب البصري",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "voiceover|Voiceover|": {
+    "arLabel": "التعليق الصوتي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "assets-provided|Assets Provided|": {
+    "arLabel": "الأصول المقدّمة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "background|Background|": {
+    "arLabel": "الخلفية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sound|Sound|": {
+    "arLabel": "الصوت",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "characters|Characters|": {
+    "arLabel": "الشخصيات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "script-outline|Script Outline|": {
+    "arLabel": "مخطط النص",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "storyboard-needed|Storyboard Needed|": {
+    "arLabel": "الحاجة إلى لوحة القصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "background-level|Background Level|": {
+    "arLabel": "مستوى الخلفية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "fps-duration|Fps Duration|": {
+    "arLabel": "معدل الإطارات والمدة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "voice-lipsync|Voice Lipsync|": {
+    "arLabel": "التعليق الصوتي ومزامنة الشفاه",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "models-availability|Models Availability|": {
+    "arLabel": "توفر النماذج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "scene-env|Scene Env|": {
+    "arLabel": "المشهد والبيئة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "duration-camera|Duration Camera|": {
+    "arLabel": "المدة والكاميرا",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "render-style|Render Style|": {
+    "arLabel": "أسلوب العرض",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "output-spec|Output Spec|": {
+    "arLabel": "مواصفات المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "product-refs|Product Refs|": {
+    "arLabel": "مراجع المنتج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "subtitle-language|Subtitle Language|": {
+    "arLabel": "لغة الترجمة النصية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "speaker-labels|Speaker Labels|": {
+    "arLabel": "تسميات المتحدثين",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-rules|Style Rules|": {
+    "arLabel": "قواعد الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "volume-minutes|Volume Minutes|": {
+    "arLabel": "الحجم بالدقائق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deadline-priority|Deadline Priority|": {
+    "arLabel": "الموعد النهائي والأولوية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "script-text|Script Text|": {
+    "arLabel": "نص السكربت",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "accent-language|Accent Language|": {
+    "arLabel": "اللهجة واللغة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "pacing-style|Pacing Style|": {
+    "arLabel": "أسلوب الإيقاع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "takes-versions|Takes Versions|": {
+    "arLabel": "اللقطات والإصدارات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "stems-count-format|Stems Count Format|": {
+    "arLabel": "عدد المسارات والتنسيق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "genre-references|Genre References|": {
+    "arLabel": "مراجع النوع الموسيقي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "loudness-target|Loudness Target|": {
+    "arLabel": "مستوى الصوت المستهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "noise-issues|Noise Issues|": {
+    "arLabel": "مشاكل الضوضاء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "turnaround|Turnaround|": {
+    "arLabel": "مدة الإنجاز",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "episodes-length|Episodes Length|": {
+    "arLabel": "طول الحلقات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cleanup-level|Cleanup Level|": {
+    "arLabel": "مستوى التنظيف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "intro-outro|Intro Outro|": {
+    "arLabel": "المقدمة والخاتمة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "ads-markers|Ads Markers|": {
+    "arLabel": "علامات الإعلانات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "chapters|Chapters|": {
+    "arLabel": "الفصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "brand-tagline|Brand Tagline|": {
+    "arLabel": "شعار العلامة التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "vibe|Vibe|": {
+    "arLabel": "الأجواء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "lyrics|Lyrics|": {
+    "arLabel": "كلمات الأغنية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "reference-jingles|Reference Jingles|": {
+    "arLabel": "مراجع الألحان الإعلانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "use-case|Use Case|": {
+    "arLabel": "حالة الاستخدام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "asset-list|Asset List|": {
+    "arLabel": "قائمة الأصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "looping|Looping|": {
+    "arLabel": "التكرار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "naming|Naming|": {
+    "arLabel": "التسمية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "genre-bpm-key|Genre Bpm Key|": {
+    "arLabel": "النوع وإيقاع ومفتاح الموسيقى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "vocals|Vocals|": {
+    "arLabel": "الغناء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "instruments|Instruments|": {
+    "arLabel": "الآلات الموسيقية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "complexity|Complexity|": {
+    "arLabel": "التعقيد",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "site-type|Site Type|": {
+    "arLabel": "نوع الموقع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "pages-count|Pages Count|": {
+    "arLabel": "عدد الصفحات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "content-ready|Content Ready|": {
+    "arLabel": "جاهزية المحتوى",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "domain-hosting|Domain Hosting|": {
+    "arLabel": "النطاق والاستضافة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "seo-performance|Seo Performance|": {
+    "arLabel": "أداء SEO",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "SEO"
+    ]
+  },
+  "backend-exists|Backend Exists|": {
+    "arLabel": "وجود الواجهة الخلفية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "auth-method|Auth Method|": {
+    "arLabel": "طريقة المصادقة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "push-notifications|Push Notifications|": {
+    "arLabel": "الإشعارات الفورية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "store-deploy|Store Deploy|": {
+    "arLabel": "نشر المتجر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "release-timeline|Release Timeline|": {
+    "arLabel": "جدول الإصدار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platform|Platform|": {
+    "arLabel": "المنصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "products-variants|Products Variants|": {
+    "arLabel": "المنتجات والمتغيرات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "payments|Payments|": {
+    "arLabel": "المدفوعات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "shipping-logistics|Shipping Logistics|": {
+    "arLabel": "الشحن والخدمات اللوجستية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "vat-tax|Vat Tax|": {
+    "arLabel": "ضريبة القيمة المضافة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "VAT"
+    ]
+  },
+  "theme-design|Theme Design|": {
+    "arLabel": "تصميم القالب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "apps-plugins|Apps Plugins|": {
+    "arLabel": "التطبيقات والإضافات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "new-vs-redesign|New Vs Redesign|": {
+    "arLabel": "جديد مقابل إعادة تصميم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "theme|Theme|": {
+    "arLabel": "القالب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "plugins|Plugins|": {
+    "arLabel": "الإضافات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "speed-seo|Speed Seo|": {
+    "arLabel": "السرعة وSEO",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "SEO"
+    ]
+  },
+  "security-hardening|Security Hardening|": {
+    "arLabel": "تعزيز الأمان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "hosting-access|Hosting Access|": {
+    "arLabel": "الوصول إلى الاستضافة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "app-build-env|App Build Env|": {
+    "arLabel": "بيئة بناء التطبيق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "platforms-devices|Platforms Devices|": {
+    "arLabel": "المنصات والأجهزة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "scope-type|Scope Type|": {
+    "arLabel": "نوع النطاق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "testcases-exist|Testcases Exist|": {
+    "arLabel": "وجود حالات الاختبار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "bug-reporting|Bug Reporting|": {
+    "arLabel": "الإبلاغ عن الأخطاء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access-credentials|Access Credentials|": {
+    "arLabel": "بيانات اعتماد الوصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-type|Target Type|": {
+    "arLabel": "نوع الهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "authorization|Authorization|": {
+    "arLabel": "التفويض",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "allowed-methods|Allowed Methods|": {
+    "arLabel": "الطرق المسموح بها",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "retest|Retest|": {
+    "arLabel": "إعادة الاختبار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-infra|Current Infra|": {
+    "arLabel": "البنية التحتية الحالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-cloud|Target Cloud|": {
+    "arLabel": "السحابة المستهدفة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cicd-needs|Cicd Needs|": {
+    "arLabel": "احتياجات التكامل والنشر المستمر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dockerization|Dockerization|": {
+    "arLabel": "الحاويات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "monitoring-logging|Monitoring Logging|": {
+    "arLabel": "المراقبة والتسجيل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "secrets|Secrets|": {
+    "arLabel": "الأسرار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "rollback|Rollback|": {
+    "arLabel": "التراجع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "systems-list|Systems List|": {
+    "arLabel": "قائمة الأنظمة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "auth|Auth|": {
+    "arLabel": "المصادقة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "endpoints-mapping|Endpoints Mapping|": {
+    "arLabel": "تعيين نقاط النهاية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "webhooks|Webhooks|": {
+    "arLabel": "خطافات الويب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "retries-errors|Retries Errors|": {
+    "arLabel": "إعادة المحاولة والأخطاء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "test-env|Test Env|": {
+    "arLabel": "بيئة الاختبار",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dataset-format|Dataset Format|": {
+    "arLabel": "تنسيق مجموعة البيانات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "kpis-questions|Kpis Questions|": {
+    "arLabel": "مؤشرات الأداء والأسئلة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "KPI"
+    ]
+  },
+  "output|Output|": {
+    "arLabel": "المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "confidentiality|Confidentiality|": {
+    "arLabel": "السرية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "story-goal|Story Goal|": {
+    "arLabel": "هدف القصة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-branding|Style Branding|": {
+    "arLabel": "الأسلوب والهوية البصرية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tool|Tool|": {
+    "arLabel": "الأداة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "rtl-accessibility|Rtl Accessibility|": {
+    "arLabel": "اتجاه RTL وإمكانية الوصول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "RTL"
+    ]
+  },
+  "dashboard-tool|Dashboard Tool|": {
+    "arLabel": "أداة لوحة المعلومات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "data-sources|Data Sources|": {
+    "arLabel": "مصادر البيانات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "pages-tabs|Pages Tabs|": {
+    "arLabel": "الصفحات والتبويبات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "kpis|Kpis|": {
+    "arLabel": "مؤشرات الأداء",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "KPI"
+    ]
+  },
+  "rls-roles|Rls Roles|": {
+    "arLabel": "أدوار أمان الصفوف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "refresh|Refresh|": {
+    "arLabel": "التحديث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "handover-training|Handover Training|": {
+    "arLabel": "التسليم والتدريب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "source-type|Source Type|": {
+    "arLabel": "نوع المصدر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "fields-template|Fields Template|": {
+    "arLabel": "قالب الحقول",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "output-template|Output Template|": {
+    "arLabel": "قالب المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "volume-units|Volume Units|": {
+    "arLabel": "وحدات الحجم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "quality|Quality|": {
+    "arLabel": "الجودة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sources-access|Sources Access|": {
+    "arLabel": "الوصول إلى المصادر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "destination|Destination|": {
+    "arLabel": "الوجهة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "transforms|Transforms|": {
+    "arLabel": "التحويلات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "scheduling|Scheduling|": {
+    "arLabel": "الجدولة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "monitoring-alerts|Monitoring Alerts|": {
+    "arLabel": "تنبيهات المراقبة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "documentation|Documentation|": {
+    "arLabel": "التوثيق",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "problem-type|Problem Type|": {
+    "arLabel": "نوع المشكلة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "data-size|Data Size|": {
+    "arLabel": "حجم البيانات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "labels-features|Labels Features|": {
+    "arLabel": "التسميات والميزات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "metric|Metric|": {
+    "arLabel": "المقياس",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deployment|Deployment|": {
+    "arLabel": "النشر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "interpretability|Interpretability|": {
+    "arLabel": "قابلية التفسير",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "business-model|Business Model|": {
+    "arLabel": "نموذج العمل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "market-geo|Market Geo|": {
+    "arLabel": "السوق والمنطقة الجغرافية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "pricing-revenue|Pricing Revenue|": {
+    "arLabel": "التسعير والإيرادات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "funding|Funding|": {
+    "arLabel": "التمويل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "financials|Financials|": {
+    "arLabel": "البيانات المالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deadline-reviews|Deadline Reviews|": {
+    "arLabel": "الموعد النهائي والمراجعات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "research-objective|Research Objective|": {
+    "arLabel": "هدف البحث",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "geo-segments|Geo Segments|": {
+    "arLabel": "الشرائح الجغرافية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "method|Method|": {
+    "arLabel": "المنهجية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "slides|Slides|": {
+    "arLabel": "الشرائح",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "charts|Charts|": {
+    "arLabel": "الرسوم البيانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "tasks-priority|Tasks Priority|": {
+    "arLabel": "المهام والأولوية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "hours-schedule|Hours Schedule|": {
+    "arLabel": "جدول الساعات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "timezone-response|Timezone Response|": {
+    "arLabel": "المنطقة الزمنية وزمن الاستجابة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "access-security|Access Security|": {
+    "arLabel": "الوصول والأمان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "methodology|Methodology|": {
+    "arLabel": "المنهجية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "scope-timeline|Scope Timeline|": {
+    "arLabel": "نطاق العمل والجدول الزمني",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "stakeholders|Stakeholders|": {
+    "arLabel": "أصحاب المصلحة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "artifacts|Artifacts|": {
+    "arLabel": "المخرجات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "risk-tracking|Risk Tracking|": {
+    "arLabel": "تتبع المخاطر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "system|System|": {
+    "arLabel": "النظام",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "period|Period|": {
+    "arLabel": "الفترة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "inputs|Inputs|": {
+    "arLabel": "المدخلات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "vat|Vat|": {
+    "arLabel": "ضريبة القيمة المضافة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": [
+      "VAT"
+    ]
+  },
+  "access-confidentiality|Access Confidentiality|": {
+    "arLabel": "الوصول والسرية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "roles-seniority|Roles Seniority|": {
+    "arLabel": "الأدوار والمستوى الوظيفي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "volume-timeline|Volume Timeline|": {
+    "arLabel": "الحجم والجدول الزمني",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "criteria|Criteria|": {
+    "arLabel": "المعايير",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "interview-support|Interview Support|": {
+    "arLabel": "دعم المقابلات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "employer-brand|Employer Brand|": {
+    "arLabel": "علامة صاحب العمل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goal-success|Goal Success|": {
+    "arLabel": "الهدف ومعايير النجاح",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "current-situation|Current Situation|": {
+    "arLabel": "الوضع الحالي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "sessions-frequency|Sessions Frequency|": {
+    "arLabel": "وتيرة الجلسات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-preference|Style Preference|": {
+    "arLabel": "تفضيل الأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "boundaries|Boundaries|": {
+    "arLabel": "الحدود",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "checkins|Checkins|": {
+    "arLabel": "المتابعات الدورية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "goals|Goals|": {
+    "arLabel": "الأهداف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "equipment|Equipment|": {
+    "arLabel": "المعدات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "diet|Diet|": {
+    "arLabel": "النظام الغذائي",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "injuries|Injuries|": {
+    "arLabel": "الإصابات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "focus-area|Focus Area|": {
+    "arLabel": "مجال التركيز",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "blockers|Blockers|": {
+    "arLabel": "عوائق التقدم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "routine|Routine|": {
+    "arLabel": "الروتين",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "destinations-dates|Destinations Dates|": {
+    "arLabel": "الوجهات والتواريخ",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget-level|Budget Level|": {
+    "arLabel": "مستوى الميزانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "traveler-profile|Traveler Profile|": {
+    "arLabel": "ملف المسافر",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "interests|Interests|": {
+    "arLabel": "الاهتمامات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "pace|Pace|": {
+    "arLabel": "الإيقاع",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "constraints|Constraints|": {
+    "arLabel": "القيود",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "hotel-flight|Hotel Flight|": {
+    "arLabel": "الفندق والرحلة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "event-details|Event Details|": {
+    "arLabel": "تفاصيل الفعالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "location-venue|Location Venue|": {
+    "arLabel": "الموقع والمكان",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "guest-count|Guest Count|": {
+    "arLabel": "عدد الضيوف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "theme-style|Theme Style|": {
+    "arLabel": "الموضوع والأسلوب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget-priorities|Budget Priorities|": {
+    "arLabel": "أولويات الميزانية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "vendors|Vendors|": {
+    "arLabel": "الموردون",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "run-of-show|Run Of Show|": {
+    "arLabel": "جدول سير الفعالية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "style-goal|Style Goal|": {
+    "arLabel": "الأسلوب والهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "occasions|Occasions|": {
+    "arLabel": "المناسبات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "colors-avoid|Colors Avoid|": {
+    "arLabel": "الألوان التي يجب تجنّبها",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "wardrobe-photos|Wardrobe Photos|": {
+    "arLabel": "صور خزانة الملابس",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "budget-brands|Budget Brands|": {
+    "arLabel": "الميزانية والعلامات التجارية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "outfit-count|Outfit Count|": {
+    "arLabel": "عدد الإطلالات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "subject-level|Subject Level|": {
+    "arLabel": "مستوى المادة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "topics|Topics|": {
+    "arLabel": "الموضوعات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "exam-name-date|Exam Name Date|": {
+    "arLabel": "اسم الاختبار وتاريخه",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-score|Target Score|": {
+    "arLabel": "الدرجة المستهدفة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "weak-areas|Weak Areas|": {
+    "arLabel": "المجالات الضعيفة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "plan-length|Plan Length|": {
+    "arLabel": "مدة الخطة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "mock-exams|Mock Exams|": {
+    "arLabel": "اختبارات تجريبية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "dialect|Dialect|": {
+    "arLabel": "اللهجة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "topics-interest|Topics Interest|": {
+    "arLabel": "الموضوعات والاهتمامات",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "homework|Homework|": {
+    "arLabel": "الواجبات المنزلية",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "language-topics|Language Topics|": {
+    "arLabel": "موضوعات اللغة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "code-sharing|Code Sharing|": {
+    "arLabel": "مشاركة الأكواد",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deliverable|Deliverable|": {
+    "arLabel": "المخرج",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "rubric|Rubric|": {
+    "arLabel": "معايير التقييم",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "deadline-milestones|Deadline Milestones|": {
+    "arLabel": "الموعد النهائي والمراحل",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "policy|Policy|": {
+    "arLabel": "السياسة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "target-role|Target Role|": {
+    "arLabel": "الدور المستهدف",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "cv-linkedin|Cv Linkedin|": {
+    "arLabel": "السيرة الذاتية ولينكدإن",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "portfolio-review|Portfolio Review|": {
+    "arLabel": "مراجعة المحفظة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "interview-stage|Interview Stage|": {
+    "arLabel": "مرحلة المقابلة",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "timeline-constraints|Timeline Constraints|": {
+    "arLabel": "الجدول الزمني والقيود",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  },
+  "salary-discussion|Salary Discussion|": {
+    "arLabel": "مناقشة الراتب",
+    "arHelp": "",
+    "translationSource": "pr-releases-r1.1-editorial",
+    "allowedLatinTokens": []
+  }
+}
